@@ -1,0 +1,202 @@
+[
+  {
+    "id": "poly_variation-001",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Polynomial Division",
+    "front": "What is the Division Algorithm for polynomials?",
+    "back": "If $P(x)$ is divided by $D(x)$, then $P(x) = D(x) \\cdot Q(x) + R$, where $Q(x)$ is the quotient and $R$ is the remainder. Equivalently: $\\dfrac{P(x)}{D(x)} = Q(x) + \\dfrac{R}{D(x)}$.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-002",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Polynomial Long Division",
+    "front": "What do you do when a degree is missing from the dividend in polynomial long division?",
+    "back": "Write $0$ as a placeholder coefficient for that term. For example, $x^3 + 5$ should be written as $x^3 + 0x^2 + 0x + 5$. Skipping this step causes all subsequent columns to misalign.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-003",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Synthetic Division",
+    "front": "When can you use synthetic division, and what goes in the box?",
+    "back": "Synthetic division works only when the divisor is a **linear** factor of the form $(x - c)$. The value $c$ goes in the box — not the coefficient. For $(x - 3)$, write $3$; for $(x + 2)$, write $-2$.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-004",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Synthetic Division",
+    "front": "Describe the synthetic division procedure step by step.",
+    "back": "1. Write $c$ in the box and list the coefficients of the dividend (insert $0$ for missing terms).\n2. Bring down the first coefficient.\n3. Multiply it by $c$, write the product under the next coefficient, add.\n4. Repeat: multiply the new bottom number by $c$, write under next coefficient, add.\n5. The last number is the remainder. The others are coefficients of the quotient (one degree lower than dividend).",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-005",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Synthetic Division",
+    "front": "How do you use synthetic division when the divisor is $2x + 3$ (not monic)?",
+    "back": "Factor out $2$: $2x + 3 = 2\\left(x + \\frac{3}{2}\\right)$. Do synthetic division using $c = -\\frac{3}{2}$. Then multiply the quotient by $\\frac{1}{2}$ to account for the factor of $2$.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-006",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Remainder Theorem",
+    "front": "State the Remainder Theorem.",
+    "back": "When $P(x)$ is divided by $(x - c)$, the remainder equals $P(c)$.\n\nProof sketch: $P(x) = Q(x)(x-c) + R$. Let $x = c$: $P(c) = Q(c) \\cdot 0 + R = R$.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-007",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Remainder Theorem",
+    "front": "What is the remainder when $P(x) = 2x^3 - 7x^2 + 6x - 3$ is divided by $(x-3)$?",
+    "back": "$P(3) = 2(27) - 7(9) + 6(3) - 3 = 54 - 63 + 18 - 3 = 6$.\n\nThe remainder is $6$. You can verify this by running synthetic division with $c = 3$ — the last entry in the bottom row will be $6$.",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-008",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Factor Theorem",
+    "front": "State the Factor Theorem.",
+    "back": "$(x - c)$ is a factor of $P(x)$ if and only if $P(c) = 0$.\n\nThis is the Remainder Theorem applied to the special case $R = 0$. It means: $c$ is a root of $P$ $\\Leftrightarrow$ $(x-c)$ is a factor of $P$.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-009",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Factor Theorem",
+    "front": "The polynomial $P(x) = x^3 - 2x^2 - x + 2$ has $x = -1$ as a root. Use this to factor $P(x)$ completely.",
+    "back": "Since $P(-1) = 0$, $(x+1)$ is a factor. Synthetic division:\n```\n-1 | 1  -2  -1   2\n   |    -1   3  -2\n   | 1  -3   2   0\n```\n$P(x) = (x+1)(x^2 - 3x + 2) = (x+1)(x-2)(x-1)$\n\nRoots: $x = -1, 1, 2$",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-010",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Rational Root Theorem",
+    "front": "State the Rational Root Theorem.",
+    "back": "If $P(x) = a_n x^n + \\cdots + a_0$ has integer coefficients and $\\dfrac{p}{q}$ (in lowest terms) is a rational root, then:\n- $p$ divides $a_0$ (the constant term)\n- $q$ divides $a_n$ (the leading coefficient)",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-011",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Rational Root Theorem",
+    "front": "List all possible rational roots of $P(x) = 6x^3 - 7x^2 - x + 2$.",
+    "back": "Factors of $2$: $\\pm 1, \\pm 2$. Factors of $6$: $\\pm 1, \\pm 2, \\pm 3, \\pm 6$.\n\nPossible roots: $\\pm 1, \\pm 2, \\pm \\frac{1}{2}, \\pm \\frac{1}{3}, \\pm \\frac{1}{6}, \\pm \\frac{2}{3}$\n\nCommon error: listing only $\\pm 1, \\pm 2$ and forgetting fractions from the leading coefficient.",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-012",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Solving Cubics/Quartics",
+    "front": "What is the step-by-step strategy for finding all roots of a cubic or quartic polynomial?",
+    "back": "1. List all possible rational roots using the Rational Root Theorem.\n2. Test candidates using $P(c) = 0$ or synthetic division until a root $c$ is found.\n3. Factor out $(x - c)$ using synthetic division.\n4. If the depressed polynomial is degree 2, factor or use the quadratic formula.\n5. If degree $> 2$, repeat from step 2.\n6. Apply Conjugate Root Theorem to identify complex/irrational root pairs.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-013",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Solving Cubics/Quartics",
+    "front": "Find all roots of $P(x) = 2x^3 - 5x^2 - 4x + 3$.",
+    "back": "Candidates include $3$. Test: synthetic with $c=3$:\n```\n3 | 2  -5  -4   3\n  |     6   3  -3\n  | 2   1  -1   0\n```\n$P(x) = (x-3)(2x^2 + x - 1) = (x-3)(2x-1)(x+1)$\n\nRoots: $x = 3, \\frac{1}{2}, -1$",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-014",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Conjugate Root Theorem",
+    "front": "State the Conjugate Root Theorem (for complex roots).",
+    "back": "If $P(x)$ has **real** coefficients and $a + bi$ (with $b \\neq 0$) is a root, then $a - bi$ is also a root. Complex roots always come in conjugate pairs $a \\pm bi$.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-015",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Conjugate Root Theorem",
+    "front": "State the Conjugate Root Theorem for irrational roots.",
+    "back": "If $P(x)$ has **rational** coefficients and $a + \\sqrt{b}$ is a root, then $a - \\sqrt{b}$ is also a root. Irrational roots of the form $a \\pm \\sqrt{b}$ come in conjugate pairs.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-016",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Conjugate Root Theorem",
+    "front": "A degree-4 polynomial with real coefficients has roots $1 + 2i$ and $\\sqrt{5}$. What are all four roots?",
+    "back": "By the Conjugate Root Theorem:\n- Since $1 + 2i$ is a root and coefficients are real, $1 - 2i$ is also a root.\n- Since $\\sqrt{5}$ is irrational, $-\\sqrt{5}$ is also a root.\n\nAll four roots: $1+2i,\\; 1-2i,\\; \\sqrt{5},\\; -\\sqrt{5}$",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-017",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Direct Variation",
+    "front": "What does it mean for $y$ to vary directly with $x$? Give the equation and describe the graph.",
+    "back": "$y = kx$ where $k$ is the constant of variation. Note $k = \\dfrac{y}{x}$, which stays constant.\n\nThe graph is a **line through the origin**. When $x$ doubles, $y$ doubles.",
+    "type": "definition"
+  },
+  {
+    "id": "poly_variation-018",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Direct Variation",
+    "front": "How do you solve a direct variation problem without finding $k$ explicitly?",
+    "back": "Set the ratios equal: $\\dfrac{y_1}{x_1} = \\dfrac{y_2}{x_2}$.\n\nThis works because both ratios equal the same constant $k$. Example: if $y = 7$ when $x = 23$, find $x$ when $y = 5$:\n$$\\frac{7}{23} = \\frac{5}{x} \\Rightarrow x = \\frac{115}{7}$$",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-019",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Inverse Variation",
+    "front": "What does it mean for $y$ to vary inversely with $x$? Give the equation and key property.",
+    "back": "$y = \\dfrac{k}{x}$, equivalently $xy = k$ (the product is constant).\n\nWhen $x$ doubles, $y$ is halved. To solve: $x_1 y_1 = x_2 y_2$.",
+    "type": "definition"
+  },
+  {
+    "id": "poly_variation-020",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Joint Variation",
+    "front": "What does '$y$ varies jointly with $x$ and $z$' mean?",
+    "back": "$y = kxz$\n\n$y$ is directly proportional to the **product** $xz$. All three variables are multiplied together with the constant $k$.",
+    "type": "definition"
+  },
+  {
+    "id": "poly_variation-021",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Combined Variation",
+    "front": "Translate: '$y$ varies directly with $x^2$ and inversely with $z$.' Give the equation.",
+    "back": "$$y = \\frac{kx^2}{z}$$\n\nDirect variation goes in the numerator; inverse variation goes in the denominator.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-022",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Combined Variation",
+    "front": "What are the steps for solving any variation word problem?",
+    "back": "1. Identify the type: direct, inverse, joint, or combined.\n2. Write the general equation with constant $k$ (e.g., $y = kx^2/z$).\n3. Substitute the given values to find $k$.\n4. Rewrite the equation with $k$ substituted in.\n5. Substitute the new values to find the answer.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-023",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Equations in Quadratic Form",
+    "front": "What does it mean for an equation to be 'in quadratic form,' and how do you solve it?",
+    "back": "An equation is in quadratic form when a substitution $B = f(x)$ turns it into $aB^2 + bB + c = 0$.\n\nSteps:\n1. Identify the repeated expression and let $B = $ that expression.\n2. Rewrite as a quadratic in $B$.\n3. Solve for $B$ (factor or quadratic formula).\n4. Back-substitute to solve for $x$.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-024",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Equations in Quadratic Form",
+    "front": "Solve $x^{-4} + 5x^{-2} - 36 = 0$ using substitution.",
+    "back": "Let $B = x^{-2}$, so $B^2 = x^{-4}$:\n$$B^2 + 5B - 36 = 0 \\Rightarrow (B+9)(B-4) = 0$$\n$B = -9$: $x^{-2} = -9 \\Rightarrow x = \\pm\\frac{i}{3}$\n$B = 4$: $x^{-2} = 4 \\Rightarrow x = \\pm\\frac{1}{2}$",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-025",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Equations in Quadratic Form",
+    "front": "When solving $3|x|^2 - 7|x| - 5 = 0$, you get $|x| \\approx 2.91$ and $|x| \\approx -0.57$. What do you do with the negative value?",
+    "back": "Discard it. The absolute value $|x|$ is always $\\geq 0$, so a negative value of $B = |x|$ produces no real solutions. Only $|x| = 2.91$ yields answers: $x \\approx \\pm 2.91$.",
+    "type": "procedure"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "triangle_trig-001",
+    "unit": "Triangle Trigonometry",
+    "topic": "SOHCAHTOA",
+    "front": "State the three basic trig ratios (SOHCAHTOA).",
+    "back": "sin A = opp/hyp\ncos A = adj/hyp\ntan A = opp/adj\n\nMemory: SOH-CAH-TOA",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-002",
+    "unit": "Triangle Trigonometry",
+    "topic": "Reciprocal functions",
+    "front": "State the three reciprocal trig functions.",
+    "back": "csc A = hyp/opp = 1/sin A\nsec A = hyp/adj = 1/cos A\ncot A = adj/opp = 1/tan A",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-003",
+    "unit": "Triangle Trigonometry",
+    "topic": "30-60-90 triangle",
+    "front": "What are the exact trig values for 30° and 60°?",
+    "back": "30°: sin = 1/2, cos = √3/2, tan = 1/√3 = √3/3\n60°: sin = √3/2, cos = 1/2, tan = √3\n\nSide ratios: x : x√3 : 2x",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-004",
+    "unit": "Triangle Trigonometry",
+    "topic": "45-45-90 triangle",
+    "front": "What are the exact trig values for 45°?",
+    "back": "sin 45° = √2/2\ncos 45° = √2/2\ntan 45° = 1\n\nSide ratios: x : x : x√2",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-005",
+    "unit": "Triangle Trigonometry",
+    "topic": "General angle framework",
+    "front": "For general angle θ with terminal side through P(x, y), what are sin θ, cos θ, and tan θ?",
+    "back": "r = √(x² + y²)\nsin θ = y/r\ncos θ = x/r\ntan θ = y/x",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-006",
+    "unit": "Triangle Trigonometry",
+    "topic": "Quadrant signs",
+    "front": "\"All Students Take Calculus\" — what does this mean for trig signs?",
+    "back": "Quadrant I (All): all trig functions positive\nQuadrant II (Students): sin (and csc) positive\nQuadrant III (Take): tan (and cot) positive\nQuadrant IV (Calculus): cos (and sec) positive",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-007",
+    "unit": "Triangle Trigonometry",
+    "topic": "Reference angle",
+    "front": "Define reference angle and state the formula for each quadrant.",
+    "back": "The reference angle θ' is the acute angle between the terminal side and the x-axis.\n\nQI: θ' = θ\nQII: θ' = 180° − θ\nQIII: θ' = θ − 180°\nQIV: θ' = 360° − θ",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-008",
+    "unit": "Triangle Trigonometry",
+    "topic": "Coterminal angles",
+    "front": "What are coterminal angles? How do you find them?",
+    "back": "Coterminal angles share the same terminal side.\nAdd or subtract multiples of 360°:\nθ + 360°k, k ∈ ℤ\n\nExample: 750° − 360° = 390° − 360° = 30° (coterminal with 30°)",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-009",
+    "unit": "Triangle Trigonometry",
+    "topic": "Quadrantal angles",
+    "front": "State sin, cos, and tan for 0°, 90°, 180°, 270°.",
+    "back": "0°: sin=0, cos=1, tan=0\n90°: sin=1, cos=0, tan=undefined\n180°: sin=0, cos=−1, tan=0\n270°: sin=−1, cos=0, tan=undefined",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-010",
+    "unit": "Triangle Trigonometry",
+    "topic": "Unit circle",
+    "front": "What is the unit circle, and why does it give trig values directly?",
+    "back": "The unit circle is x² + y² = 1 (radius r = 1).\nEvery point on it is (cos θ, sin θ).\nSince r = 1: sin θ = y/1 = y and cos θ = x/1 = x.",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-011",
+    "unit": "Triangle Trigonometry",
+    "topic": "Unit circle values",
+    "front": "Give (cos θ, sin θ) for 30°, 45°, 60°, 120°, 135°, 150°.",
+    "back": "30°: (√3/2, 1/2)\n45°: (√2/2, √2/2)\n60°: (1/2, √3/2)\n120°: (−1/2, √3/2)\n135°: (−√2/2, √2/2)\n150°: (−√3/2, 1/2)",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-012",
+    "unit": "Triangle Trigonometry",
+    "topic": "Unit circle values",
+    "front": "Give (cos θ, sin θ) for 210°, 225°, 240°, 270°, 300°, 315°, 330°.",
+    "back": "210°: (−√3/2, −1/2)\n225°: (−√2/2, −√2/2)\n240°: (−1/2, −√3/2)\n270°: (0, −1)\n300°: (1/2, −√3/2)\n315°: (√2/2, −√2/2)\n330°: (√3/2, −1/2)",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-013",
+    "unit": "Triangle Trigonometry",
+    "topic": "Procedure: evaluating trig values",
+    "front": "What is the procedure for evaluating a trig function of any angle?",
+    "back": "1. Add/subtract 360° to get an angle in [0°, 360°).\n2. Identify the quadrant.\n3. Find the reference angle.\n4. Evaluate the trig function at the reference angle (exact values).\n5. Apply the correct sign for the quadrant.",
+    "type": "procedure"
+  },
+  {
+    "id": "triangle_trig-014",
+    "unit": "Triangle Trigonometry",
+    "topic": "Procedure: finding angle from trig value",
+    "front": "How do you find all θ in [0°, 360°) satisfying sin θ = −√3/2?",
+    "back": "1. Reference angle: sin θ' = √3/2 → θ' = 60°.\n2. Where is sin negative? QII and QIV? No — sin is negative in QIII and QIV.\n3. QIII: θ = 180° + 60° = 240°.\n4. QIV: θ = 360° − 60° = 300°.\nAnswer: θ = 240° or θ = 300°.",
+    "type": "procedure"
+  },
+  {
+    "id": "triangle_trig-015",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines",
+    "front": "State the Law of Cosines (all three forms).",
+    "back": "a² = b² + c² − 2bc cos A\nb² = a² + c² − 2ac cos B\nc² = a² + b² − 2ab cos C\n\nTo find an angle:\ncos A = (b² + c² − a²) / (2bc)",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-016",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines — when to use",
+    "front": "When do you use the Law of Cosines?",
+    "back": "Use Law of Cosines when you know:\n• SAS: two sides and the included angle\n• SSS: all three sides\n\nDo NOT use for ASA, AAS (use Law of Sines).",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-017",
+    "unit": "Triangle Trigonometry",
+    "topic": "Procedure: Law of Cosines SAS",
+    "front": "Procedure for solving a triangle with SAS using the Law of Cosines.",
+    "back": "Given b, c, and A:\n1. Compute a² = b² + c² − 2bc cos A.\n2. a = √(a²).\n3. Use Law of Cosines or Law of Sines to find a second angle.\n4. Third angle = 180° minus the other two.",
+    "type": "procedure"
+  },
+  {
+    "id": "triangle_trig-018",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Sines",
+    "front": "State the Law of Sines.",
+    "back": "sin A / a = sin B / b = sin C / c\n\nEquivalently: a / sin A = b / sin B = c / sin C",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-019",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Sines — when to use",
+    "front": "When do you use the Law of Sines?",
+    "back": "Use Law of Sines when you know:\n• ASA: two angles and the included side\n• AAS: two angles and a non-included side\n• SSA: two sides and a non-included angle (ambiguous case)",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-020",
+    "unit": "Triangle Trigonometry",
+    "topic": "Ambiguous case (SSA)",
+    "front": "What is the ambiguous case and how many solutions are possible?",
+    "back": "SSA (two sides, non-included angle) can give:\n0 solutions: a < b sin A (side too short)\n1 solution (right triangle): a = b sin A\n2 solutions: b sin A < a < b\n1 solution: a ≥ b\n\nAlways check both C₁ and C₂ = 180° − C₁.",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-021",
+    "unit": "Triangle Trigonometry",
+    "topic": "Procedure: ambiguous case",
+    "front": "Procedure for solving the ambiguous case (SSA): given A, a, and b.",
+    "back": "1. Compute sin B = (b sin A) / a.\n2. If sin B > 1: no solution.\n3. B₁ = sin⁻¹(sin B); B₂ = 180° − B₁.\n4. Check if A + B₂ < 180°. If yes, two triangles.\n5. For each valid B, find C = 180° − A − B, then c = a sin C / sin A.",
+    "type": "procedure"
+  },
+  {
+    "id": "triangle_trig-022",
+    "unit": "Triangle Trigonometry",
+    "topic": "SAS area formula",
+    "front": "State the area formula when two sides and the included angle are known.",
+    "back": "Area = (1/2) ab sin C\n\nor equivalently:\nArea = (1/2) bc sin A = (1/2) ac sin B",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-023",
+    "unit": "Triangle Trigonometry",
+    "topic": "Heron's formula",
+    "front": "State Heron's formula for the area of a triangle.",
+    "back": "s = (a + b + c) / 2  (semi-perimeter)\n\nArea = √(s(s−a)(s−b)(s−c))",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-024",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: solving a right triangle",
+    "front": "Right triangle: A = 52°, adjacent side AC = 10. Find BC and AB.",
+    "back": "BC (opp) = AC · tan 52° = 10 · 1.2799 ≈ 12.8\nAB (hyp) = AC / cos 52° = 10 / 0.6157 ≈ 16.2\nAngle B = 90° − 52° = 38°",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-025",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: Law of Cosines SAS",
+    "front": "In △ABC, b = 28, c = 24, A = 142°. Find side a.",
+    "back": "a² = 28² + 24² − 2(28)(24) cos 142°\n= 784 + 576 − 1344(−0.7880)\n= 1360 + 1059.1 = 2419.1\na = √2419.1 ≈ 49.2",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-026",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: Law of Sines AAS",
+    "front": "In △ABC, A = 35°, C = 40°, b = 10. Find all missing parts.",
+    "back": "B = 180° − 35° − 40° = 105°\na = 10 sin 35° / sin 105° ≈ 5.9\nc = 10 sin 40° / sin 105° ≈ 6.7",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-027",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: ambiguous case (two solutions)",
+    "front": "A = 42°, a = 10 ft, c = 12 ft. How many triangles? Solve.",
+    "back": "sin C = 12 sin 42° / 10 = 0.8029\nC₁ = 53.4°, C₂ = 126.6° (both valid)\n\nTriangle 1: B₁ = 84.6°, b₁ ≈ 14.9 ft\nTriangle 2: B₂ = 11.4°, b₂ ≈ 3.0 ft",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-028",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: Heron's formula",
+    "front": "Find the area of a triangle with sides a = 6, b = 8, c = 10.",
+    "back": "s = 24/2 = 12\nArea = √(12 · 6 · 4 · 2) = √576 = 24 sq units\n\n(Check: right triangle, Area = ½ · 6 · 8 = 24 ✓)",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-029",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: csc of a large angle",
+    "front": "Find csc(3090°) without a calculator.",
+    "back": "3090 ÷ 360 = 8 remainder 210\nSo csc(3090°) = csc(210°)\nsin(210°) = −1/2 (QIII, ref 30°)\ncsc(3090°) = 1/(−1/2) = −2",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-030",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines vs Law of Sines",
+    "front": "Summary: which law to use for each given information?",
+    "back": "Law of Cosines: SAS, SSS\nLaw of Sines: ASA, AAS, SSA\nRight triangle only: SOHCAHTOA\n\nIf SSA → check ambiguous case (0, 1, or 2 solutions)",
+    "type": "definition"
+  }
+]

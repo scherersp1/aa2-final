@@ -1,0 +1,252 @@
+[
+  {
+    "id": "log_exp-q001",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify: $27^{2/3}$",
+    "answer": "$27^{2/3} = \\left(\\sqrt[3]{27}\\right)^2 = 3^2 = 9$\n\nTake the cube root first: $\\sqrt[3]{27} = 3$. Then square: $3^2 = 9$.",
+    "key_concept": "Rational exponent $m/n$ means take the $n$th root, then raise to the $m$th power"
+  },
+  {
+    "id": "log_exp-q002",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Simplify: $\\left(\\dfrac{4}{9}\\right)^{-3/2}$",
+    "answer": "Negative exponent — flip the fraction first:\n$$\\left(\\frac{9}{4}\\right)^{3/2} = \\left(\\sqrt{\\frac{9}{4}}\\right)^3 = \\left(\\frac{3}{2}\\right)^3 = \\frac{27}{8}$$",
+    "key_concept": "Negative exponent means reciprocal; then apply rational exponent by taking root first"
+  },
+  {
+    "id": "log_exp-q003",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve for $x$: $8^x = 2^7 \\cdot 4^9$",
+    "answer": "Rewrite all as powers of 2:\n$$2^{3x} = 2^7 \\cdot 2^{18} = 2^{25}$$\n$$3x = 25 \\implies x = \\frac{25}{3}$$",
+    "key_concept": "Express all bases as powers of the same prime, then equate exponents"
+  },
+  {
+    "id": "log_exp-q004",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve for $x$: $\\sqrt{\\dfrac{9^{x+3}}{27^x}} = 81$",
+    "answer": "Write everything as powers of 3 ($9=3^2$, $27=3^3$, $81=3^4$):\n$$\\left(\\frac{3^{2x+6}}{3^{3x}}\\right)^{1/2} = 3^4$$\n$$\\left(3^{-x+6}\\right)^{1/2} = 3^4$$\n$$3^{(-x+6)/2} = 3^4$$\n$$\\frac{-x+6}{2} = 4 \\implies -x+6 = 8 \\implies x = -2$$",
+    "key_concept": "Convert all bases to a common prime, simplify inside the radical, then equate exponents"
+  },
+  {
+    "id": "log_exp-q005",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "hard",
+    "type": "identify-error",
+    "prompt": "A student simplifies $(8a^{-6})^{-2/3}$ and writes:\n\n$(8a^{-6})^{-2/3} = 8^{-2/3} \\cdot a^{-6/3} = \\dfrac{1}{4} \\cdot a^{-2} = \\dfrac{1}{4a^2}$\n\nIdentify the error and find the correct answer.",
+    "answer": "Error: The student multiplied $-6 \\times (-2/3)$ incorrectly, writing $-6/3 = -2$ instead of $(-6)\\times(-2/3) = +4$.\n\nCorrect work:\n$$8^{-2/3} \\cdot a^{(-6)(-2/3)} = \\frac{1}{(\\sqrt[3]{8})^2} \\cdot a^4 = \\frac{1}{4} \\cdot a^4 = \\frac{a^4}{4}$$",
+    "key_concept": "Multiply exponents carefully when applying power of a power; signs matter"
+  },
+  {
+    "id": "log_exp-q006",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Evaluate: $\\log_2 \\sqrt{8}$",
+    "answer": "$$\\log_2 \\sqrt{8} = \\log_2 8^{1/2} = \\log_2 (2^3)^{1/2} = \\log_2 2^{3/2} = \\frac{3}{2}$$",
+    "key_concept": "Express the argument as a power of the base, then use $\\log_b b^x = x$"
+  },
+  {
+    "id": "log_exp-q007",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Evaluate: $\\log_3 \\dfrac{1}{81}$",
+    "answer": "$$\\log_3 \\frac{1}{81} = \\log_3 3^{-4} = -4$$\n\nSince $81 = 3^4$, so $\\frac{1}{81} = 3^{-4}$.",
+    "key_concept": "Rewrite the argument as a power of the base to read off the exponent"
+  },
+  {
+    "id": "log_exp-q008",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve for $x$: $\\log_2 \\sqrt[3]{\\dfrac{1}{4}} = x$",
+    "answer": "Convert to exponential form: $2^x = \\sqrt[3]{\\frac{1}{4}}$.\n\nSimplify right side:\n$$\\left(\\frac{1}{4}\\right)^{1/3} = (2^{-2})^{1/3} = 2^{-2/3}$$\n\nTherefore $2^x = 2^{-2/3} \\implies x = -\\dfrac{2}{3}$",
+    "key_concept": "Convert radical to fractional exponent, rewrite as a power of the base, match exponents"
+  },
+  {
+    "id": "log_exp-q009",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve for $x$: $\\log_x 7 = -\\dfrac{1}{2}$",
+    "answer": "Convert to exponential form: $x^{-1/2} = 7$.\n\n$$\\frac{1}{\\sqrt{x}} = 7 \\implies \\sqrt{x} = \\frac{1}{7} \\implies x = \\frac{1}{49}$$\n\nCheck: $x = \\frac{1}{49}$ is a valid base ($x > 0$, $x \\neq 1$). ✓",
+    "key_concept": "Convert to exponential form when the base is the unknown; solve the rational exponent equation"
+  },
+  {
+    "id": "log_exp-q010",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Expand completely: $\\log_b \\dfrac{x^2 \\sqrt{y}}{z^3}$",
+    "answer": "Step 1 — Quotient law:\n$$\\log_b(x^2\\sqrt{y}) - \\log_b z^3$$\nStep 2 — Product law:\n$$\\log_b x^2 + \\log_b y^{1/2} - \\log_b z^3$$\nStep 3 — Power law:\n$$2\\log_b x + \\frac{1}{2}\\log_b y - 3\\log_b z$$",
+    "key_concept": "Apply quotient law, then product law, then power law — in that sequence"
+  },
+  {
+    "id": "log_exp-q011",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Condense into a single logarithm: $3\\log x - \\dfrac{1}{2}\\log y + 2\\log z$",
+    "answer": "Power law (reverse) — coefficients become exponents:\n$$\\log x^3 - \\log y^{1/2} + \\log z^2$$\nCombine:\n$$\\log\\!\\left(\\frac{x^3 z^2}{\\sqrt{y}}\\right)$$",
+    "key_concept": "Reverse power law first (coefficients → exponents), then combine with product/quotient laws"
+  },
+  {
+    "id": "log_exp-q012",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student writes: $\\log_2(8+8) = \\log_2 8 + \\log_2 8 = 3 + 3 = 6$.\n\nIs this correct? Find the correct answer.",
+    "answer": "**Wrong.** The product law states $\\log_b(M \\cdot N) = \\log_b M + \\log_b N$. It applies to a product, NOT a sum. There is no law for $\\log(M + N)$.\n\nCorrect answer:\n$$\\log_2(8+8) = \\log_2 16 = \\log_2 2^4 = 4$$",
+    "key_concept": "$\\log(M+N) \\neq \\log M + \\log N$ — the product law requires a product, not a sum"
+  },
+  {
+    "id": "log_exp-q013",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Given $\\log 2 = 0.301$ and $\\log 3 = 0.477$, evaluate $\\log 18$ without a calculator.",
+    "answer": "$$\\log 18 = \\log(9 \\cdot 2) = \\log 3^2 + \\log 2 = 2(0.477) + 0.301 = 0.954 + 0.301 = 1.255$$",
+    "key_concept": "Factor the argument into parts whose logs are known, then apply product and power laws"
+  },
+  {
+    "id": "log_exp-q014",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Given $\\log_4 5 = x$ and $\\log_4 3 = y$, express $\\log_4 \\dfrac{36}{5}$ in terms of $x$ and $y$.",
+    "answer": "$$\\log_4 \\frac{36}{5} = \\log_4 36 - \\log_4 5 = \\log_4(4 \\cdot 9) - x$$\n$$= \\log_4 4 + \\log_4 3^2 - x = 1 + 2\\log_4 3 - x = 1 + 2y - x$$",
+    "key_concept": "Factor the argument to use known log values; $\\log_4 4 = 1$ is useful"
+  },
+  {
+    "id": "log_exp-q015",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Simplify: $\\dfrac{1}{\\log_2 6} + \\dfrac{1}{\\log_5 6}$",
+    "answer": "Use $\\dfrac{1}{\\log_b n} = \\log_n b$:\n$$= \\log_6 2 + \\log_6 5$$\nProduct law (same base):\n$$= \\log_6(2 \\cdot 5) = \\log_6 10$$",
+    "key_concept": "Reciprocal base identity converts each fraction to a log; then same-base logs can be combined"
+  },
+  {
+    "id": "log_exp-q016",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Simplify: $\\dfrac{1}{\\log_2 6} + \\dfrac{1}{\\log_3 6} + \\dfrac{1}{\\log_5 6}$",
+    "answer": "Use $\\dfrac{1}{\\log_b n} = \\log_n b$:\n$$= \\log_6 2 + \\log_6 3 + \\log_6 5$$\nProduct law:\n$$= \\log_6(2 \\cdot 3 \\cdot 5) = \\log_6 30$$",
+    "key_concept": "Apply reciprocal identity to all three terms, then combine with the product law"
+  },
+  {
+    "id": "log_exp-q017",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\log_4(x-6) + \\log_4 x = 2$",
+    "answer": "Step 1 — Product law: $\\log_4[x(x-6)] = 2$\nStep 2 — Convert: $x(x-6) = 16$\nStep 3 — Solve: $x^2 - 6x - 16 = 0 \\Rightarrow (x-8)(x+2) = 0$\n$x = 8$ or $x = -2$\nStep 4 — Check: $x = -2$ makes $\\log_4(-8)$ — undefined. **Reject.**\n$$\\boxed{x = 8}$$",
+    "key_concept": "Combine logs, convert to exponential form, solve quadratic, check domain — never skip the check"
+  },
+  {
+    "id": "log_exp-q018",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\log_{49} 7 - \\log_8 64 = x$",
+    "answer": "Evaluate each term:\n$$\\log_{49} 7 = \\log_{7^2} 7 = \\frac{1}{2}$$\n$$\\log_8 64 = \\log_{2^3} 2^6 = \\frac{6}{3} = 2$$\n$$x = \\frac{1}{2} - 2 = -\\frac{3}{2}$$",
+    "key_concept": "Evaluate each log separately by rewriting base and argument as powers of the same number"
+  },
+  {
+    "id": "log_exp-q019",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Nested Logarithms",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\log_5(\\log_3 x) = 0$",
+    "answer": "Step 1: $5^0 = \\log_3 x \\Rightarrow 1 = \\log_3 x$\nStep 2: $3^1 = x \\Rightarrow x = 3$\n\nCheck: $\\log_3 3 = 1$ and $\\log_5(1) = 0$ ✓\n\n$$\\boxed{x = 3}$$",
+    "key_concept": "Peel one log layer at a time from the outside in, converting to exponential form each time"
+  },
+  {
+    "id": "log_exp-q020",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Nested Logarithms",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve: $\\log_4(\\log_3(\\log_2 x)) = 0$",
+    "answer": "Step 1: $4^0 = \\log_3(\\log_2 x) \\Rightarrow 1 = \\log_3(\\log_2 x)$\nStep 2: $3^1 = \\log_2 x \\Rightarrow 3 = \\log_2 x$\nStep 3: $2^3 = x \\Rightarrow x = 8$\n\n$$\\boxed{x = 8}$$",
+    "key_concept": "Three-layer nested log: apply the outside-in strategy three times, each time converting the outermost log to exponential form"
+  },
+  {
+    "id": "log_exp-q021",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve: $3^x + 1 = 2 \\cdot 3^{-x}$",
+    "answer": "Step 1 — Multiply both sides by $3^x$ to clear $3^{-x}$:\n$$(3^x)^2 + 3^x = 2$$\nStep 2 — Let $u = 3^x$:\n$$u^2 + u - 2 = 0 \\Rightarrow (u+2)(u-1) = 0$$\nStep 3 — $u = -2$ is impossible (exponential > 0). $u = 1 \\Rightarrow 3^x = 3^0 \\Rightarrow x = 0$\n\n$$\\boxed{x = 0}$$",
+    "key_concept": "Multiply by $3^x$ to clear negative exponent, substitute $u = 3^x$ to reduce to quadratic"
+  },
+  {
+    "id": "log_exp-q022",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve: $2^{2x} - 5 \\cdot 2^x + 4 = 0$",
+    "answer": "Note $2^{2x} = (2^x)^2$. Let $u = 2^x$:\n$$u^2 - 5u + 4 = 0 \\Rightarrow (u-4)(u-1) = 0$$\n$u = 4$ or $u = 1$\n\nBack-substitute:\n- $2^x = 4 = 2^2 \\Rightarrow x = 2$\n- $2^x = 1 = 2^0 \\Rightarrow x = 0$\n\n$$\\boxed{x = 2 \\text{ or } x = 0}$$",
+    "key_concept": "Recognize $2^{2x} = (2^x)^2$ and substitute $u = 2^x$ to get a factorable quadratic"
+  },
+  {
+    "id": "log_exp-q023",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\dfrac{5^{x^2}}{(5^x)^2} = 125$",
+    "answer": "Simplify left side: $\\dfrac{5^{x^2}}{5^{2x}} = 5^{x^2 - 2x}$\n\nRight side: $125 = 5^3$\n\n$$x^2 - 2x = 3 \\Rightarrow x^2 - 2x - 3 = 0 \\Rightarrow (x-3)(x+1) = 0$$\n\n$$x = 3 \\text{ or } x = -1$$",
+    "key_concept": "Simplify using quotient rule for exponents, then equate the exponents and solve the resulting quadratic"
+  },
+  {
+    "id": "log_exp-q024",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "difficulty": "medium",
+    "type": "word-problem",
+    "prompt": "A bank account pays 6% annual interest compounded annually. If you invest \\$1000, how much do you have after 10 years? Use $A = P(1+r)^t$.",
+    "answer": "$$A = 1000(1 + 0.06)^{10} = 1000(1.06)^{10} \\approx 1000(1.7908) \\approx \\$1790.85$$",
+    "key_concept": "Identify $P$, $r$ (as a decimal), and $t$; substitute into $A = P(1+r)^t$"
+  },
+  {
+    "id": "log_exp-q025",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A population grows continuously and triples in 8 years. Write the growth rate $r$ as an expression involving $\\ln$, and then find how many years until the population is 10 times its original size.",
+    "answer": "From tripling in 8 years: $3P = Pe^{8r} \\Rightarrow 3 = e^{8r} \\Rightarrow r = \\dfrac{\\ln 3}{8}$\n\nFor 10× growth:\n$$10 = e^{rt} \\Rightarrow \\ln 10 = \\frac{\\ln 3}{8} \\cdot t \\Rightarrow t = \\frac{8\\ln 10}{\\ln 3} \\approx \\frac{8(2.3026)}{1.0986} \\approx 16.77 \\text{ years}$$",
+    "key_concept": "Find $r$ from the first condition, then use the same $r$ in the second equation to solve for $t$"
+  }
+]

@@ -1,0 +1,1754 @@
+[
+  {
+    "id": "radicals_complex-001",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rational Exponents",
+    "front": "What is the relationship between $\\sqrt[n]{a^m}$ and rational exponents?",
+    "back": "$\\sqrt[n]{a^m} = a^{m/n}$\n\nThe index $n$ becomes the denominator of the exponent. The power $m$ becomes the numerator.\n\nExample: $\\sqrt[3]{x^2} = x^{2/3}$",
+    "type": "formula"
+  },
+  {
+    "id": "radicals_complex-002",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rational Exponents",
+    "front": "How do you evaluate $a^{m/n}$? Which order should you use?",
+    "back": "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m = \\sqrt[n]{a^m}$\n\nTake the root **first**, then apply the power. This keeps the numbers smaller.\n\nExample: $8^{2/3} = (\\sqrt[3]{8})^2 = 2^2 = 4$",
+    "type": "procedure"
+  },
+  {
+    "id": "radicals_complex-003",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Simplifying Radicals",
+    "front": "When is a radical expression fully simplified?",
+    "back": "A radical $\\sqrt[n]{a}$ is simplified when:\n1. No factor under the radical is a perfect $n$th power (other than 1)\n2. No fractions under the radical\n3. No radicals in the denominator",
+    "type": "definition"
+  },
+  {
+    "id": "radicals_complex-004",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Simplifying Radicals",
+    "front": "How do you simplify $\\sqrt{72}$?",
+    "back": "Find the largest perfect square factor:\n$$\\sqrt{72} = \\sqrt{36 \\cdot 2} = \\sqrt{36} \\cdot \\sqrt{2} = 6\\sqrt{2}$$\n\nStrategy: factor out perfect squares (pairs for square roots, triples for cube roots).",
+    "type": "example"
+  },
+  {
+    "id": "radicals_complex-005",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Product and Quotient Rules",
+    "front": "State the product rule and quotient rule for radicals.",
+    "back": "**Product rule:** $\\sqrt[n]{a} \\cdot \\sqrt[n]{b} = \\sqrt[n]{ab}$\n\n**Quotient rule:** $\\dfrac{\\sqrt[n]{a}}{\\sqrt[n]{b}} = \\sqrt[n]{\\dfrac{a}{b}}$\n\nThese only apply when the **index is the same**.",
+    "type": "formula"
+  },
+  {
+    "id": "radicals_complex-006",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Adding and Subtracting Radicals",
+    "front": "When can you add or subtract radicals? What must be true?",
+    "back": "You can only add/subtract **like radicals** \u2014 same index AND same radicand.\n\n$3\\sqrt{5} + 7\\sqrt{5} = 10\\sqrt{5}$ \u2713\n\n$\\sqrt{2} + \\sqrt{3}$ cannot be simplified \u2014 unlike terms.\n\nAlways simplify each radical first; unlike-looking terms sometimes become like terms.",
+    "type": "definition"
+  },
+  {
+    "id": "radicals_complex-007",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Multiplying Radicals",
+    "front": "What is $(\\sqrt{a} + \\sqrt{b})(\\sqrt{a} - \\sqrt{b})$?",
+    "back": "$(\\sqrt{a} + \\sqrt{b})(\\sqrt{a} - \\sqrt{b}) = a - b$\n\nDifference of squares pattern \u2014 the result is always rational (no radical) if $a$ and $b$ are rational. This is the key pattern used to rationalize binomial denominators.",
+    "type": "formula"
+  },
+  {
+    "id": "radicals_complex-008",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rationalizing Denominators",
+    "front": "How do you rationalize a monomial denominator like $\\dfrac{5}{\\sqrt{3}}$?",
+    "back": "Multiply numerator and denominator by the radical:\n$$\\frac{5}{\\sqrt{3}} \\cdot \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{5\\sqrt{3}}{3}$$\n\nFor $\\sqrt[3]{a}$ denominators, multiply by $\\sqrt[3]{a^2}$ to complete the cube.",
+    "type": "procedure"
+  },
+  {
+    "id": "radicals_complex-009",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rationalizing Denominators",
+    "front": "How do you rationalize a binomial denominator like $\\dfrac{4}{2 + \\sqrt{3}}$?",
+    "back": "Multiply by the **conjugate** of the denominator:\n$$\\frac{4}{2+\\sqrt{3}} \\cdot \\frac{2-\\sqrt{3}}{2-\\sqrt{3}} = \\frac{4(2-\\sqrt{3})}{4-3} = 4(2-\\sqrt{3}) = 8 - 4\\sqrt{3}$$\n\nThe conjugate of $a + \\sqrt{b}$ is $a - \\sqrt{b}$. Their product is $a^2 - b$.",
+    "type": "procedure"
+  },
+  {
+    "id": "radicals_complex-010",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "front": "What is an extraneous solution? Why do they occur in radical equations?",
+    "back": "An extraneous solution satisfies the squared equation but not the original radical equation.\n\nThey occur because squaring both sides loses sign information: if $\\sqrt{x} = -3$, there is no solution, but squaring gives $x = 9$, which appears to work.\n\n**Always check every solution in the original equation.**",
+    "type": "definition"
+  },
+  {
+    "id": "radicals_complex-011",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "front": "What are the steps for solving a radical equation?",
+    "back": "1. Isolate one radical on one side\n2. Raise both sides to the power matching the index\n3. If another radical remains, isolate it and raise again\n4. Solve the resulting equation\n5. **Check ALL solutions in the original equation**\n6. Reject any extraneous solutions",
+    "type": "procedure"
+  },
+  {
+    "id": "radicals_complex-012",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "front": "Solve $\\sqrt{2x+1} = x - 1$.",
+    "back": "Square: $2x + 1 = (x-1)^2 = x^2 - 2x + 1$\n\n$0 = x^2 - 4x = x(x-4)$\n\n$x = 0$ or $x = 4$\n\nCheck $x = 0$: $\\sqrt{1} = 1$ but $0 - 1 = -1$. Extraneous.\n\nCheck $x = 4$: $\\sqrt{9} = 3$ and $4 - 1 = 3$. \u2713\n\nSolution: $x = 4$",
+    "type": "example"
+  },
+  {
+    "id": "radicals_complex-013",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Imaginary Unit",
+    "front": "Define $i$. What are $i^2$, $i^3$, and $i^4$?",
+    "back": "$i = \\sqrt{-1}$\n\n$i^2 = -1$\n\n$i^3 = i^2 \\cdot i = -i$\n\n$i^4 = (i^2)^2 = 1$\n\nThe pattern repeats with period 4: $i, -1, -i, 1, i, -1, -i, 1, \\ldots$",
+    "type": "definition"
+  },
+  {
+    "id": "radicals_complex-014",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Powers of i",
+    "front": "How do you find $i^n$ for large $n$?",
+    "back": "Divide $n$ by 4. Use the remainder:\n- Remainder 1: $i^n = i$\n- Remainder 2: $i^n = -1$\n- Remainder 3: $i^n = -i$\n- Remainder 0: $i^n = 1$\n\nExample: $i^{47}$ \u2014 $47 = 4(11) + 3$, remainder 3, so $i^{47} = -i$",
+    "type": "procedure"
+  },
+  {
+    "id": "radicals_complex-015",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Numbers",
+    "front": "What is a complex number? Define its real and imaginary parts.",
+    "back": "A complex number has the form $a + bi$ where $a, b \\in \\mathbb{R}$.\n\n- $a$ is the **real part**\n- $b$ is the **imaginary part** (the coefficient of $i$)\n\nWhen $b = 0$: purely real number.\nWhen $a = 0$: purely imaginary number ($bi$).\n\nAll real numbers are complex numbers with $b = 0$.",
+    "type": "definition"
+  },
+  {
+    "id": "radicals_complex-016",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Number Arithmetic",
+    "front": "How do you add and subtract complex numbers?",
+    "back": "Add/subtract real parts together, imaginary parts together:\n\n$(a + bi) + (c + di) = (a+c) + (b+d)i$\n\n$(a + bi) - (c + di) = (a-c) + (b-d)i$\n\nExample: $(3 + 5i) - (1 - 2i) = 2 + 7i$",
+    "type": "formula"
+  },
+  {
+    "id": "radicals_complex-017",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Number Arithmetic",
+    "front": "Multiply $(3 + 4i)(2 - i)$. Show the method.",
+    "back": "FOIL, then replace $i^2 = -1$:\n\n$= 6 - 3i + 8i - 4i^2$\n\n$= 6 + 5i - 4(-1)$\n\n$= 6 + 5i + 4 = 10 + 5i$",
+    "type": "example"
+  },
+  {
+    "id": "radicals_complex-018",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Conjugates",
+    "front": "What is the complex conjugate of $a + bi$? What is their product?",
+    "back": "The conjugate of $a + bi$ is $a - bi$.\n\n$(a + bi)(a - bi) = a^2 + b^2$\n\nThe product is always a **positive real number** (when $a + bi \\neq 0$). There are no $i$ terms because they cancel.",
+    "type": "formula"
+  },
+  {
+    "id": "radicals_complex-019",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Dividing Complex Numbers",
+    "front": "How do you divide complex numbers? What is $\\dfrac{2+3i}{1-2i}$?",
+    "back": "Multiply numerator and denominator by the **conjugate of the denominator**:\n\n$$\\frac{2+3i}{1-2i} \\cdot \\frac{1+2i}{1+2i} = \\frac{(2+3i)(1+2i)}{1+4} = \\frac{2+4i+3i-6}{5} = \\frac{-4+7i}{5}$$\n\n$$= -\\frac{4}{5} + \\frac{7}{5}i$$",
+    "type": "example"
+  },
+  {
+    "id": "radicals_complex-020",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rational vs. Irrational",
+    "front": "What is an irrational number? Give examples.",
+    "back": "A number that **cannot** be written as $\\dfrac{p}{q}$ (integers, $q \\neq 0$).\n\nIts decimal is non-terminating and non-repeating.\n\nExamples: $\\sqrt{2}$, $\\sqrt{3}$, $\\sqrt[3]{5}$, $\\pi$\n\n$\\sqrt{n}$ is irrational whenever $n$ is not a perfect square.",
+    "type": "definition"
+  },
+  {
+    "id": "radicals_complex-021",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Simplifying Radicals",
+    "front": "How do you simplify $\\sqrt[3]{128x^4y^7}$?",
+    "back": "Factor into perfect cubes times leftovers:\n\n$128 = 64 \\cdot 2$, $x^4 = x^3 \\cdot x$, $y^7 = y^6 \\cdot y$\n\n$$\\sqrt[3]{64x^3y^6 \\cdot 2xy} = 4xy^2\\sqrt[3]{2xy}$$\n\nPerfect cube factors (groups of 3) come outside; leftovers stay inside.",
+    "type": "example"
+  },
+  {
+    "id": "radicals_complex-022",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Imaginary Unit",
+    "front": "Simplify $\\sqrt{-18}$.",
+    "back": "$$\\sqrt{-18} = i\\sqrt{18} = i \\cdot 3\\sqrt{2} = 3i\\sqrt{2}$$\n\nRule: $\\sqrt{-a} = i\\sqrt{a}$ for $a > 0$. Simplify the positive part separately.",
+    "type": "example"
+  },
+  {
+    "id": "quadratic_functions-001",
+    "unit": "Quadratic Functions",
+    "topic": "Completing the Square",
+    "front": "What term do you add to $x^2 + bx$ to complete the square?",
+    "back": "Add $\\left(\\dfrac{b}{2}\\right)^2$\n\nThis makes a perfect square trinomial:\n$$x^2 + bx + \\left(\\frac{b}{2}\\right)^2 = \\left(x + \\frac{b}{2}\\right)^2$$\n\nExample: $x^2 + 6x + 9 = (x+3)^2$",
+    "type": "formula"
+  },
+  {
+    "id": "quadratic_functions-002",
+    "unit": "Quadratic Functions",
+    "topic": "Completing the Square",
+    "front": "What are the steps for solving $ax^2 + bx + c = 0$ by completing the square?",
+    "back": "1. Divide through by $a$ (if $a \\neq 1$)\n2. Move constant to right side\n3. Add $\\left(\\frac{b}{2a}\\right)^2$ to both sides\n4. Factor left side as $(x + \\frac{b}{2a})^2$\n5. Take $\\pm$ square root of both sides\n6. Solve for $x$",
+    "type": "procedure"
+  },
+  {
+    "id": "quadratic_functions-003",
+    "unit": "Quadratic Functions",
+    "topic": "Completing the Square",
+    "front": "Solve $x^2 - 6x + 5 = 0$ by completing the square.",
+    "back": "$x^2 - 6x = -5$\n\nAdd $9$: $x^2 - 6x + 9 = 4$\n\n$(x-3)^2 = 4$\n\n$x - 3 = \\pm 2$\n\n$x = 5$ or $x = 1$",
+    "type": "example"
+  },
+  {
+    "id": "quadratic_functions-004",
+    "unit": "Quadratic Functions",
+    "topic": "Quadratic Formula",
+    "front": "State the quadratic formula.",
+    "back": "For $ax^2 + bx + c = 0$:\n\n$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$\n\nMemorize this exactly. It gives the roots of any quadratic.",
+    "type": "formula"
+  },
+  {
+    "id": "quadratic_functions-005",
+    "unit": "Quadratic Functions",
+    "topic": "Discriminant",
+    "front": "What is the discriminant, and what does its sign tell you?",
+    "back": "The discriminant is $\\Delta = b^2 - 4ac$.\n\n$\\Delta > 0$: two distinct real roots\n$\\Delta = 0$: one real root (double root)\n$\\Delta < 0$: two complex conjugate roots, no real roots",
+    "type": "definition"
+  },
+  {
+    "id": "quadratic_functions-006",
+    "unit": "Quadratic Functions",
+    "topic": "Discriminant",
+    "front": "For what value of $k$ does $2x^2 + kx + 3 = 0$ have a double root?",
+    "back": "Set discriminant equal to zero:\n\n$k^2 - 4(2)(3) = 0$\n\n$k^2 = 24$\n\n$k = \\pm 2\\sqrt{6}$",
+    "type": "example"
+  },
+  {
+    "id": "quadratic_functions-007",
+    "unit": "Quadratic Functions",
+    "topic": "Equations in Quadratic Form",
+    "front": "What does it mean for an equation to be \"in quadratic form\"? How do you solve it?",
+    "back": "An equation is in quadratic form when it has three terms with the middle exponent exactly half the first.\n\nSubstitute $u = (\\text{repeated expression})$ to get $au^2 + bu + c = 0$. Solve for $u$, then back-substitute to find the original variable.\n\nExample: $x^4 + 5x^2 - 36 = 0 \\to$ let $u = x^2$",
+    "type": "procedure"
+  },
+  {
+    "id": "quadratic_functions-008",
+    "unit": "Quadratic Functions",
+    "topic": "Equations in Quadratic Form",
+    "front": "Solve $x^4 + 5x^2 - 36 = 0$.",
+    "back": "Let $u = x^2$: $u^2 + 5u - 36 = 0$\n\n$(u+9)(u-4) = 0$\n\n$u = -9$ or $u = 4$\n\nBack-substitute:\n- $x^2 = -9 \\implies x = \\pm 3i$\n- $x^2 = 4 \\implies x = \\pm 2$\n\nFour solutions: $2, -2, 3i, -3i$",
+    "type": "example"
+  },
+  {
+    "id": "quadratic_functions-009",
+    "unit": "Quadratic Functions",
+    "topic": "Vertex Form",
+    "front": "What is vertex form? What does each constant tell you?",
+    "back": "$$y = a(x-h)^2 + k$$\n\n- $(h, k)$ is the vertex\n- $x = h$ is the axis of symmetry\n- $a > 0$: opens upward, minimum at vertex\n- $a < 0$: opens downward, maximum at vertex\n- Larger $|a|$ means narrower parabola",
+    "type": "definition"
+  },
+  {
+    "id": "quadratic_functions-010",
+    "unit": "Quadratic Functions",
+    "topic": "Vertex Form",
+    "front": "How do you convert $y = ax^2 + bx + c$ to vertex form?",
+    "back": "**Method 1 \u2014 Complete the square:**\nFactor $a$ out of first two terms, complete the square inside, distribute back.\n\n**Method 2 \u2014 Vertex formula:**\n$$x_{\\text{vertex}} = -\\frac{b}{2a}, \\quad y_{\\text{vertex}} = f\\!\\left(-\\frac{b}{2a}\\right)$$\nThen write $y - k = a(x - h)^2$.",
+    "type": "procedure"
+  },
+  {
+    "id": "quadratic_functions-011",
+    "unit": "Quadratic Functions",
+    "topic": "Vertex Form",
+    "front": "Write $y = 2x^2 + 16x + 35$ in vertex form.",
+    "back": "$y = 2(x^2 + 8x) + 35$\n\n$= 2(x^2 + 8x + 16 - 16) + 35$\n\n$= 2(x+4)^2 - 32 + 35$\n\n$= 2(x+4)^2 + 3$\n\nVertex: $(-4, 3)$, minimum.",
+    "type": "example"
+  },
+  {
+    "id": "quadratic_functions-012",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "front": "What are the key features to label when graphing a parabola?",
+    "back": "1. **Vertex** $(h, k)$ \u2014 turning point\n2. **Axis of symmetry** $x = h$\n3. **$y$-intercept** $(0, c)$\n4. **$x$-intercepts/zeros** (if they exist)\n5. **Direction**: up ($a > 0$) or down ($a < 0$)\n6. **Domain**: all reals\n7. **Range**: $y \\geq k$ (up) or $y \\leq k$ (down)",
+    "type": "definition"
+  },
+  {
+    "id": "quadratic_functions-013",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "front": "For $y = ax^2 + bx + c$: how do you determine the sign of $b$ from the graph?",
+    "back": "Use $x_{\\text{vertex}} = -\\dfrac{b}{2a}$.\n\n- If vertex is to the **right** of $y$-axis and $a > 0$: $-b/(2a) > 0 \\implies b < 0$\n- If vertex is to the **left** of $y$-axis and $a > 0$: $b > 0$\n- If vertex is **on** the $y$-axis: $b = 0$\n\nAlways consider the sign of $a$ when reasoning about $b$.",
+    "type": "procedure"
+  },
+  {
+    "id": "quadratic_functions-014",
+    "unit": "Quadratic Functions",
+    "topic": "Writing Quadratic Equations",
+    "front": "How do you write a quadratic equation given its roots $r$ and $s$?",
+    "back": "$y = a(x - r)(x - s)$ for any nonzero $a$.\n\nIf given an additional point on the parabola, substitute it to solve for $a$.\n\nAlternatively, use Vieta's:\n$$y = a(x^2 - (r+s)x + rs)$$",
+    "type": "procedure"
+  },
+  {
+    "id": "quadratic_functions-015",
+    "unit": "Quadratic Functions",
+    "topic": "Writing Quadratic Equations",
+    "front": "Find the quadratic with $y$-intercept $2$ and $x$-intercepts $1$ and $5$.",
+    "back": "$y = a(x-1)(x-5)$\n\nPlug in $(0,2)$: $2 = a(-1)(-5) = 5a \\implies a = \\dfrac{2}{5}$\n\n$$y = \\frac{2}{5}x^2 - \\frac{12}{5}x + 2$$",
+    "type": "example"
+  },
+  {
+    "id": "quadratic_functions-016",
+    "unit": "Quadratic Functions",
+    "topic": "Vieta's Formulas",
+    "front": "State Vieta's formulas for $ax^2 + bx + c = 0$ with roots $r$ and $s$.",
+    "back": "$$r + s = -\\frac{b}{a} \\qquad rs = \\frac{c}{a}$$\n\nMemonic: sum is $-b/a$, product is $c/a$.\n\nUseful for: writing equations from roots, finding unknowns, verifying solutions.",
+    "type": "formula"
+  },
+  {
+    "id": "quadratic_functions-017",
+    "unit": "Quadratic Functions",
+    "topic": "Vieta's Formulas",
+    "front": "Find a quadratic with integral coefficients having roots $\\dfrac{1+\\sqrt{3}}{4}$ and $\\dfrac{1-\\sqrt{3}}{4}$.",
+    "back": "Sum $= \\dfrac{1}{2}$, Product $= \\dfrac{1-3}{16} = -\\dfrac{1}{8}$\n\n$y = a\\left(x^2 - \\dfrac{1}{2}x - \\dfrac{1}{8}\\right)$\n\nLet $a = 8$: $y = 8x^2 - 4x - 1$",
+    "type": "example"
+  },
+  {
+    "id": "quadratic_functions-018",
+    "unit": "Quadratic Functions",
+    "topic": "Optimization",
+    "front": "How do you find the maximum or minimum of a quadratic word problem?",
+    "back": "1. Define a single variable\n2. Write the objective quantity as a quadratic function of that variable\n3. Find the vertex: $x = -b/(2a)$\n4. The vertex value is the max (if $a < 0$) or min (if $a > 0$)\n\nAlternatively, complete the square to write in vertex form and read off the vertex.",
+    "type": "procedure"
+  },
+  {
+    "id": "quadratic_functions-019",
+    "unit": "Quadratic Functions",
+    "topic": "Optimization",
+    "front": "A rectangle has perimeter $20$ cm. What dimensions maximize its area?",
+    "back": "Let $w$ = width. Length $= 10 - w$.\n\n$A = w(10-w) = -(w-5)^2 + 25$\n\nMaximum area $25$ cm\u00b2 at $w = 5$ cm.\n\nThe optimal rectangle is a **square**.",
+    "type": "example"
+  },
+  {
+    "id": "quadratic_functions-020",
+    "unit": "Quadratic Functions",
+    "topic": "Completing the Square",
+    "front": "Solve $\\frac{1}{2}y^2 - 3y - 2 = 0$ by completing the square.",
+    "back": "Multiply through by 2: $y^2 - 6y - 4 = 0$\n\n$y^2 - 6y = 4$\n\nAdd $9$: $y^2 - 6y + 9 = 13$\n\n$(y-3)^2 = 13$\n\n$$y = 3 \\pm \\sqrt{13}$$",
+    "type": "example"
+  },
+  {
+    "id": "quadratic_functions-021",
+    "unit": "Quadratic Functions",
+    "topic": "Writing Quadratic Equations",
+    "front": "The axis of symmetry is $x = 1$ and one root is $-4$. What is the other root?",
+    "back": "Roots are symmetric about the axis of symmetry.\n\nDistance from $-4$ to $1$ is $5$.\n\nOther root: $1 + 5 = 6$.\n\nIn general: if one root is $r$ and axis is $x = h$, the other root is $2h - r$.",
+    "type": "procedure"
+  },
+  {
+    "id": "quadratic_functions-022",
+    "unit": "Quadratic Functions",
+    "topic": "Discriminant",
+    "front": "How do you read the discriminant from a graph?",
+    "back": "Count the $x$-intercepts:\n- **Two** $x$-intercepts: $b^2 - 4ac > 0$\n- **One** $x$-intercept (vertex touches axis): $b^2 - 4ac = 0$\n- **Zero** $x$-intercepts: $b^2 - 4ac < 0$",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-001",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Polynomial Division",
+    "front": "What is the Division Algorithm for polynomials?",
+    "back": "If $P(x)$ is divided by $D(x)$, then $P(x) = D(x) \\cdot Q(x) + R$, where $Q(x)$ is the quotient and $R$ is the remainder. Equivalently: $\\dfrac{P(x)}{D(x)} = Q(x) + \\dfrac{R}{D(x)}$.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-002",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Polynomial Long Division",
+    "front": "What do you do when a degree is missing from the dividend in polynomial long division?",
+    "back": "Write $0$ as a placeholder coefficient for that term. For example, $x^3 + 5$ should be written as $x^3 + 0x^2 + 0x + 5$. Skipping this step causes all subsequent columns to misalign.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-003",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Synthetic Division",
+    "front": "When can you use synthetic division, and what goes in the box?",
+    "back": "Synthetic division works only when the divisor is a **linear** factor of the form $(x - c)$. The value $c$ goes in the box \u2014 not the coefficient. For $(x - 3)$, write $3$; for $(x + 2)$, write $-2$.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-004",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Synthetic Division",
+    "front": "Describe the synthetic division procedure step by step.",
+    "back": "1. Write $c$ in the box and list the coefficients of the dividend (insert $0$ for missing terms).\n2. Bring down the first coefficient.\n3. Multiply it by $c$, write the product under the next coefficient, add.\n4. Repeat: multiply the new bottom number by $c$, write under next coefficient, add.\n5. The last number is the remainder. The others are coefficients of the quotient (one degree lower than dividend).",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-005",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Synthetic Division",
+    "front": "How do you use synthetic division when the divisor is $2x + 3$ (not monic)?",
+    "back": "Factor out $2$: $2x + 3 = 2\\left(x + \\frac{3}{2}\\right)$. Do synthetic division using $c = -\\frac{3}{2}$. Then multiply the quotient by $\\frac{1}{2}$ to account for the factor of $2$.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-006",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Remainder Theorem",
+    "front": "State the Remainder Theorem.",
+    "back": "When $P(x)$ is divided by $(x - c)$, the remainder equals $P(c)$.\n\nProof sketch: $P(x) = Q(x)(x-c) + R$. Let $x = c$: $P(c) = Q(c) \\cdot 0 + R = R$.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-007",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Remainder Theorem",
+    "front": "What is the remainder when $P(x) = 2x^3 - 7x^2 + 6x - 3$ is divided by $(x-3)$?",
+    "back": "$P(3) = 2(27) - 7(9) + 6(3) - 3 = 54 - 63 + 18 - 3 = 6$.\n\nThe remainder is $6$. You can verify this by running synthetic division with $c = 3$ \u2014 the last entry in the bottom row will be $6$.",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-008",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Factor Theorem",
+    "front": "State the Factor Theorem.",
+    "back": "$(x - c)$ is a factor of $P(x)$ if and only if $P(c) = 0$.\n\nThis is the Remainder Theorem applied to the special case $R = 0$. It means: $c$ is a root of $P$ $\\Leftrightarrow$ $(x-c)$ is a factor of $P$.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-009",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Factor Theorem",
+    "front": "The polynomial $P(x) = x^3 - 2x^2 - x + 2$ has $x = -1$ as a root. Use this to factor $P(x)$ completely.",
+    "back": "Since $P(-1) = 0$, $(x+1)$ is a factor. Synthetic division:\n```\n-1 | 1  -2  -1   2\n   |    -1   3  -2\n   | 1  -3   2   0\n```\n$P(x) = (x+1)(x^2 - 3x + 2) = (x+1)(x-2)(x-1)$\n\nRoots: $x = -1, 1, 2$",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-010",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Rational Root Theorem",
+    "front": "State the Rational Root Theorem.",
+    "back": "If $P(x) = a_n x^n + \\cdots + a_0$ has integer coefficients and $\\dfrac{p}{q}$ (in lowest terms) is a rational root, then:\n- $p$ divides $a_0$ (the constant term)\n- $q$ divides $a_n$ (the leading coefficient)",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-011",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Rational Root Theorem",
+    "front": "List all possible rational roots of $P(x) = 6x^3 - 7x^2 - x + 2$.",
+    "back": "Factors of $2$: $\\pm 1, \\pm 2$. Factors of $6$: $\\pm 1, \\pm 2, \\pm 3, \\pm 6$.\n\nPossible roots: $\\pm 1, \\pm 2, \\pm \\frac{1}{2}, \\pm \\frac{1}{3}, \\pm \\frac{1}{6}, \\pm \\frac{2}{3}$\n\nCommon error: listing only $\\pm 1, \\pm 2$ and forgetting fractions from the leading coefficient.",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-012",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Solving Cubics/Quartics",
+    "front": "What is the step-by-step strategy for finding all roots of a cubic or quartic polynomial?",
+    "back": "1. List all possible rational roots using the Rational Root Theorem.\n2. Test candidates using $P(c) = 0$ or synthetic division until a root $c$ is found.\n3. Factor out $(x - c)$ using synthetic division.\n4. If the depressed polynomial is degree 2, factor or use the quadratic formula.\n5. If degree $> 2$, repeat from step 2.\n6. Apply Conjugate Root Theorem to identify complex/irrational root pairs.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-013",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Solving Cubics/Quartics",
+    "front": "Find all roots of $P(x) = 2x^3 - 5x^2 - 4x + 3$.",
+    "back": "Candidates include $3$. Test: synthetic with $c=3$:\n```\n3 | 2  -5  -4   3\n  |     6   3  -3\n  | 2   1  -1   0\n```\n$P(x) = (x-3)(2x^2 + x - 1) = (x-3)(2x-1)(x+1)$\n\nRoots: $x = 3, \\frac{1}{2}, -1$",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-014",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Conjugate Root Theorem",
+    "front": "State the Conjugate Root Theorem (for complex roots).",
+    "back": "If $P(x)$ has **real** coefficients and $a + bi$ (with $b \\neq 0$) is a root, then $a - bi$ is also a root. Complex roots always come in conjugate pairs $a \\pm bi$.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-015",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Conjugate Root Theorem",
+    "front": "State the Conjugate Root Theorem for irrational roots.",
+    "back": "If $P(x)$ has **rational** coefficients and $a + \\sqrt{b}$ is a root, then $a - \\sqrt{b}$ is also a root. Irrational roots of the form $a \\pm \\sqrt{b}$ come in conjugate pairs.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-016",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Conjugate Root Theorem",
+    "front": "A degree-4 polynomial with real coefficients has roots $1 + 2i$ and $\\sqrt{5}$. What are all four roots?",
+    "back": "By the Conjugate Root Theorem:\n- Since $1 + 2i$ is a root and coefficients are real, $1 - 2i$ is also a root.\n- Since $\\sqrt{5}$ is irrational, $-\\sqrt{5}$ is also a root.\n\nAll four roots: $1+2i,\\; 1-2i,\\; \\sqrt{5},\\; -\\sqrt{5}$",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-017",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Direct Variation",
+    "front": "What does it mean for $y$ to vary directly with $x$? Give the equation and describe the graph.",
+    "back": "$y = kx$ where $k$ is the constant of variation. Note $k = \\dfrac{y}{x}$, which stays constant.\n\nThe graph is a **line through the origin**. When $x$ doubles, $y$ doubles.",
+    "type": "definition"
+  },
+  {
+    "id": "poly_variation-018",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Direct Variation",
+    "front": "How do you solve a direct variation problem without finding $k$ explicitly?",
+    "back": "Set the ratios equal: $\\dfrac{y_1}{x_1} = \\dfrac{y_2}{x_2}$.\n\nThis works because both ratios equal the same constant $k$. Example: if $y = 7$ when $x = 23$, find $x$ when $y = 5$:\n$$\\frac{7}{23} = \\frac{5}{x} \\Rightarrow x = \\frac{115}{7}$$",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-019",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Inverse Variation",
+    "front": "What does it mean for $y$ to vary inversely with $x$? Give the equation and key property.",
+    "back": "$y = \\dfrac{k}{x}$, equivalently $xy = k$ (the product is constant).\n\nWhen $x$ doubles, $y$ is halved. To solve: $x_1 y_1 = x_2 y_2$.",
+    "type": "definition"
+  },
+  {
+    "id": "poly_variation-020",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Joint Variation",
+    "front": "What does '$y$ varies jointly with $x$ and $z$' mean?",
+    "back": "$y = kxz$\n\n$y$ is directly proportional to the **product** $xz$. All three variables are multiplied together with the constant $k$.",
+    "type": "definition"
+  },
+  {
+    "id": "poly_variation-021",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Combined Variation",
+    "front": "Translate: '$y$ varies directly with $x^2$ and inversely with $z$.' Give the equation.",
+    "back": "$$y = \\frac{kx^2}{z}$$\n\nDirect variation goes in the numerator; inverse variation goes in the denominator.",
+    "type": "formula"
+  },
+  {
+    "id": "poly_variation-022",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Combined Variation",
+    "front": "What are the steps for solving any variation word problem?",
+    "back": "1. Identify the type: direct, inverse, joint, or combined.\n2. Write the general equation with constant $k$ (e.g., $y = kx^2/z$).\n3. Substitute the given values to find $k$.\n4. Rewrite the equation with $k$ substituted in.\n5. Substitute the new values to find the answer.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-023",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Equations in Quadratic Form",
+    "front": "What does it mean for an equation to be 'in quadratic form,' and how do you solve it?",
+    "back": "An equation is in quadratic form when a substitution $B = f(x)$ turns it into $aB^2 + bB + c = 0$.\n\nSteps:\n1. Identify the repeated expression and let $B = $ that expression.\n2. Rewrite as a quadratic in $B$.\n3. Solve for $B$ (factor or quadratic formula).\n4. Back-substitute to solve for $x$.",
+    "type": "procedure"
+  },
+  {
+    "id": "poly_variation-024",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Equations in Quadratic Form",
+    "front": "Solve $x^{-4} + 5x^{-2} - 36 = 0$ using substitution.",
+    "back": "Let $B = x^{-2}$, so $B^2 = x^{-4}$:\n$$B^2 + 5B - 36 = 0 \\Rightarrow (B+9)(B-4) = 0$$\n$B = -9$: $x^{-2} = -9 \\Rightarrow x = \\pm\\frac{i}{3}$\n$B = 4$: $x^{-2} = 4 \\Rightarrow x = \\pm\\frac{1}{2}$",
+    "type": "example"
+  },
+  {
+    "id": "poly_variation-025",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Equations in Quadratic Form",
+    "front": "When solving $3|x|^2 - 7|x| - 5 = 0$, you get $|x| \\approx 2.91$ and $|x| \\approx -0.57$. What do you do with the negative value?",
+    "back": "Discard it. The absolute value $|x|$ is always $\\geq 0$, so a negative value of $B = |x|$ produces no real solutions. Only $|x| = 2.91$ yields answers: $x \\approx \\pm 2.91$.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-001",
+    "unit": "Rational Functions",
+    "topic": "Definition",
+    "front": "What is a rational function? What must you always do before analyzing one?",
+    "back": "A rational function is $f(x) = \\dfrac{P(x)}{Q(x)}$ where $P$ and $Q$ are polynomials and $Q(x) \\neq 0$.\n\nBefore analyzing (asymptotes, holes, intercepts), **always factor both numerator and denominator completely**. Everything else flows from the factored form.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-002",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "front": "What is a hole in a rational function and how do you find it?",
+    "back": "A **hole** occurs when the same factor appears in both numerator and denominator and cancels.\n\n**Steps:**\n1. Factor numerator and denominator.\n2. Identify any canceling factors.\n3. $x$-value of hole = where canceled factor $= 0$.\n4. $y$-value = plug that $x$ into the **simplified** (after canceling) function.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-003",
+    "unit": "Rational Functions",
+    "topic": "Holes vs. Vertical Asymptotes",
+    "front": "What is the key difference between a hole and a vertical asymptote?",
+    "back": "**Hole**: the factor causing it appears in BOTH numerator and denominator \u2192 it cancels \u2192 open circle on graph.\n\n**Vertical Asymptote**: the factor appears ONLY in the denominator (after cancellation) \u2192 graph blows up to $\\pm\\infty$.\n\nAlways cancel first. Then: remaining denominator zeros = VAs.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-004",
+    "unit": "Rational Functions",
+    "topic": "Vertical Asymptotes",
+    "front": "How do you find vertical asymptotes of a rational function?",
+    "back": "1. Factor and cancel any holes.\n2. Set the **remaining denominator** $= 0$ and solve for $x$.\n\nThose $x$-values are the vertical asymptotes. Draw them as dashed vertical lines on the graph.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-005",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "front": "State the three rules for horizontal asymptotes of $f(x) = \\dfrac{P(x)}{Q(x)}$.",
+    "back": "Let $n$ = degree of $P$, $m$ = degree of $Q$:\n\n| Case | HA |\n|------|----|\n| $n < m$ | $y = 0$ |\n| $n = m$ | $y = \\dfrac{\\text{leading coeff of }P}{\\text{leading coeff of }Q}$ |\n| $n > m$ | No horizontal asymptote |",
+    "type": "formula"
+  },
+  {
+    "id": "rational_functions-006",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "front": "Memory trick for the three HA cases.",
+    "back": "'Bottom heavy' ($n < m$): $y = 0$ \u2014 the bottom wins, the function shrinks to $0$.\n\n'Equal degrees' ($n = m$): HA = ratio of leading coefficients.\n\n'Top heavy' ($n > m$): No HA \u2014 the function grows without bound (may have a slant asymptote instead).",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-007",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "front": "Can a rational function cross its horizontal asymptote?",
+    "back": "**Yes.** Unlike vertical asymptotes (which the graph never crosses), a function CAN cross its horizontal asymptote in the middle of the graph.\n\nThe HA only describes **end behavior** \u2014 what happens as $x \\to \\pm\\infty$. The behavior near the middle of the graph is determined by the actual function values.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-008",
+    "unit": "Rational Functions",
+    "topic": "Intercepts",
+    "front": "How do you find the $x$-intercepts and $y$-intercept of a rational function?",
+    "back": "**$x$-intercepts:** Set the numerator $= 0$ and solve. Exclude any $x$-values that are holes (where denominator also $= 0$).\n\n**$y$-intercept:** Set $x = 0$ and evaluate. No $y$-intercept if $x = 0$ is a VA or hole.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-009",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "front": "What is the purpose of sign analysis on a rational function?",
+    "back": "Sign analysis tells you whether $f(x) > 0$ or $f(x) < 0$ in each interval between the critical $x$-values (zeros of numerator and denominator).\n\nThis tells you whether the graph is above or below the $x$-axis in each region, which determines the shape of the sketch.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-010",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "front": "Describe the sign analysis procedure for a rational function.",
+    "back": "1. Find all **sign-post values**: zeros of the numerator (where $f = 0$) and zeros of the denominator (where $f$ is undefined, i.e., VAs or holes).\n2. Plot them on a number line. They divide it into intervals.\n3. Pick a test value in each interval.\n4. Evaluate the sign (positive or negative) of $f$ at each test value.\n5. Record $+$ or $-$ in each interval.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-011",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "front": "List all 8 steps for graphing a rational function from scratch.",
+    "back": "1. **Factor** numerator and denominator.\n2. **Cancel** common factors \u2192 mark holes as open circles.\n3. **VAs**: remaining denominator $= 0$; draw dashed vertical lines.\n4. **HA**: compare degrees (three cases); draw dashed horizontal line.\n5. **$x$-intercepts**: numerator $= 0$; plot filled points.\n6. **$y$-intercept**: set $x = 0$; plot filled point.\n7. **Sign analysis**: test each interval, record $+/-$.\n8. **Sketch**: use all above info; approach asymptotes from correct side.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-012",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "front": "Find the hole in $f(x) = \\dfrac{(x-3)^2(x+1)}{(x-1)(x+1)(x+2)^2}$.",
+    "back": "$(x+1)$ cancels from both numerator and denominator.\n\nHole at $x = -1$.\n\nSimplified function: $\\dfrac{(x-3)^2}{(x-1)(x+2)^2}$\n\nAt $x = -1$: $\\dfrac{(-4)^2}{(-2)(1)^2} = \\dfrac{16}{-2} = -8$\n\nHole at $(-1, -8)$.",
+    "type": "example"
+  },
+  {
+    "id": "rational_functions-013",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "front": "Analyze $f(x) = \\dfrac{x^2 - 4}{x^2 + 3x}$ completely (holes, VA, HA, intercepts).",
+    "back": "Factor: $\\dfrac{(x-2)(x+2)}{x(x+3)}$\n\n- No common factors \u2192 no holes\n- VA: $x = 0$, $x = -3$\n- HA: equal degrees \u2192 $y = \\frac{1}{1} = 1$\n- $x$-intercepts: $x = 2$, $x = -2$\n- $y$-intercept: $x = 0$ is VA \u2192 none",
+    "type": "example"
+  },
+  {
+    "id": "rational_functions-014",
+    "unit": "Rational Functions",
+    "topic": "Domain",
+    "front": "Are holes and vertical asymptotes both excluded from the domain of a rational function?",
+    "back": "**Yes.** The domain excludes ALL $x$-values where the original denominator equals zero \u2014 whether those points end up being holes or VAs.\n\nThe distinction between holes and VAs describes the graphical behavior, but both are excluded from the domain because dividing by zero is undefined.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-015",
+    "unit": "Rational Functions",
+    "topic": "Writing Equations",
+    "front": "How do you write the equation of a rational function from given conditions (asymptotes, intercepts, holes)?",
+    "back": "Work backwards:\n- VA at $x = a$: put $(x - a)$ in denominator\n- $x$-intercept at $x = b$: put $(x - b)$ in numerator\n- Hole at $x = c$: put $(x - c)$ in BOTH numerator and denominator\n- HA at $y = k$ (equal degrees): adjust leading coefficients so their ratio equals $k$\n- HA at $y = 0$: make numerator degree < denominator degree\n\nThen verify all conditions are satisfied.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-016",
+    "unit": "Rational Functions",
+    "topic": "Common Mistakes",
+    "front": "What is the most common error students make with rational functions?",
+    "back": "Calling a **hole a vertical asymptote** (or listing both when only one exists).\n\nIf the same factor appears in both numerator AND denominator, it CANCELS \u2192 HOLE (open circle).\n\nOnly factors that remain in the denominator AFTER cancellation give vertical asymptotes.\n\n**Fix**: Always cancel first. Then identify VAs from the remaining denominator.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-017",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "front": "What is the horizontal asymptote of $f(x) = \\dfrac{-2x^2 + 5}{3x^2 - 1}$?",
+    "back": "Equal degrees. Leading coefficient of numerator: $-2$. Leading coefficient of denominator: $3$.\n\n$$y = \\frac{-2}{3}$$\n\nWatch out: include the sign of the leading coefficients. Many students write $y = 2/3$ (positive), dropping the negative from the numerator.",
+    "type": "example"
+  },
+  {
+    "id": "rational_functions-018",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "front": "What happens to the sign of a rational function on either side of a vertical asymptote vs. a zero (x-intercept)?",
+    "back": "**At an $x$-intercept** (odd multiplicity): the function **changes sign** (crosses the $x$-axis).\n\n**At a VA** (odd multiplicity denominator factor): the function **changes sign** (goes from $+\\infty$ to $-\\infty$ or vice versa).\n\n**Even multiplicity**: the function does NOT change sign (touches and turns back). This applies to both even-power numerator factors and even-power denominator factors.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-019",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "front": "Analyze $f(x) = \\dfrac{2x^3 - 6x^2}{x^3 + 5x^2 + 6x}$ completely.",
+    "back": "Factor: $\\dfrac{2x^2(x-3)}{x(x+2)(x+3)}$. Cancel $x$.\n\nSimplified: $\\dfrac{2x(x-3)}{(x+2)(x+3)}$\n\n- Hole at $(0, 0)$\n- VA: $x = -2$, $x = -3$\n- HA: equal degrees \u2192 $y = 2$\n- $x$-intercept: $x = 3$\n- $y$-intercept: none ($x = 0$ is hole)\n- Domain: $x \\neq -3, -2, 0$",
+    "type": "example"
+  },
+  {
+    "id": "rational_functions-020",
+    "unit": "Rational Functions",
+    "topic": "Intercepts",
+    "front": "Why does $f(x) = \\dfrac{-2}{x^2 - 4}$ have no $x$-intercepts?",
+    "back": "An $x$-intercept requires the numerator to equal zero. The numerator here is $-2$, a nonzero constant.\n\nA nonzero constant can never equal zero, so the function has no $x$-intercepts.\n\nThis is also true of any rational function whose numerator is a nonzero constant.",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-001",
+    "unit": "Conic Sections",
+    "topic": "Distance and Midpoint",
+    "front": "Distance formula between $(x_1, y_1)$ and $(x_2, y_2)$",
+    "back": "$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$\nComes from the Pythagorean theorem: the legs of the right triangle have lengths $|x_2 - x_1|$ and $|y_2 - y_1|$.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-002",
+    "unit": "Conic Sections",
+    "topic": "Distance and Midpoint",
+    "front": "Midpoint formula between $(x_1, y_1)$ and $(x_2, y_2)$",
+    "back": "$$M = \\left(\\frac{x_1 + x_2}{2},\\ \\frac{y_1 + y_2}{2}\\right)$$\nAverage the $x$-coordinates and average the $y$-coordinates.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-003",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Standard form equation of a circle",
+    "back": "$$(x - h)^2 + (y - k)^2 = r^2$$\nCenter: $(h, k)$. Radius: $r$. The right-hand side is $r^2$, not $r$.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-004",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Circle tangent to a vertical line \u2014 how do you find the radius?",
+    "back": "If the circle has center $(h, k)$ and is tangent to the vertical line $x = a$, then:\n$$r = |h - a|$$\nThe radius equals the horizontal distance from the center to the line.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-005",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Circle from endpoints of a diameter \u2014 procedure",
+    "back": "1. Find the center: midpoint of the two endpoints.\n2. Find $r^2$: use the distance formula from the center to either endpoint.\n3. Write $(x-h)^2 + (y-k)^2 = r^2$.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-006",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Example: Write the equation of the circle with endpoints of a diameter $(-11, -17)$ and $(-5, -13)$.",
+    "back": "Center: $\\left(\\frac{-11+(-5)}{2}, \\frac{-17+(-13)}{2}\\right) = (-8, -15)$.\n\n$r^2 = (-5-(-8))^2 + (-13-(-15))^2 = 9 + 4 = 13$.\n\n$$(x+8)^2 + (y+15)^2 = 13$$",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-007",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Conic form of a vertical parabola (opens up/down)",
+    "back": "$$4c(y - k) = (x - h)^2$$\n- Vertex: $(h, k)$\n- Focus: $(h, k+c)$\n- Directrix: $y = k - c$\n- Opens up if $c > 0$, down if $c < 0$",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-008",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Conic form of a horizontal parabola (opens left/right)",
+    "back": "$$4c(x - h) = (y - k)^2$$\n- Vertex: $(h, k)$\n- Focus: $(h+c, k)$\n- Directrix: $x = h - c$\n- Opens right if $c > 0$, left if $c < 0$",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-009",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Relationship between vertex-form coefficient $a$ and focal parameter $c$",
+    "back": "$$a = \\frac{1}{4c} \\qquad \\Longleftrightarrow \\qquad c = \\frac{1}{4a}$$\nIn $y = a(x-h)^2 + k$, the coefficient $a$ controls width. Large $|a|$ \u2192 narrow parabola \u2192 small $|c|$ \u2192 focus close to vertex.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-010",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "How do you find $c$ from a given vertex and focus?",
+    "back": "$c$ is the **signed distance** from vertex to focus.\n- For a vertical parabola: $c = (\\text{focus } y) - (\\text{vertex } y)$. Positive $\\Rightarrow$ opens up.\n- For a horizontal parabola: $c = (\\text{focus } x) - (\\text{vertex } x)$. Positive $\\Rightarrow$ opens right.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-011",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "How do you find $c$ from a given vertex and directrix?",
+    "back": "The vertex is exactly halfway between the focus and directrix. So:\n- $c = (\\text{vertex coordinate}) - (\\text{directrix coordinate})$\nFor a vertical parabola: $c = k - (\\text{directrix } y)$. Positive $\\Rightarrow$ directrix is below vertex $\\Rightarrow$ opens up.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-012",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Procedure: Convert $y = ax^2 + bx + c_{\\text{const}}$ to conic form",
+    "back": "1. Factor $a$ from the $x$-terms: $y = a(x^2 + \\frac{b}{a}x) + c_{\\text{const}}$.\n2. Complete the square inside the parentheses.\n3. Balance: add $a \\cdot (\\text{CTS value})$ to the right side.\n4. You get $y - k = a(x-h)^2$; then $c_{\\text{focal}} = \\frac{1}{4a}$.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-013",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Example: Find vertex, focus, directrix of $y = -2x^2 + 16x - 32$.",
+    "back": "$y = -2(x^2 - 8x) - 32 = -2(x-4)^2$\n\nVertex $(4, 0)$. $a = -2$, $c = \\frac{1}{4(-2)} = -\\frac{1}{8}$ (opens down).\n\nFocus: $(4, 0 - \\frac{1}{8}) = (4, -\\frac{1}{8})$.\n\nDirectrix: $y = 0 + \\frac{1}{8} = \\frac{1}{8}$.",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-014",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Standard form of an ellipse",
+    "back": "$$\\frac{(x-h)^2}{a^2} + \\frac{(y-k)^2}{b^2} = 1, \\quad a > b > 0$$\n- $a^2$ is always the **larger** denominator.\n- If $a^2$ under $(x-h)^2$: horizontal major axis.\n- If $a^2$ under $(y-k)^2$: vertical major axis.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-015",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Ellipse key relationship: $a$, $b$, $c$",
+    "back": "$$c^2 = a^2 - b^2$$\n$c$ = distance from center to each focus. Since $c^2 < a^2$, the foci are always **inside** the ellipse between the vertices.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-016",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Ellipse vocabulary: vertices, co-vertices, foci",
+    "back": "- **Vertices**: endpoints of the major axis; distance $a$ from center.\n- **Co-vertices**: endpoints of the minor axis; distance $b$ from center.\n- **Foci**: the two interior special points; distance $c$ from center.\n\nFor horizontal major axis: vertices at $(h \\pm a, k)$, co-vertices at $(h, k \\pm b)$, foci at $(h \\pm c, k)$.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-017",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Focal radii property of an ellipse",
+    "back": "For **any** point $P$ on the ellipse, if $r_1$ and $r_2$ are the distances from $P$ to the two foci:\n$$r_1 + r_2 = 2a$$\nThis is the defining geometric property and is used to write equations from the sum of focal radii.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-018",
+    "unit": "Conic_sections",
+    "topic": "Ellipses",
+    "front": "Procedure: Write ellipse equation from foci and sum of focal radii",
+    "back": "1. Center = midpoint of the two foci.\n2. $2a = $ sum of focal radii; find $a$ and $a^2$.\n3. $c = $ distance from center to either focus; find $c^2$.\n4. $b^2 = a^2 - c^2$.\n5. Determine orientation (horizontal if foci share same $y$; vertical if same $x$).\n6. Write standard form.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-019",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Procedure: Convert ellipse from general form $Ax^2 + By^2 + Cx + Dy + E = 0$",
+    "back": "1. Identify as ellipse: $A$ and $B$ are both positive and unequal.\n2. Group $x$-terms and $y$-terms; move $E$ to right.\n3. Factor $A$ from $x$-group and $B$ from $y$-group.\n4. Complete the square in each group; add $A \\cdot (\\text{CTS}_x)$ and $B \\cdot (\\text{CTS}_y)$ to right side.\n5. Divide both sides so right side $= 1$.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-020",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Example: Convert $49x^2 + 9y^2 - 196x - 245 = 0$ to standard form.",
+    "back": "$49(x^2 - 4x + 4) + 9y^2 = 245 + 196$\n\n$49(x-2)^2 + 9y^2 = 441$\n\n$$\\frac{(x-2)^2}{9} + \\frac{y^2}{49} = 1$$\n\nCenter $(2,0)$. $a^2 = 49$ (vertical major axis). $b^2 = 9$. $c = 2\\sqrt{10}$.\nVertices: $(2, \\pm 7)$. Co-vertices: $(5, 0)$, $(-1, 0)$. Foci: $(2, \\pm 2\\sqrt{10})$.",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-021",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Standard form of a horizontal hyperbola",
+    "back": "$$\\frac{(x-h)^2}{a^2} - \\frac{(y-k)^2}{b^2} = 1$$\n- Opens left and right\n- Vertices: $(h \\pm a, k)$\n- Foci: $(h \\pm c, k)$\n- Asymptotes: $y - k = \\pm\\dfrac{b}{a}(x-h)$",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-022",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Standard form of a vertical hyperbola",
+    "back": "$$\\frac{(y-k)^2}{a^2} - \\frac{(x-h)^2}{b^2} = 1$$\n- Opens up and down\n- Vertices: $(h, k \\pm a)$\n- Foci: $(h, k \\pm c)$\n- Asymptotes: $y - k = \\pm\\dfrac{a}{b}(x-h)$",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-023",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Hyperbola key relationship: $a$, $b$, $c$",
+    "back": "$$c^2 = a^2 + b^2$$\n(Both terms **add** \u2014 the opposite of an ellipse where $c^2 = a^2 - b^2$.)\n$c > a$ always, so foci are always **outside** the vertices.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-024",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Focal radii property of a hyperbola",
+    "back": "For any point $P$ on the hyperbola:\n$$|r_1 - r_2| = 2a$$\nThe absolute **difference** of distances to the two foci is constant. This is used to write equations from the difference of focal radii.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-025",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Asymptote slope for horizontal vs. vertical hyperbola",
+    "back": "**Horizontal** hyperbola: asymptote slope $= \\pm\\dfrac{b}{a}$\n\n**Vertical** hyperbola: asymptote slope $= \\pm\\dfrac{a}{b}$\n\nMemory trick: $a$ is always the denominator of the **positive** term. For horizontal, the slope is $b$ over $a$; for vertical, flip it.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-026",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "What is the central rectangle of a hyperbola?",
+    "back": "A rectangle centered at $(h, k)$ with half-widths $a$ (in the direction of the transverse axis) and $b$ (in the direction of the conjugate axis). Its dimensions are $2a \\times 2b$ and its perimeter is $4a + 4b$. The asymptotes pass through the corners of this rectangle.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-027",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Procedure: Write hyperbola equation from foci and difference of focal radii",
+    "back": "1. Center = midpoint of foci.\n2. $2a = $ difference of focal radii; find $a$ and $a^2$.\n3. $c = $ distance from center to either focus; find $c^2$.\n4. $b^2 = c^2 - a^2$.\n5. Determine orientation (horizontal if foci share same $y$; vertical if same $x$).\n6. Write standard form.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-028",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Example: Find the equation of a hyperbola with foci $(-3,-2)$ and $(-3,8)$ and difference of focal radii 8.",
+    "back": "Center: $(-3, 3)$. $2a = 8 \\Rightarrow a = 4, a^2 = 16$.\n$c = 5$ (from center to focus), $c^2 = 25$.\n$b^2 = 25 - 16 = 9$. Vertical (foci share $x = -3$).\n\n$$\\frac{(y-3)^2}{16} - \\frac{(x+3)^2}{9} = 1$$\n\nAsymptotes: $y - 3 = \\pm\\frac{4}{3}(x+3)$.",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-029",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "How to classify a conic $Ax^2 + By^2 + Cx + Dy + E = 0$",
+    "back": "Look at the coefficients of $x^2$ and $y^2$:\n| Condition | Type |\n|---|---|\n| Only $x^2$ (no $y^2$) | Parabola (opens up/down) |\n| Only $y^2$ (no $x^2$) | Parabola (opens left/right) |\n| $A = B$, both same sign | Circle |\n| $A \\neq B$, both positive | Ellipse |\n| $A$ and $B$ opposite signs | Hyperbola |",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-030",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "Classify without computing: $3x^2 + 3y^2 - 6x + 12y - 9 = 0$",
+    "back": "Coefficients of $x^2$ and $y^2$ are both $3$ \u2014 equal and same sign.\n\n**Circle.** (Divide through by 3, complete the square to get center and radius.)",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-031",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "Classify without computing: $4x^2 - y^2 - 16x + 12 = 0$",
+    "back": "Coefficients are $+4$ on $x^2$ and $-1$ on $y^2$ \u2014 opposite signs.\n\n**Hyperbola.**",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-032",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "Procedure: Completing the square for conics \u2014 the critical step",
+    "back": "When you factor $A$ from the $x$-group and complete the square by adding $d^2$ inside:\n$$A(x^2 + px + d^2) \\quad \\text{adds } A \\cdot d^2 \\text{ to the left side}$$\nSo you must add $A \\cdot d^2$ (not just $d^2$) to the right side to maintain equality.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-033",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "front": "General method for solving a conic-line system",
+    "back": "1. Solve the linear equation for one variable.\n2. Substitute the expression into the conic equation.\n3. Solve the resulting quadratic (factor or quadratic formula).\n4. Back-substitute each solution to find the paired coordinate.\n5. Check your answers in both original equations.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-034",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "front": "General method for solving a two-conic system",
+    "back": "When both equations are quadratic:\n1. Look for a way to subtract or add the equations to eliminate a squared term.\n2. Solve the resulting simpler equation for one variable.\n3. Substitute back into either original equation for the other variable.\n4. List all solution pairs.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-035",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "front": "Example: Solve the system $4x^2 + y^2 = 25$ and $2x + y = -1$.",
+    "back": "From the line: $y = -1 - 2x$. Substitute:\n$4x^2 + (1 + 4x + 4x^2) = 25$\n$8x^2 + 4x - 24 = 0$\n$2x^2 + x - 6 = 0$\n$(2x-3)(x+2) = 0$\n$x = \\frac{3}{2}$ or $x = -2$\n\nSolutions: $\\left(\\frac{3}{2}, -4\\right)$ and $(-2, 3)$.",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-036",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "What does a vertical directrix ($x = $ const) tell you about the parabola?",
+    "back": "A vertical directrix means the parabola opens **horizontally** (left or right). Use the form $4c(x-h) = (y-k)^2$.\n\nIf directrix is to the **left** of vertex, parabola opens right ($c > 0$).\nIf directrix is to the **right** of vertex, parabola opens left ($c < 0$).",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-037",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "True or False: In an ellipse, $b$ can be larger than $a$.",
+    "back": "False. By convention, $a > b > 0$ in the standard form $\\frac{(x-h)^2}{a^2} + \\frac{(y-k)^2}{b^2} = 1$. The larger denominator is always $a^2$. If you see $\\frac{x^2}{9} + \\frac{y^2}{25} = 1$, then $a^2 = 25$ (under $y^2$), not 9.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-038",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "True or False: In a hyperbola, $b$ can be larger than $a$.",
+    "back": "True. For hyperbolas there is no requirement that $a > b$. The value $a$ is defined as the denominator of the **positive** term, regardless of magnitude. So $\\frac{x^2}{4} - \\frac{y^2}{25} = 1$ has $a = 2$ and $b = 5$, which is perfectly valid.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-039",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "Identify and describe what graphing a 'semi' conic means",
+    "back": "A semi-conic is obtained by solving for $y$ with a square root. For example:\n- $y = \\sqrt{r^2 - x^2}$: upper semicircle\n- $y = -\\sqrt{r^2 - x^2}$: lower semicircle\n- $y = \\frac{b}{a}\\sqrt{a^2 - x^2}$: upper semi-ellipse\n- $y = \\sqrt{x^2 + 1}$: upper branch of a vertical hyperbola\n\nThe sign of the square root (positive or negative) selects the upper or lower half.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-040",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Most common mistake when writing a circle equation",
+    "back": "Forgetting to square the radius. The right-hand side must be $r^2$, not $r$.\n\nAlso: sign errors in the center. The center of $(x+3)^2 + (y-2)^2 = 9$ is $(-3, 2)$, not $(3, 2)$. Change the sign of what appears inside each squared factor.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-001",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "What does $a^{m/n}$ equal in radical form?",
+    "back": "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m = \\sqrt[n]{a^m}$\n\nTake the root first (index $n$), then raise to the power $m$. Taking the root first keeps numbers smaller.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-002",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "What does a negative exponent mean? Give the rule.",
+    "back": "$x^{-m} = \\dfrac{1}{x^m}$\n\nA negative exponent means take the reciprocal. For a fraction: $\\left(\\dfrac{a}{b}\\right)^{-m} = \\left(\\dfrac{b}{a}\\right)^m$",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-003",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "State all 9 laws from the Exponent Bible.",
+    "back": "1. $x^m x^n = x^{m+n}$\n2. $x^m / x^n = x^{m-n}$\n3. $x^{-m} = 1/x^m$\n4. $x^0 = 1$\n5. $(x^m)^n = x^{mn}$\n6. $\\sqrt[n]{x} = x^{1/n}$\n7. $(\\sqrt[n]{x})^m = x^{m/n}$\n8. $(xy)^n = x^n y^n$ and $(x/y)^n = x^n/y^n$\n9. $(x+y)^n \\neq x^n + y^n$ \u2014 you CANNOT distribute an exponent over addition",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-004",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "Simplify $27^{2/3}$.",
+    "back": "$27^{2/3} = \\left(\\sqrt[3]{27}\\right)^2 = 3^2 = 9$\n\nTake the cube root first: $\\sqrt[3]{27} = 3$. Then square: $3^2 = 9$.",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-005",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "Simplify $\\left(\\dfrac{4}{9}\\right)^{-3/2}$.",
+    "back": "Step 1 \u2014 negative exponent means flip the fraction:\n$$\\left(\\frac{9}{4}\\right)^{3/2}$$\nStep 2 \u2014 take the square root, then cube:\n$$\\left(\\frac{3}{2}\\right)^3 = \\frac{27}{8}$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-006",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Exponential Functions",
+    "front": "What are the key features of $y = b^x$ for $b > 1$?",
+    "back": "- Domain: all real numbers\n- Range: $y > 0$\n- Asymptote: $y = 0$ (the $x$-axis)\n- Always passes through $(0, 1)$ and $(1, b)$\n- Graph increases (grows) left to right\n- Never touches the $x$-axis",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-007",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Exponential Functions",
+    "front": "What is different about $y = b^x$ when $0 < b < 1$?",
+    "back": "When $0 < b < 1$ the function **decays** \u2014 it decreases left to right.\n\nAll other features are the same: passes through $(0,1)$, asymptote $y = 0$, domain all reals, range $y > 0$.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-008",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Compositions of Functions",
+    "front": "What does $(f \\circ g)(x)$ mean? How do you compute it?",
+    "back": "$(f \\circ g)(x) = f(g(x))$\n\nApply $g$ first, then feed that result into $f$.\n\nImportant: $(f \\circ g)(x) \\neq (g \\circ f)(x)$ in general \u2014 order matters.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-009",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Inverse Functions",
+    "front": "How do you find the inverse of a function $f(x)$?",
+    "back": "1. Replace $f(x)$ with $y$.\n2. Swap $x$ and $y$.\n3. Solve for $y$.\n4. Write $f^{-1}(x) = \\ldots$\n\nVerification: $(f \\circ f^{-1})(x) = x$ AND $(f^{-1} \\circ f)(x) = x$",
+    "type": "procedure"
+  },
+  {
+    "id": "log_exp-010",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Inverse Functions",
+    "front": "How are $y = \\log_b x$ and $y = b^x$ related graphically?",
+    "back": "They are **inverses** of each other \u2014 their graphs are reflections over the line $y = x$.\n\nEvery point $(a, b)$ on one graph corresponds to the point $(b, a)$ on the other.\n\nExample: $g(x) = \\log_4 x$ has inverse $g^{-1}(x) = 4^x$.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-011",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "front": "State the definition of $\\log_b x$ using a biconditional.",
+    "back": "$$\\log_b x = y \\iff b^y = x$$\n\nThe log asks: \"What power of $b$ gives $x$?\"\n\nConstraints: $b > 0$, $b \\neq 1$, and $x > 0$ (domain of log is positive numbers only).",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-012",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "front": "What is the domain of $\\log_b x$? Why?",
+    "back": "Domain: $x > 0$ (strictly positive).\n\nReason: $b^y$ is always positive for any real $y$, so there is no exponent you can put on $b$ to get a negative number or zero.\n\n$\\log_b(\\text{negative}) = $ undefined. $\\log_b 0 = $ undefined.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-013",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "front": "What is the common log? What is the natural log?",
+    "back": "**Common log:** $\\log x = \\log_{10} x$ (base 10, implied when no base is written)\n\n**Natural log:** $\\ln x = \\log_e x$ where $e \\approx 2.718$\n\nBoth obey all the same log laws.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-014",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Basic Log Properties",
+    "front": "State the four key log identities (the ones involving $b^0$, $b^1$, and inverses).",
+    "back": "1. $\\log_b 1 = 0$ &nbsp;&nbsp;&nbsp; (because $b^0 = 1$)\n2. $\\log_b b = 1$ &nbsp;&nbsp;&nbsp; (because $b^1 = b$)\n3. $b^{\\log_b x} = x$ &nbsp;&nbsp;&nbsp; (exponential undoes log)\n4. $\\log_b b^x = x$ &nbsp;&nbsp;&nbsp; (log undoes exponential)",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-015",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Basic Log Properties",
+    "front": "Evaluate $\\log_2 \\sqrt{8}$. Show all steps.",
+    "back": "$$\\log_2 \\sqrt{8} = \\log_2 8^{1/2} = \\log_2 (2^3)^{1/2} = \\log_2 2^{3/2} = \\frac{3}{2}$$\n\nExpress the argument as a power of the base, then use $\\log_b b^x = x$.",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-016",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Basic Log Properties",
+    "front": "Evaluate $\\log_3 \\dfrac{1}{81}$.",
+    "back": "$$\\log_3 \\frac{1}{81} = \\log_3 3^{-4} = -4$$\n\nSince $81 = 3^4$, so $\\frac{1}{81} = 3^{-4}$.",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-017",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "State the three laws of logarithms.",
+    "back": "1. **Product:** $\\log_b(MN) = \\log_b M + \\log_b N$\n2. **Quotient:** $\\log_b(M/N) = \\log_b M - \\log_b N$\n3. **Power:** $\\log_b M^k = k\\log_b M$\n\nThese mirror the laws of exponents because logs ARE exponents.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-018",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "COMMON MISTAKE: What does $\\log(M + N)$ equal?",
+    "back": "**Nothing simpler.** $\\log(M + N)$ CANNOT be simplified.\n\n$\\log(M+N) \\neq \\log M + \\log N$\n\nThe product law says $\\log(M \\cdot N) = \\log M + \\log N$ \u2014 it only applies to a PRODUCT, not a SUM. This is the #1 error in the unit.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-019",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "Expand $\\log_b \\dfrac{x^2\\sqrt{y}}{z^3}$ completely.",
+    "back": "Step 1 \u2014 Quotient law:\n$$\\log_b(x^2\\sqrt{y}) - \\log_b z^3$$\nStep 2 \u2014 Product law:\n$$\\log_b x^2 + \\log_b y^{1/2} - \\log_b z^3$$\nStep 3 \u2014 Power law:\n$$2\\log_b x + \\frac{1}{2}\\log_b y - 3\\log_b z$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-020",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "Condense $3\\log x - \\dfrac{1}{2}\\log y + 2\\log z$ into a single log.",
+    "back": "Step 1 \u2014 Power law (coefficients become exponents):\n$$\\log x^3 - \\log y^{1/2} + \\log z^2$$\nStep 2 \u2014 Combine (+ means multiply, \u2212 means divide):\n$$\\log\\!\\left(\\frac{x^3 z^2}{\\sqrt{y}}\\right)$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-021",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "What is $\\log_b M^k$? Common mistake to avoid?",
+    "back": "$\\log_b M^k = k\\log_b M$\n\nThe exponent $k$ becomes a **coefficient** (moves in front).\n\nCommon mistake: $\\log_b M^k \\neq (\\log_b M)^k$\n\nThe exponent does NOT stay as an exponent on the entire log expression.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-022",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "Domain warning: Is $\\log x^2 = 2\\log x$?",
+    "back": "Not exactly. $\\log x^2 = 2\\log|x|$, not $2\\log x$.\n\nWhen $x < 0$: $x^2 > 0$ so $\\log x^2$ is defined, but $\\log x$ is not.\n\nIn most class problems $x > 0$ is assumed, but on proofs or harder problems, write $2\\log|x|$.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-023",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "front": "State the change of base formula and the reciprocal base identity.",
+    "back": "**Change of base:**\n$$\\log_b n = \\frac{\\log n}{\\log b} = \\frac{\\ln n}{\\ln b}$$\n\n**Reciprocal base identity:**\n$$\\log_b n = \\frac{1}{\\log_n b}$$\n\nSo $\\log_b n$ and $\\log_n b$ are always reciprocals of each other.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-024",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "front": "Simplify $\\dfrac{1}{\\log_2 6} + \\dfrac{1}{\\log_5 6}$.",
+    "back": "Use $\\dfrac{1}{\\log_b n} = \\log_n b$:\n\n$$= \\log_6 2 + \\log_6 5$$\n\nProduct law (same base now):\n\n$$= \\log_6(2 \\cdot 5) = \\log_6 10$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-025",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "front": "What are $\\log_2 8$ and $\\log_8 2$? What relationship do they show?",
+    "back": "$\\log_2 8 = 3$ and $\\log_8 2 = \\dfrac{1}{3}$\n\nThey are **reciprocals**. This illustrates the identity:\n$$\\log_b n = \\frac{1}{\\log_n b}$$\n\nAlso: $\\log_3 \\sqrt{3} = \\dfrac{1}{2}$ and $\\log_{\\sqrt{3}} 3 = 2$ \u2014 same pattern.",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-026",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "front": "What is the procedure for solving a logarithmic equation?",
+    "back": "1. **Isolate** \u2014 get all logs on one side, combined into a single log using the laws.\n2. **Convert** \u2014 rewrite $\\log_b x = y$ as $b^y = x$ (exponential form).\n3. **Solve** the resulting algebraic equation.\n4. **Check domain** \u2014 substitute back and verify all log arguments are positive. Reject any extraneous solutions.",
+    "type": "procedure"
+  },
+  {
+    "id": "log_exp-027",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "front": "Solve $\\log_4(x-6) + \\log_4 x = 2$. Show all steps including domain check.",
+    "back": "Step 1 \u2014 Product law: $\\log_4[x(x-6)] = 2$\nStep 2 \u2014 Convert: $x(x-6) = 16$\nStep 3 \u2014 Expand: $x^2 - 6x - 16 = 0 \\Rightarrow (x-8)(x+2) = 0$\n$x = 8$ or $x = -2$\nStep 4 \u2014 Check: $x = -2$ makes $\\log_4(-8)$ \u2014 undefined. Reject.\n\n$$\\boxed{x = 8}$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-028",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "front": "Why must you always check answers in log equations?",
+    "back": "Combining logs using the product/quotient law can introduce **extraneous solutions** \u2014 values that satisfy the algebra but violate the domain ($x > 0$ for all log arguments).\n\nExample: solving $\\log_4(x-6) + \\log_4 x = 2$ produces $x = 8$ and $x = -2$, but $x = -2$ makes $\\log_4(-8)$ \u2014 undefined. Always check.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-029",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Nested Logarithms",
+    "front": "How do you solve a nested logarithm like $\\log_5(\\log_3 x) = 0$?",
+    "back": "Work from the outside in.\n\nStep 1: $5^0 = \\log_3 x \\Rightarrow 1 = \\log_3 x$\nStep 2: $3^1 = x \\Rightarrow x = 3$\n\nCheck: $\\log_3 3 = 1$ and $\\log_5(1) = 0$ \u2713\n\nPattern: each '= 0' layer peels off as $b^0 = 1$.",
+    "type": "procedure"
+  },
+  {
+    "id": "log_exp-030",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Nested Logarithms",
+    "front": "Solve $\\log_5(\\log_3 x) = 0$.",
+    "back": "Step 1: $5^0 = \\log_3 x \\Rightarrow 1 = \\log_3 x$\nStep 2: $3^1 = x$\n\n$$\\boxed{x = 3}$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-031",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "front": "What are the three strategies for solving exponential equations?",
+    "back": "1. **Common base** \u2014 rewrite both sides as powers of the same base, then equate exponents. (e.g., $8^x = 2^7 \\cdot 4^9 \\Rightarrow 2^{3x} = 2^{25}$)\n\n2. **Take log of both sides** \u2014 use the power law to bring the variable down. (e.g., $3^x = 20 \\Rightarrow x\\log 3 = \\log 20$)\n\n3. **Substitution** \u2014 when $b^{2x}$ and $b^x$ both appear, let $u = b^x$ to get a quadratic.",
+    "type": "procedure"
+  },
+  {
+    "id": "log_exp-032",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "front": "Solve $3^x + 1 = 2 \\cdot 3^{-x}$ using substitution.",
+    "back": "Step 1 \u2014 Multiply both sides by $3^x$:\n$$(3^x)^2 + 3^x = 2$$\nStep 2 \u2014 Let $u = 3^x$: $u^2 + u - 2 = 0$\nStep 3 \u2014 Factor: $(u+2)(u-1) = 0 \\Rightarrow u = -2$ or $u = 1$\nStep 4 \u2014 Back-sub: $3^x = -2$ impossible; $3^x = 1 = 3^0 \\Rightarrow x = 0$\n\n$$\\boxed{x = 0}$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-033",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "front": "State the discrete compound growth formula and what each variable means.",
+    "back": "$$A = P(1+r)^t$$\n\n- $A$ = final amount\n- $P$ = initial amount (principal)\n- $r$ = growth rate per period (decimal)\n- $t$ = number of periods\n\nWhen $r < 0$, this is exponential decay.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-034",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "front": "State the continuous growth/decay formula and what each variable means.",
+    "back": "$$A = Pe^{rt}$$\n\n- $A$ = final amount\n- $P$ = initial amount\n- $r$ = continuous rate (positive = growth, negative = decay)\n- $t$ = time\n- $e \\approx 2.718$ (Euler's number)\n\nUsed when growth is happening continuously at every instant.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-035",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "front": "How do you find the half-life from $A = Pe^{rt}$?",
+    "back": "Set $A = P/2$ and solve for $t$:\n\n$$\\frac{P}{2} = Pe^{rt} \\Rightarrow \\frac{1}{2} = e^{rt} \\Rightarrow \\ln\\!\\left(\\frac{1}{2}\\right) = rt$$\n\n$$t_{\\text{half}} = \\frac{-\\ln 2}{r}$$\n\n(Since $r < 0$ for decay, the half-life $t_{\\text{half}}$ is positive.)",
+    "type": "procedure"
+  },
+  {
+    "id": "triangle_trig-001",
+    "unit": "Triangle Trigonometry",
+    "topic": "SOHCAHTOA",
+    "front": "State the three basic trig ratios (SOHCAHTOA).",
+    "back": "sin A = opp/hyp\ncos A = adj/hyp\ntan A = opp/adj\n\nMemory: SOH-CAH-TOA",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-002",
+    "unit": "Triangle Trigonometry",
+    "topic": "Reciprocal functions",
+    "front": "State the three reciprocal trig functions.",
+    "back": "csc A = hyp/opp = 1/sin A\nsec A = hyp/adj = 1/cos A\ncot A = adj/opp = 1/tan A",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-003",
+    "unit": "Triangle Trigonometry",
+    "topic": "30-60-90 triangle",
+    "front": "What are the exact trig values for 30\u00b0 and 60\u00b0?",
+    "back": "30\u00b0: sin = 1/2, cos = \u221a3/2, tan = 1/\u221a3 = \u221a3/3\n60\u00b0: sin = \u221a3/2, cos = 1/2, tan = \u221a3\n\nSide ratios: x : x\u221a3 : 2x",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-004",
+    "unit": "Triangle Trigonometry",
+    "topic": "45-45-90 triangle",
+    "front": "What are the exact trig values for 45\u00b0?",
+    "back": "sin 45\u00b0 = \u221a2/2\ncos 45\u00b0 = \u221a2/2\ntan 45\u00b0 = 1\n\nSide ratios: x : x : x\u221a2",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-005",
+    "unit": "Triangle Trigonometry",
+    "topic": "General angle framework",
+    "front": "For general angle \u03b8 with terminal side through P(x, y), what are sin \u03b8, cos \u03b8, and tan \u03b8?",
+    "back": "r = \u221a(x\u00b2 + y\u00b2)\nsin \u03b8 = y/r\ncos \u03b8 = x/r\ntan \u03b8 = y/x",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-006",
+    "unit": "Triangle Trigonometry",
+    "topic": "Quadrant signs",
+    "front": "\"All Students Take Calculus\" \u2014 what does this mean for trig signs?",
+    "back": "Quadrant I (All): all trig functions positive\nQuadrant II (Students): sin (and csc) positive\nQuadrant III (Take): tan (and cot) positive\nQuadrant IV (Calculus): cos (and sec) positive",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-007",
+    "unit": "Triangle Trigonometry",
+    "topic": "Reference angle",
+    "front": "Define reference angle and state the formula for each quadrant.",
+    "back": "The reference angle \u03b8' is the acute angle between the terminal side and the x-axis.\n\nQI: \u03b8' = \u03b8\nQII: \u03b8' = 180\u00b0 \u2212 \u03b8\nQIII: \u03b8' = \u03b8 \u2212 180\u00b0\nQIV: \u03b8' = 360\u00b0 \u2212 \u03b8",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-008",
+    "unit": "Triangle Trigonometry",
+    "topic": "Coterminal angles",
+    "front": "What are coterminal angles? How do you find them?",
+    "back": "Coterminal angles share the same terminal side.\nAdd or subtract multiples of 360\u00b0:\n\u03b8 + 360\u00b0k, k \u2208 \u2124\n\nExample: 750\u00b0 \u2212 360\u00b0 = 390\u00b0 \u2212 360\u00b0 = 30\u00b0 (coterminal with 30\u00b0)",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-009",
+    "unit": "Triangle Trigonometry",
+    "topic": "Quadrantal angles",
+    "front": "State sin, cos, and tan for 0\u00b0, 90\u00b0, 180\u00b0, 270\u00b0.",
+    "back": "0\u00b0: sin=0, cos=1, tan=0\n90\u00b0: sin=1, cos=0, tan=undefined\n180\u00b0: sin=0, cos=\u22121, tan=0\n270\u00b0: sin=\u22121, cos=0, tan=undefined",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-010",
+    "unit": "Triangle Trigonometry",
+    "topic": "Unit circle",
+    "front": "What is the unit circle, and why does it give trig values directly?",
+    "back": "The unit circle is x\u00b2 + y\u00b2 = 1 (radius r = 1).\nEvery point on it is (cos \u03b8, sin \u03b8).\nSince r = 1: sin \u03b8 = y/1 = y and cos \u03b8 = x/1 = x.",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-011",
+    "unit": "Triangle Trigonometry",
+    "topic": "Unit circle values",
+    "front": "Give (cos \u03b8, sin \u03b8) for 30\u00b0, 45\u00b0, 60\u00b0, 120\u00b0, 135\u00b0, 150\u00b0.",
+    "back": "30\u00b0: (\u221a3/2, 1/2)\n45\u00b0: (\u221a2/2, \u221a2/2)\n60\u00b0: (1/2, \u221a3/2)\n120\u00b0: (\u22121/2, \u221a3/2)\n135\u00b0: (\u2212\u221a2/2, \u221a2/2)\n150\u00b0: (\u2212\u221a3/2, 1/2)",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-012",
+    "unit": "Triangle Trigonometry",
+    "topic": "Unit circle values",
+    "front": "Give (cos \u03b8, sin \u03b8) for 210\u00b0, 225\u00b0, 240\u00b0, 270\u00b0, 300\u00b0, 315\u00b0, 330\u00b0.",
+    "back": "210\u00b0: (\u2212\u221a3/2, \u22121/2)\n225\u00b0: (\u2212\u221a2/2, \u2212\u221a2/2)\n240\u00b0: (\u22121/2, \u2212\u221a3/2)\n270\u00b0: (0, \u22121)\n300\u00b0: (1/2, \u2212\u221a3/2)\n315\u00b0: (\u221a2/2, \u2212\u221a2/2)\n330\u00b0: (\u221a3/2, \u22121/2)",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-013",
+    "unit": "Triangle Trigonometry",
+    "topic": "Procedure: evaluating trig values",
+    "front": "What is the procedure for evaluating a trig function of any angle?",
+    "back": "1. Add/subtract 360\u00b0 to get an angle in [0\u00b0, 360\u00b0).\n2. Identify the quadrant.\n3. Find the reference angle.\n4. Evaluate the trig function at the reference angle (exact values).\n5. Apply the correct sign for the quadrant.",
+    "type": "procedure"
+  },
+  {
+    "id": "triangle_trig-014",
+    "unit": "Triangle Trigonometry",
+    "topic": "Procedure: finding angle from trig value",
+    "front": "How do you find all \u03b8 in [0\u00b0, 360\u00b0) satisfying sin \u03b8 = \u2212\u221a3/2?",
+    "back": "1. Reference angle: sin \u03b8' = \u221a3/2 \u2192 \u03b8' = 60\u00b0.\n2. Where is sin negative? QII and QIV? No \u2014 sin is negative in QIII and QIV.\n3. QIII: \u03b8 = 180\u00b0 + 60\u00b0 = 240\u00b0.\n4. QIV: \u03b8 = 360\u00b0 \u2212 60\u00b0 = 300\u00b0.\nAnswer: \u03b8 = 240\u00b0 or \u03b8 = 300\u00b0.",
+    "type": "procedure"
+  },
+  {
+    "id": "triangle_trig-015",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines",
+    "front": "State the Law of Cosines (all three forms).",
+    "back": "a\u00b2 = b\u00b2 + c\u00b2 \u2212 2bc cos A\nb\u00b2 = a\u00b2 + c\u00b2 \u2212 2ac cos B\nc\u00b2 = a\u00b2 + b\u00b2 \u2212 2ab cos C\n\nTo find an angle:\ncos A = (b\u00b2 + c\u00b2 \u2212 a\u00b2) / (2bc)",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-016",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines \u2014 when to use",
+    "front": "When do you use the Law of Cosines?",
+    "back": "Use Law of Cosines when you know:\n\u2022 SAS: two sides and the included angle\n\u2022 SSS: all three sides\n\nDo NOT use for ASA, AAS (use Law of Sines).",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-017",
+    "unit": "Triangle Trigonometry",
+    "topic": "Procedure: Law of Cosines SAS",
+    "front": "Procedure for solving a triangle with SAS using the Law of Cosines.",
+    "back": "Given b, c, and A:\n1. Compute a\u00b2 = b\u00b2 + c\u00b2 \u2212 2bc cos A.\n2. a = \u221a(a\u00b2).\n3. Use Law of Cosines or Law of Sines to find a second angle.\n4. Third angle = 180\u00b0 minus the other two.",
+    "type": "procedure"
+  },
+  {
+    "id": "triangle_trig-018",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Sines",
+    "front": "State the Law of Sines.",
+    "back": "sin A / a = sin B / b = sin C / c\n\nEquivalently: a / sin A = b / sin B = c / sin C",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-019",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Sines \u2014 when to use",
+    "front": "When do you use the Law of Sines?",
+    "back": "Use Law of Sines when you know:\n\u2022 ASA: two angles and the included side\n\u2022 AAS: two angles and a non-included side\n\u2022 SSA: two sides and a non-included angle (ambiguous case)",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-020",
+    "unit": "Triangle Trigonometry",
+    "topic": "Ambiguous case (SSA)",
+    "front": "What is the ambiguous case and how many solutions are possible?",
+    "back": "SSA (two sides, non-included angle) can give:\n0 solutions: a < b sin A (side too short)\n1 solution (right triangle): a = b sin A\n2 solutions: b sin A < a < b\n1 solution: a \u2265 b\n\nAlways check both C\u2081 and C\u2082 = 180\u00b0 \u2212 C\u2081.",
+    "type": "definition"
+  },
+  {
+    "id": "triangle_trig-021",
+    "unit": "Triangle Trigonometry",
+    "topic": "Procedure: ambiguous case",
+    "front": "Procedure for solving the ambiguous case (SSA): given A, a, and b.",
+    "back": "1. Compute sin B = (b sin A) / a.\n2. If sin B > 1: no solution.\n3. B\u2081 = sin\u207b\u00b9(sin B); B\u2082 = 180\u00b0 \u2212 B\u2081.\n4. Check if A + B\u2082 < 180\u00b0. If yes, two triangles.\n5. For each valid B, find C = 180\u00b0 \u2212 A \u2212 B, then c = a sin C / sin A.",
+    "type": "procedure"
+  },
+  {
+    "id": "triangle_trig-022",
+    "unit": "Triangle Trigonometry",
+    "topic": "SAS area formula",
+    "front": "State the area formula when two sides and the included angle are known.",
+    "back": "Area = (1/2) ab sin C\n\nor equivalently:\nArea = (1/2) bc sin A = (1/2) ac sin B",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-023",
+    "unit": "Triangle Trigonometry",
+    "topic": "Heron's formula",
+    "front": "State Heron's formula for the area of a triangle.",
+    "back": "s = (a + b + c) / 2  (semi-perimeter)\n\nArea = \u221a(s(s\u2212a)(s\u2212b)(s\u2212c))",
+    "type": "formula"
+  },
+  {
+    "id": "triangle_trig-024",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: solving a right triangle",
+    "front": "Right triangle: A = 52\u00b0, adjacent side AC = 10. Find BC and AB.",
+    "back": "BC (opp) = AC \u00b7 tan 52\u00b0 = 10 \u00b7 1.2799 \u2248 12.8\nAB (hyp) = AC / cos 52\u00b0 = 10 / 0.6157 \u2248 16.2\nAngle B = 90\u00b0 \u2212 52\u00b0 = 38\u00b0",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-025",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: Law of Cosines SAS",
+    "front": "In \u25b3ABC, b = 28, c = 24, A = 142\u00b0. Find side a.",
+    "back": "a\u00b2 = 28\u00b2 + 24\u00b2 \u2212 2(28)(24) cos 142\u00b0\n= 784 + 576 \u2212 1344(\u22120.7880)\n= 1360 + 1059.1 = 2419.1\na = \u221a2419.1 \u2248 49.2",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-026",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: Law of Sines AAS",
+    "front": "In \u25b3ABC, A = 35\u00b0, C = 40\u00b0, b = 10. Find all missing parts.",
+    "back": "B = 180\u00b0 \u2212 35\u00b0 \u2212 40\u00b0 = 105\u00b0\na = 10 sin 35\u00b0 / sin 105\u00b0 \u2248 5.9\nc = 10 sin 40\u00b0 / sin 105\u00b0 \u2248 6.7",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-027",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: ambiguous case (two solutions)",
+    "front": "A = 42\u00b0, a = 10 ft, c = 12 ft. How many triangles? Solve.",
+    "back": "sin C = 12 sin 42\u00b0 / 10 = 0.8029\nC\u2081 = 53.4\u00b0, C\u2082 = 126.6\u00b0 (both valid)\n\nTriangle 1: B\u2081 = 84.6\u00b0, b\u2081 \u2248 14.9 ft\nTriangle 2: B\u2082 = 11.4\u00b0, b\u2082 \u2248 3.0 ft",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-028",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: Heron's formula",
+    "front": "Find the area of a triangle with sides a = 6, b = 8, c = 10.",
+    "back": "s = 24/2 = 12\nArea = \u221a(12 \u00b7 6 \u00b7 4 \u00b7 2) = \u221a576 = 24 sq units\n\n(Check: right triangle, Area = \u00bd \u00b7 6 \u00b7 8 = 24 \u2713)",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-029",
+    "unit": "Triangle Trigonometry",
+    "topic": "Example: csc of a large angle",
+    "front": "Find csc(3090\u00b0) without a calculator.",
+    "back": "3090 \u00f7 360 = 8 remainder 210\nSo csc(3090\u00b0) = csc(210\u00b0)\nsin(210\u00b0) = \u22121/2 (QIII, ref 30\u00b0)\ncsc(3090\u00b0) = 1/(\u22121/2) = \u22122",
+    "type": "example"
+  },
+  {
+    "id": "triangle_trig-030",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines vs Law of Sines",
+    "front": "Summary: which law to use for each given information?",
+    "back": "Law of Cosines: SAS, SSS\nLaw of Sines: ASA, AAS, SSA\nRight triangle only: SOHCAHTOA\n\nIf SSA \u2192 check ambiguous case (0, 1, or 2 solutions)",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-001",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian measure",
+    "front": "What is the fundamental conversion between degrees and radians?",
+    "back": "180\u00b0 = \u03c0 radians\n\nTo convert degrees \u2192 radians: multiply by \u03c0/180\nTo convert radians \u2192 degrees: multiply by 180/\u03c0\n\n1\u00b0 \u2248 0.0174 rad; 1 rad \u2248 57.3\u00b0",
+    "type": "formula"
+  },
+  {
+    "id": "trig_graphing-002",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian conversion",
+    "front": "Convert 90\u00b0, 45\u00b0, 30\u00b0, 60\u00b0, 270\u00b0, 180\u00b0 to radians.",
+    "back": "90\u00b0 = \u03c0/2\n45\u00b0 = \u03c0/4\n30\u00b0 = \u03c0/6\n60\u00b0 = \u03c0/3\n270\u00b0 = 3\u03c0/2\n180\u00b0 = \u03c0",
+    "type": "formula"
+  },
+  {
+    "id": "trig_graphing-003",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian conversion",
+    "front": "Convert \u03c0/6, \u03c0/4, \u03c0/3, 2\u03c0/3, 3\u03c0/4, 5\u03c0/6, 7\u03c0/6, 5\u03c0/4, 4\u03c0/3, 5\u03c0/3, 7\u03c0/4, 11\u03c0/6 to degrees.",
+    "back": "\u03c0/6 = 30\u00b0\n\u03c0/4 = 45\u00b0\n\u03c0/3 = 60\u00b0\n2\u03c0/3 = 120\u00b0\n3\u03c0/4 = 135\u00b0\n5\u03c0/6 = 150\u00b0\n7\u03c0/6 = 210\u00b0\n5\u03c0/4 = 225\u00b0\n4\u03c0/3 = 240\u00b0\n5\u03c0/3 = 300\u00b0\n7\u03c0/4 = 315\u00b0\n11\u03c0/6 = 330\u00b0",
+    "type": "formula"
+  },
+  {
+    "id": "trig_graphing-004",
+    "unit": "Trigonometric Graphing",
+    "topic": "Amplitude",
+    "front": "Define amplitude for a sinusoidal function. How is it computed from a graph?",
+    "back": "Amplitude = |A| in y = A sin(Bx) + C\n\nFrom a graph:\nAmplitude = (max \u2212 min) / 2\n\nAmplitude is always positive. If A < 0, the graph is reflected over the midline.",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-005",
+    "unit": "Trigonometric Graphing",
+    "topic": "Period",
+    "front": "What is the period of y = A sin(Bx) + C and y = A tan(Bx) + C?",
+    "back": "Sine and cosine: Period = 2\u03c0 / |B|\n(in degrees: Period = 360\u00b0 / |B|)\n\nTangent: Period = \u03c0 / |B|\n\nLarger B \u2192 shorter period. Smaller B \u2192 longer period.",
+    "type": "formula"
+  },
+  {
+    "id": "trig_graphing-006",
+    "unit": "Trigonometric Graphing",
+    "topic": "Vertical shift (midline)",
+    "front": "What is the vertical shift (midline) in y = A sin(Bx) + C?",
+    "back": "The vertical shift is C.\nThe midline is the horizontal line y = C.\nMax = C + |A|; Min = C \u2212 |A|\n\nPositive C shifts up; negative C shifts down.",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-007",
+    "unit": "Trigonometric Graphing",
+    "topic": "y = sin x key features",
+    "front": "State the key features of y = sin x.",
+    "back": "Amplitude: 1\nPeriod: 2\u03c0 (or 360\u00b0)\nMidline: y = 0\nMax: 1 at x = \u03c0/2\nMin: \u22121 at x = 3\u03c0/2\nKey points: (0,0), (\u03c0/2,1), (\u03c0,0), (3\u03c0/2,\u22121), (2\u03c0,0)",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-008",
+    "unit": "Trigonometric Graphing",
+    "topic": "y = cos x key features",
+    "front": "State the key features of y = cos x.",
+    "back": "Amplitude: 1\nPeriod: 2\u03c0\nMidline: y = 0\nMax: 1 at x = 0 (and 2\u03c0)\nMin: \u22121 at x = \u03c0\nKey points: (0,1), (\u03c0/2,0), (\u03c0,\u22121), (3\u03c0/2,0), (2\u03c0,1)\n\nCosine STARTS at a maximum; sine starts at 0.",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-009",
+    "unit": "Trigonometric Graphing",
+    "topic": "y = tan x key features",
+    "front": "State the key features of y = tan x.",
+    "back": "Period: \u03c0\nVertical asymptotes at x = \u03c0/2 + k\u03c0 (k integer)\nPasses through (0, 0), (\u03c0/4, 1), (\u2212\u03c0/4, \u22121)\nNo amplitude (unbounded)\nIncreases on each interval between asymptotes",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-010",
+    "unit": "Trigonometric Graphing",
+    "topic": "Effect of A",
+    "front": "What does the coefficient A do in y = A sin(Bx) + C?",
+    "back": "\u2022 |A| = amplitude (vertical stretch or compression)\n\u2022 If A > 0: curve starts at midline going UP (for sine)\n\u2022 If A < 0: graph is REFLECTED over the midline \u2014 the minimum comes before the maximum within each cycle",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-011",
+    "unit": "Trigonometric Graphing",
+    "topic": "Effect of B",
+    "front": "What does the coefficient B do in y = A sin(Bx) + C?",
+    "back": "B controls the period: Period = 2\u03c0 / |B| (for sin/cos)\n\u2022 Larger B \u2192 shorter period (more cycles in same interval)\n\u2022 Smaller B \u2192 longer period (fewer cycles)\n\u2022 B = 2: period = \u03c0; B = 1/2: period = 4\u03c0",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-012",
+    "unit": "Trigonometric Graphing",
+    "topic": "Procedure: analyzing a trig function",
+    "front": "How do you identify all key features of y = A sin(Bx) + C?",
+    "back": "1. Amplitude = |A|\n2. Check sign of A \u2014 negative means reflection\n3. Period = 2\u03c0 / |B| (sin/cos) or \u03c0 / |B| (tan)\n4. Midline = y = C\n5. Max = C + |A|; Min = C \u2212 |A|",
+    "type": "procedure"
+  },
+  {
+    "id": "trig_graphing-013",
+    "unit": "Trigonometric Graphing",
+    "topic": "Procedure: writing an equation from a graph",
+    "front": "How do you write a sinusoidal equation from a graph?",
+    "back": "1. Find midline C = (max + min) / 2\n2. Find amplitude |A| = (max \u2212 min) / 2\n3. Find the period, then B = 2\u03c0 / period\n4. Determine sign of A (negative if starts decreasing for sine)\n5. Write y = A sin(Bx) + C or y = A cos(Bx) + C",
+    "type": "procedure"
+  },
+  {
+    "id": "trig_graphing-014",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: period change",
+    "front": "State the amplitude and period of y = sin(2x), y = 5 sin(3x), and y = sin(x/2).",
+    "back": "y = sin(2x): amp = 1, period = 2\u03c0/2 = \u03c0\ny = 5 sin(3x): amp = 5, period = 2\u03c0/3\ny = sin(x/2): amp = 1, period = 2\u03c0/(1/2) = 4\u03c0",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-015",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: vertical shift",
+    "front": "Analyze y = 3 sin(x) + 5: find amp, period, midline, max, min.",
+    "back": "Amplitude = 3\nPeriod = 2\u03c0\nMidline = y = 5\nMax = 5 + 3 = 8 at x = \u03c0/2\nMin = 5 \u2212 3 = 2 at x = 3\u03c0/2",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-016",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: combined transformations",
+    "front": "Analyze y = \u22121 + 3 sin(2\u03b8).",
+    "back": "Rewrite as y = 3 sin(2\u03b8) \u2212 1\nAmplitude = 3\nPeriod = 2\u03c0/2 = \u03c0\nMidline = y = \u22121\nMax = \u22121 + 3 = 2\nMin = \u22121 \u2212 3 = \u22124",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-017",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: combined transformations",
+    "front": "Analyze y = 4 sin(\u03b8/4) + 2.",
+    "back": "Amplitude = 4\nPeriod = 2\u03c0 / (1/4) = 8\u03c0\nMidline = y = 2\nMax = 6; Min = \u22122",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-018",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: tangent",
+    "front": "State the period of y = tan(3\u03b8) and y = 2 tan(\u03b8/3) + 1.",
+    "back": "y = tan(3\u03b8): period = \u03c0/3\ny = 2 tan(\u03b8/3) + 1: period = \u03c0/(1/3) = 3\u03c0; vertical shift = +1",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-019",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian trig values",
+    "front": "Find sin(2\u03c0/3), cos(7\u03c0/6), tan(5\u03c0/4), and csc(3\u03c0/2) without a calculator.",
+    "back": "sin(2\u03c0/3) = sin 120\u00b0 = \u221a3/2\ncos(7\u03c0/6) = cos 210\u00b0 = \u2212\u221a3/2\ntan(5\u03c0/4) = tan 225\u00b0 = 1\ncsc(3\u03c0/2) = csc 270\u00b0 = \u22121",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-020",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: reflection",
+    "front": "Analyze y = \u22124 sin x.",
+    "back": "Amplitude = 4\nPeriod = 2\u03c0\nMidline = y = 0\nA is negative \u2192 reflected over x-axis\nMinimum of \u22124 at x = \u03c0/2\nMaximum of 4 at x = 3\u03c0/2\n(opposite of where regular sine has its max/min)",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-021",
+    "unit": "Trigonometric Graphing",
+    "topic": "Worksheet examples",
+    "front": "Analyze y = (1/2) sin 4\u03b8 \u2212 2.",
+    "back": "Amplitude = 1/2\nPeriod = 2\u03c0/4 = \u03c0/2\nMidline = y = \u22122\nMax = \u22122 + 1/2 = \u22123/2\nMin = \u22122 \u2212 1/2 = \u22125/2",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-022",
+    "unit": "Trigonometric Graphing",
+    "topic": "Worksheet examples",
+    "front": "Analyze y = \u22122 + (1/2) sin(\u03b8/3).",
+    "back": "Amplitude = 1/2\nPeriod = 2\u03c0 / (1/3) = 6\u03c0\nMidline = y = \u22122\nMax = \u22123/2; Min = \u22125/2",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-023",
+    "unit": "Trigonometric Graphing",
+    "topic": "Worksheet examples",
+    "front": "Analyze y = 3 sin(4\u03b8).",
+    "back": "Amplitude = 3\nPeriod = 2\u03c0/4 = \u03c0/2\nMidline = y = 0\nMax = 3; Min = \u22123",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-024",
+    "unit": "Trigonometric Graphing",
+    "topic": "Common mistake",
+    "front": "A student says y = sin(2x) has period 4\u03c0. What is the correct period and why?",
+    "back": "The correct period is \u03c0.\n\nPeriod = 2\u03c0 / |B| = 2\u03c0 / 2 = \u03c0.\n\nLarger B \u2192 SHORTER period. The argument 2x reaches 2\u03c0 when x = \u03c0, completing one cycle at x = \u03c0.",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-025",
+    "unit": "Trigonometric Graphing",
+    "topic": "Summary table",
+    "front": "Summarize amplitude, period, and midline for y = A sin(Bx) + C, y = A cos(Bx) + C, and y = A tan(Bx) + C.",
+    "back": "y = A sin(Bx) + C: amp = |A|, period = 2\u03c0/|B|, midline y = C\ny = A cos(Bx) + C: amp = |A|, period = 2\u03c0/|B|, midline y = C\ny = A tan(Bx) + C: no amp, period = \u03c0/|B|, midline y = C",
+    "type": "formula"
+  }
+]

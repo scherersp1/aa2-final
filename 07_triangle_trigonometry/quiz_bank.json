@@ -1,0 +1,252 @@
+[
+  {
+    "id": "triangle_trig-q001",
+    "unit": "Triangle Trigonometry",
+    "topic": "SOHCAHTOA",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "In right triangle $ABC$ with right angle at $C$, the legs are $a = 5$ and $b = 12$. Find $\\sin A$, $\\cos A$, and $\\tan A$.",
+    "answer": "Hypotenuse: $c = \\sqrt{25 + 144} = 13$. Relative to angle $A$: opp $= 5$, adj $= 12$, hyp $= 13$.\n$$\\sin A = \\frac{5}{13}, \\quad \\cos A = \\frac{12}{13}, \\quad \\tan A = \\frac{5}{12}$$",
+    "key_concept": "Apply SOHCAHTOA after finding the hypotenuse with the Pythagorean theorem."
+  },
+  {
+    "id": "triangle_trig-q002",
+    "unit": "Triangle Trigonometry",
+    "topic": "Exact values",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Without a calculator, find the exact value of each:\n(a) $\\sin 30°$ (b) $\\cos 60°$ (c) $\\tan 45°$ (d) $\\csc 60°$ (e) $\\sec 30°$",
+    "answer": "(a) $\\dfrac{1}{2}$ (b) $\\dfrac{1}{2}$ (c) $1$ (d) $\\dfrac{2}{\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{3}$ (e) $\\dfrac{2}{\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{3}$",
+    "key_concept": "Memorize the 30-60-90 and 45-45-90 triangles; reciprocals are inverses of the base values."
+  },
+  {
+    "id": "triangle_trig-q003",
+    "unit": "Triangle Trigonometry",
+    "topic": "Solving right triangles",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "In right triangle $ABC$ (right angle at $C$), angle $A = 52°$ and the adjacent side $AC = 10$. Find $BC$ and $AB$.",
+    "answer": "$$BC = AC\\tan 52° = 10(1.2799) \\approx 12.8$$\n$$AB = \\frac{AC}{\\cos 52°} = \\frac{10}{0.6157} \\approx 16.2$$",
+    "key_concept": "With one angle and the adjacent side, use tan for the opposite side and cos for the hypotenuse."
+  },
+  {
+    "id": "triangle_trig-q004",
+    "unit": "Triangle Trigonometry",
+    "topic": "Reference angles and quadrant signs",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "For each angle, state the quadrant and the reference angle:\n(a) $210°$ (b) $315°$ (c) $-50°$ (d) $480°$",
+    "answer": "(a) QIII, ref = $30°$\n(b) QIV, ref = $45°$\n(c) QIV (coterminal with $310°$), ref = $50°$\n(d) QII (coterminal with $120°$), ref = $60°$",
+    "key_concept": "Subtract 360° first to get a standard angle; reference angle is always the acute angle to the x-axis."
+  },
+  {
+    "id": "triangle_trig-q005",
+    "unit": "Triangle Trigonometry",
+    "topic": "Coterminal angles",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Find a coterminal angle in $[0°, 360°)$ for each:\n(a) $-120°$ (b) $750°$ (c) $-45°$ (d) $3090°$",
+    "answer": "(a) $240°$ (b) $30°$ (c) $315°$ (d) $210°$\n\nFor (d): $3090 - 8(360) = 3090 - 2880 = 210°$",
+    "key_concept": "Add or subtract multiples of 360° until the result is in [0°, 360°)."
+  },
+  {
+    "id": "triangle_trig-q006",
+    "unit": "Triangle Trigonometry",
+    "topic": "Exact trig values — general angles",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the exact value of each without a calculator:\n(a) $\\sin 225°$ (b) $\\cos 300°$ (c) $\\tan(-210°)$ (d) $\\sin(-420°)$",
+    "answer": "(a) $-\\dfrac{\\sqrt{2}}{2}$ (QIII, ref $45°$, sin negative)\n(b) $\\dfrac{1}{2}$ (QIV, ref $60°$, cos positive)\n(c) $-\\dfrac{\\sqrt{3}}{3}$ ($-210° \\to 150°$, QII, ref $30°$, tan negative)\n(d) $-\\dfrac{\\sqrt{3}}{2}$ ($-420° \\to 300°$, QIV, ref $60°$, sin negative)",
+    "key_concept": "Convert to standard angle, find reference angle, apply quadrant sign."
+  },
+  {
+    "id": "triangle_trig-q007",
+    "unit": "Triangle Trigonometry",
+    "topic": "Reciprocal trig functions",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the exact value of each:\n(a) $\\csc(135°)$ (b) $\\sec(120°)$ (c) $\\cot(315°)$ (d) $\\csc(3090°)$",
+    "answer": "(a) $\\sqrt{2}$ — $\\sin 135° = \\frac{\\sqrt{2}}{2}$, so $\\csc = \\frac{2}{\\sqrt{2}} = \\sqrt{2}$\n(b) $-2$ — $\\cos 120° = -\\frac{1}{2}$, so $\\sec = -2$\n(c) $-1$ — $\\tan 315° = -1$, so $\\cot = -1$\n(d) $-2$ — $3090° \\to 210°$, $\\sin 210° = -\\frac{1}{2}$, $\\csc = -2$",
+    "key_concept": "Find the base trig value first using the unit circle; then take the reciprocal."
+  },
+  {
+    "id": "triangle_trig-q008",
+    "unit": "Triangle Trigonometry",
+    "topic": "Finding angles from trig values",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find all $\\theta$ with $0° \\le \\theta < 360°$ satisfying each equation:\n(a) $\\cos\\theta = \\dfrac{\\sqrt{2}}{2}$ (b) $\\tan\\theta = -\\sqrt{3}$ (c) $\\sin\\theta = -1$ (d) $\\cos\\theta = -\\dfrac{1}{2}$",
+    "answer": "(a) $\\theta = 45°, 315°$\n(b) $\\theta = 120°, 300°$\n(c) $\\theta = 270°$ (quadrantal)\n(d) $\\theta = 120°, 240°$",
+    "key_concept": "Find the reference angle, then identify the two quadrants where the function has the given sign."
+  },
+  {
+    "id": "triangle_trig-q009",
+    "unit": "Triangle Trigonometry",
+    "topic": "General angle framework P(x, y)",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Point $P(-3, 4)$ lies on the terminal side of angle $\\theta$. Find all six trig values of $\\theta$.",
+    "answer": "$r = \\sqrt{(-3)^2 + 4^2} = \\sqrt{25} = 5$\n$$\\sin\\theta = \\frac{4}{5}, \\quad \\cos\\theta = -\\frac{3}{5}, \\quad \\tan\\theta = -\\frac{4}{3}$$\n$$\\csc\\theta = \\frac{5}{4}, \\quad \\sec\\theta = -\\frac{5}{3}, \\quad \\cot\\theta = -\\frac{3}{4}$$",
+    "key_concept": "Use r = √(x²+y²), then sin = y/r, cos = x/r, tan = y/x; signs come from x and y directly."
+  },
+  {
+    "id": "triangle_trig-q010",
+    "unit": "Triangle Trigonometry",
+    "topic": "Exam review values",
+    "difficulty": "medium",
+    "type": "multiple-choice",
+    "prompt": "Which of the following is equal to $\\sec(150°)$?\n(A) $\\dfrac{2\\sqrt{3}}{3}$ (B) $-\\dfrac{2\\sqrt{3}}{3}$ (C) $\\dfrac{\\sqrt{3}}{2}$ (D) $-2$",
+    "answer": "**(B) $-\\dfrac{2\\sqrt{3}}{3}$**\n\n$\\cos(150°) = -\\dfrac{\\sqrt{3}}{2}$ (QII, ref $30°$, cos negative)\n$\\sec(150°) = \\dfrac{1}{-\\sqrt{3}/2} = -\\dfrac{2}{\\sqrt{3}} = -\\dfrac{2\\sqrt{3}}{3}$",
+    "key_concept": "Apply quadrant sign before taking the reciprocal; rationalize the denominator."
+  },
+  {
+    "id": "triangle_trig-q011",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines — SAS",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $a = 8$, $b = 11$, $C = 60°$. Find side $c$.",
+    "answer": "$$c^2 = 8^2 + 11^2 - 2(8)(11)\\cos 60° = 64 + 121 - 176(0.5) = 185 - 88 = 97$$\n$$c = \\sqrt{97} \\approx 9.85$$",
+    "key_concept": "Substitute into Law of Cosines directly; angle C must be the included angle between a and b."
+  },
+  {
+    "id": "triangle_trig-q012",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines — SSS",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $a = 6$, $b = 7$, $c = 9$. Find all three angles.",
+    "answer": "Find $C$ first (largest side):\n$$\\cos C = \\frac{36 + 49 - 81}{2(6)(7)} = \\frac{4}{84} \\approx 0.0476 \\implies C \\approx 87.3°$$\n$$\\cos A = \\frac{49 + 81 - 36}{2(7)(9)} = \\frac{94}{126} \\approx 0.7460 \\implies A \\approx 41.7°$$\n$$B = 180° - 87.3° - 41.7° = 51.0°$$",
+    "key_concept": "Find the angle opposite the longest side first to determine whether the triangle is obtuse."
+  },
+  {
+    "id": "triangle_trig-q013",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines — obtuse angle",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $b = 28$, $c = 24$, $A = 142°$. Find side $a$ to the nearest tenth.",
+    "answer": "$$a^2 = 28^2 + 24^2 - 2(28)(24)\\cos 142°$$\n$$= 784 + 576 - 1344(-0.7880) = 1360 + 1059.1 = 2419.1$$\n$$a \\approx 49.2$$",
+    "key_concept": "When the angle is obtuse, cos A is negative, making the side opposite the obtuse angle longer than both other sides."
+  },
+  {
+    "id": "triangle_trig-q014",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Sines — AAS",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $A = 35°$, $C = 40°$, $b = 10$ cm. Find $B$, $a$, and $c$.",
+    "answer": "$B = 180° - 35° - 40° = 105°$\n$$a = \\frac{10\\sin 35°}{\\sin 105°} \\approx \\frac{10(0.5736)}{0.9659} \\approx 5.9 \\text{ cm}$$\n$$c = \\frac{10\\sin 40°}{\\sin 105°} \\approx \\frac{10(0.6428)}{0.9659} \\approx 6.7 \\text{ cm}$$",
+    "key_concept": "Use the known angle-side pair (B, b) as the ratio; find the third angle before solving for sides."
+  },
+  {
+    "id": "triangle_trig-q015",
+    "unit": "Triangle Trigonometry",
+    "topic": "Ambiguous case — two solutions",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Given $A = 42°$, $a = 10$ ft, $c = 12$ ft. Find all possible triangles.",
+    "answer": "$$\\sin C = \\frac{12\\sin 42°}{10} \\approx 0.8029$$\n$C_1 = 53.4°$, $C_2 = 126.6°$ — both valid since both give $A + C < 180°$.\n\n**Triangle 1:** $B_1 = 84.6°$, $b_1 \\approx 14.9$ ft\n**Triangle 2:** $B_2 = 11.4°$, $b_2 \\approx 3.0$ ft",
+    "key_concept": "In SSA, always check if 180° minus the found angle also yields a valid triangle."
+  },
+  {
+    "id": "triangle_trig-q016",
+    "unit": "Triangle Trigonometry",
+    "topic": "Ambiguous case — no solution",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Given $A = 60°$, $a = 15$, $b = 20$. How many triangles exist? Explain.",
+    "answer": "$$\\sin B = \\frac{20\\sin 60°}{15} = \\frac{20(0.8660)}{15} = 1.1547 > 1$$\n\nNo solution — there is no angle whose sine exceeds 1. Side $a$ is too short to complete the triangle.",
+    "key_concept": "If sin B > 1, no triangle exists; this is the no-solution case of SSA."
+  },
+  {
+    "id": "triangle_trig-q017",
+    "unit": "Triangle Trigonometry",
+    "topic": "Identify-error",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student evaluates $\\sec(150°)$ as follows:\n> \"$\\cos(150°) = \\frac{\\sqrt{3}}{2}$, so $\\sec(150°) = \\frac{2}{\\sqrt{3}} = \\frac{2\\sqrt{3}}{3}$\"\nIdentify and correct the error.",
+    "answer": "The student forgot the **sign**. The terminal side of $150°$ is in QII where cosine is **negative**:\n$$\\cos(150°) = -\\frac{\\sqrt{3}}{2}$$\n$$\\sec(150°) = \\frac{1}{-\\sqrt{3}/2} = -\\frac{2}{\\sqrt{3}} = -\\frac{2\\sqrt{3}}{3}$$",
+    "key_concept": "Always apply the quadrant sign rule before computing reciprocals."
+  },
+  {
+    "id": "triangle_trig-q018",
+    "unit": "Triangle Trigonometry",
+    "topic": "SAS area formula",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Find the area of $\\triangle ABC$ if $a = 9$, $b = 12$, and $C = 70°$.",
+    "answer": "$$\\text{Area} = \\frac{1}{2}ab\\sin C = \\frac{1}{2}(9)(12)\\sin 70° = 54(0.9397) \\approx 50.7 \\text{ sq units}$$",
+    "key_concept": "The SAS area formula requires the included angle between the two given sides."
+  },
+  {
+    "id": "triangle_trig-q019",
+    "unit": "Triangle Trigonometry",
+    "topic": "Heron's formula",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "A triangular sail has sides 12 ft, 15 ft, and 20 ft. Find the area using Heron's formula.",
+    "answer": "$$s = \\frac{12+15+20}{2} = 23.5$$\n$$\\text{Area} = \\sqrt{23.5(11.5)(8.5)(3.5)} = \\sqrt{8028.6} \\approx 89.6 \\approx 90 \\text{ ft}^2$$",
+    "key_concept": "Heron's formula uses only the three side lengths; no angle needed."
+  },
+  {
+    "id": "triangle_trig-q020",
+    "unit": "Triangle Trigonometry",
+    "topic": "Applied problem — Law of Sines",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "Two ranger stations are 5000 m apart. Station 1 sights a fire at an angle of $52°$ from the baseline, and Station 2 sights the fire at $41°$. Find the distance from each station to the fire, to the nearest meter.",
+    "answer": "Third angle at fire: $C = 180° - 52° - 41° = 87°$\n\nLet $c = 5000$ m (baseline, opposite $C$).\n$$\\text{Distance from Station 1} = b = \\frac{5000\\sin 41°}{\\sin 87°} \\approx \\frac{5000(0.6561)}{0.9986} \\approx 3280 \\text{ m}$$\n$$\\text{Distance from Station 2} = a = \\frac{5000\\sin 52°}{\\sin 87°} \\approx \\frac{5000(0.7880)}{0.9986} \\approx 3944 \\text{ m}$$",
+    "key_concept": "Identify the triangle formed by the two stations and the fire; the baseline is the side opposite the fire's angle."
+  },
+  {
+    "id": "triangle_trig-q021",
+    "unit": "Triangle Trigonometry",
+    "topic": "Two angles of elevation",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A surveyor observes the top of a building at an angle of elevation of $55°$. She then walks 30 ft closer and the angle of elevation becomes $72°$. Find the height of the building to the nearest foot.",
+    "answer": "Let $h$ = height, $d$ = distance from the closer position to the base.\n\nFrom closer: $h = d\\tan 72°$\nFrom farther: $h = (d+30)\\tan 55°$\n\nSet equal: $d\\tan 72° = (d+30)\\tan 55°$\n$3.0777d = 1.4281d + 42.843$\n$1.6496d = 42.843 \\implies d \\approx 25.97$ ft\n$h = 25.97 \\times 3.0777 \\approx 80$ ft",
+    "key_concept": "Set up two right triangle equations and solve the resulting linear equation."
+  },
+  {
+    "id": "triangle_trig-q022",
+    "unit": "Triangle Trigonometry",
+    "topic": "Full triangle solve — SSS",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $a = 14.3$ ft, $b = 10.6$ ft, $c = 22.2$ ft. Find all three angles to the nearest tenth of a degree.",
+    "answer": "Find $C$ (largest angle, opposite largest side):\n$$\\cos C = \\frac{14.3^2 + 10.6^2 - 22.2^2}{2(14.3)(10.6)} = \\frac{204.49 + 112.36 - 492.84}{303.56} \\approx -0.5799 \\implies C \\approx 125.5°$$\n\nFind $A$:\n$$\\cos A = \\frac{10.6^2 + 22.2^2 - 14.3^2}{2(10.6)(22.2)} \\approx 0.8514 \\implies A \\approx 31.6°$$\n\n$$B = 180° - 125.5° - 31.6° = 22.9°$$",
+    "key_concept": "In SSS, always start with the largest angle to identify whether the triangle is acute or obtuse."
+  },
+  {
+    "id": "triangle_trig-q023",
+    "unit": "Triangle Trigonometry",
+    "topic": "True/false",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or false: $\\sin A + \\cos A = 1$ for any angle $A$.",
+    "answer": "**False.** The correct Pythagorean identity is $\\sin^2 A + \\cos^2 A = 1$.\n\nCounterexample: $A = 45°$: $\\sin 45° + \\cos 45° = \\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{2}}{2} = \\sqrt{2} \\approx 1.414 \\ne 1$.",
+    "key_concept": "The Pythagorean identity involves squared values, not the values themselves."
+  },
+  {
+    "id": "triangle_trig-q024",
+    "unit": "Triangle Trigonometry",
+    "topic": "SAS area and Heron's formula",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $A = 120°$, $b = 5$, $c = 8$. (a) Find side $a$. (b) Find the area using the SAS formula. (c) Verify with Heron's formula.",
+    "answer": "**(a)** $a^2 = 25 + 64 - 2(5)(8)\\cos 120° = 89 - 80(-0.5) = 129$; $a = \\sqrt{129} \\approx 11.36$\n\n**(b)** Area $= \\frac{1}{2}(5)(8)\\sin 120° = 20 \\cdot \\frac{\\sqrt{3}}{2} = 10\\sqrt{3} \\approx 17.32$\n\n**(c)** $s = (11.36+5+8)/2 = 12.18$; Area $= \\sqrt{12.18(0.82)(7.18)(4.18)} \\approx \\sqrt{299.8} \\approx 17.31$ ✓",
+    "key_concept": "SAS area formula and Heron's formula should give the same result; small differences are rounding only."
+  },
+  {
+    "id": "triangle_trig-q025",
+    "unit": "Triangle Trigonometry",
+    "topic": "Exam review — reciprocal values",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find exact values:\n(a) $\\tan\\left(\\frac{3\\pi}{4}\\right)$ (b) $\\csc\\left(-\\frac{7\\pi}{4}\\right)$ (c) $\\cos\\left(-\\frac{3\\pi}{2}\\right)$ (d) $\\sin(-\\pi)$",
+    "answer": "(a) $\\frac{3\\pi}{4} = 135°$: QII, ref $45°$, tan negative → $\\tan(135°) = -1$\n(b) $-\\frac{7\\pi}{4} = -315° \\to 45°$: QI, $\\sin 45° = \\frac{\\sqrt{2}}{2}$, so $\\csc = \\sqrt{2}$\n(c) $-\\frac{3\\pi}{2} = -270° \\to 90°$: $\\cos 90° = 0$\n(d) $-\\pi = -180° \\to 180°$: $\\sin 180° = 0$",
+    "key_concept": "Convert radians to degrees to use the unit circle; coterminal angle method applies equally in radians."
+  }
+]

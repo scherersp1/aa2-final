@@ -1,0 +1,252 @@
+[
+  {
+    "id": "trig_graphing-q001",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian conversion",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Convert each to radians (leave in terms of $\\pi$):\n(a) $90°$ (b) $45°$ (c) $10°$ (d) $270°$",
+    "answer": "(a) $\\dfrac{\\pi}{2}$ (b) $\\dfrac{\\pi}{4}$ (c) $\\dfrac{\\pi}{18}$ (d) $\\dfrac{3\\pi}{2}$\n\nMethod: multiply by $\\dfrac{\\pi}{180}$ and simplify.",
+    "key_concept": "Multiply degrees by π/180 to convert to radians."
+  },
+  {
+    "id": "trig_graphing-q002",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian conversion",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Convert each to degrees:\n(a) $\\dfrac{\\pi}{6}$ (b) $\\dfrac{3\\pi}{4}$ (c) $\\dfrac{5\\pi}{3}$ (d) $14$ radians (to nearest tenth)",
+    "answer": "(a) $30°$ (b) $135°$ (c) $300°$ (d) $14 \\times \\frac{180°}{\\pi} \\approx 802.1°$",
+    "key_concept": "Multiply radians by 180/π to convert to degrees."
+  },
+  {
+    "id": "trig_graphing-q003",
+    "unit": "Trigonometric Graphing",
+    "topic": "Trig values in radians",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the exact value of each without a calculator:\n(a) $\\sin\\!\\left(\\dfrac{2\\pi}{3}\\right)$ (b) $\\csc\\!\\left(\\dfrac{3\\pi}{2}\\right)$ (c) $\\cos\\!\\left(\\dfrac{7\\pi}{6}\\right)$ (d) $\\tan\\!\\left(\\dfrac{5\\pi}{4}\\right)$",
+    "answer": "(a) $\\frac{\\sqrt{3}}{2}$ — $\\frac{2\\pi}{3} = 120°$, QII, ref $60°$, sin $+$\n(b) $-1$ — $\\frac{3\\pi}{2} = 270°$, quadrantal\n(c) $-\\frac{\\sqrt{3}}{2}$ — $\\frac{7\\pi}{6} = 210°$, QIII, ref $30°$, cos $-$\n(d) $1$ — $\\frac{5\\pi}{4} = 225°$, QIII, ref $45°$, tan $+$",
+    "key_concept": "Convert radian measure to degrees, then apply the reference angle method."
+  },
+  {
+    "id": "trig_graphing-q004",
+    "unit": "Trigonometric Graphing",
+    "topic": "Trig values in radians",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the exact value of each:\n(a) $\\sec\\!\\left(\\dfrac{3\\pi}{4}\\right)$ (b) $\\cot\\!\\left(\\dfrac{\\pi}{3}\\right)$ (c) $\\tan\\!\\left(\\dfrac{3\\pi}{4}\\right)$ (d) $\\sin(-\\pi)$",
+    "answer": "(a) $-\\sqrt{2}$ — $\\cos(135°) = -\\frac{\\sqrt{2}}{2}$, so sec $= -\\sqrt{2}$\n(b) $\\frac{\\sqrt{3}}{3}$ — $\\cot 60° = \\frac{\\cos 60°}{\\sin 60°} = \\frac{1/2}{\\sqrt{3}/2} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$\n(c) $-1$ — QII, ref $45°$, tan $-$\n(d) $0$ — $-\\pi \\to 180°$, quadrantal",
+    "key_concept": "Find the base trig value first, then take reciprocals if needed."
+  },
+  {
+    "id": "trig_graphing-q005",
+    "unit": "Trigonometric Graphing",
+    "topic": "Amplitude and period",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "State the amplitude and period of each:\n(a) $y = 3\\sin x$ (b) $y = -2\\sin x$ (c) $y = \\sin(2x)$ (d) $y = 5\\sin(3x)$ (e) $y = \\frac{1}{2}\\sin(2x)$",
+    "answer": "(a) amp $= 3$, period $= 2\\pi$\n(b) amp $= 2$, period $= 2\\pi$ (reflected)\n(c) amp $= 1$, period $= \\pi$\n(d) amp $= 5$, period $= \\frac{2\\pi}{3}$\n(e) amp $= \\frac{1}{2}$, period $= \\pi$",
+    "key_concept": "Amplitude = |A|; Period = 2π/|B|."
+  },
+  {
+    "id": "trig_graphing-q006",
+    "unit": "Trigonometric Graphing",
+    "topic": "Vertical shift",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "For $y = 3\\sin x + 4$, state: (a) amplitude, (b) period, (c) midline, (d) maximum value, (e) minimum value.",
+    "answer": "(a) $3$\n(b) $2\\pi$\n(c) $y = 4$\n(d) $4 + 3 = 7$\n(e) $4 - 3 = 1$",
+    "key_concept": "Max = C + |A|; Min = C − |A|; midline = y = C."
+  },
+  {
+    "id": "trig_graphing-q007",
+    "unit": "Trigonometric Graphing",
+    "topic": "Combined transformations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For each function, state amplitude, period, midline, maximum, and minimum:\n(a) $y = 3\\sin(2\\theta) - 1$ (b) $y = 4\\sin\\!\\left(\\dfrac{\\theta}{4}\\right) + 2$ (c) $y = 2\\sin(2\\theta) + 2$",
+    "answer": "(a) amp $= 3$, period $= \\pi$, midline $y = -1$, max $= 2$, min $= -4$\n(b) amp $= 4$, period $= 8\\pi$, midline $y = 2$, max $= 6$, min $= -2$\n(c) amp $= 2$, period $= \\pi$, midline $y = 2$, max $= 4$, min $= 0$",
+    "key_concept": "Identify A, B, C from the equation; apply the parameter formulas in order."
+  },
+  {
+    "id": "trig_graphing-q008",
+    "unit": "Trigonometric Graphing",
+    "topic": "Combined transformations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For each function, state amplitude, period, midline, maximum, and minimum:\n(a) $y = 4\\sin(2\\theta) - 2$ (b) $y = 2\\sin\\!\\left(\\dfrac{\\theta}{2}\\right) + 1$ (c) $y = -2 + \\dfrac{1}{2}\\sin\\!\\left(\\dfrac{\\theta}{3}\\right)$",
+    "answer": "(a) amp $= 4$, period $= \\pi$, midline $y = -2$, max $= 2$, min $= -6$\n(b) amp $= 2$, period $= 4\\pi$, midline $y = 1$, max $= 3$, min $= -1$\n(c) amp $= \\frac{1}{2}$, period $= 6\\pi$, midline $y = -2$, max $= -\\frac{3}{2}$, min $= -\\frac{5}{2}$",
+    "key_concept": "Rewrite y = C + A sin(Bx) as y = A sin(Bx) + C to identify C correctly."
+  },
+  {
+    "id": "trig_graphing-q009",
+    "unit": "Trigonometric Graphing",
+    "topic": "Cosine transformations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For each function, state amplitude, period, midline, maximum, and minimum:\n(a) $y = \\cos\\theta + 2$ (b) $y = 3\\cos(2\\theta)$ (c) $y = 2\\cos\\!\\left(\\dfrac{\\theta}{5}\\right)$ (d) $y = 2\\cos\\!\\left(\\dfrac{\\theta}{2}\\right) - 2$",
+    "answer": "(a) amp $= 1$, period $= 2\\pi$, midline $y = 2$, max $= 3$, min $= 1$\n(b) amp $= 3$, period $= \\pi$, midline $y = 0$, max $= 3$, min $= -3$\n(c) amp $= 2$, period $= 10\\pi$, midline $y = 0$, max $= 2$, min $= -2$\n(d) amp $= 2$, period $= 4\\pi$, midline $y = -2$, max $= 0$, min $= -4$",
+    "key_concept": "Cosine follows the same A/B/C rules as sine; the only difference is the starting position."
+  },
+  {
+    "id": "trig_graphing-q010",
+    "unit": "Trigonometric Graphing",
+    "topic": "Graphing sine",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "For $y = \\sin 4x$: (a) State amplitude, period, max, and min. (b) List the five key points for one complete cycle on $\\left[0, \\frac{\\pi}{2}\\right]$.",
+    "answer": "(a) Amplitude $= 1$; period $= \\frac{2\\pi}{4} = \\frac{\\pi}{2}$; max $= 1$; min $= -1$\n\n(b) Key points (at $\\frac{1}{4}$-period intervals: $\\frac{\\pi/2}{4} = \\frac{\\pi}{8}$):\n$(0, 0)$, $\\left(\\frac{\\pi}{8}, 1\\right)$, $\\left(\\frac{\\pi}{4}, 0\\right)$, $\\left(\\frac{3\\pi}{8}, -1\\right)$, $\\left(\\frac{\\pi}{2}, 0\\right)$",
+    "key_concept": "Key points of sine occur at 0, ¼-period, ½-period, ¾-period, and full period."
+  },
+  {
+    "id": "trig_graphing-q011",
+    "unit": "Trigonometric Graphing",
+    "topic": "Graphing sine",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "For $y = \\frac{1}{2}\\sin(2x)$: state the amplitude and period, then list the five key points for one complete cycle.",
+    "answer": "Amplitude $= \\frac{1}{2}$; period $= \\pi$\n\nKey points (quarter-period $= \\frac{\\pi}{4}$):\n$(0, 0)$, $\\left(\\frac{\\pi}{4}, \\frac{1}{2}\\right)$, $\\left(\\frac{\\pi}{2}, 0\\right)$, $\\left(\\frac{3\\pi}{4}, -\\frac{1}{2}\\right)$, $(\\pi, 0)$",
+    "key_concept": "Quarter-period determines the spacing of the five key points."
+  },
+  {
+    "id": "trig_graphing-q012",
+    "unit": "Trigonometric Graphing",
+    "topic": "Write-equation",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write the equation of the sinusoidal function with amplitude $4$, period $\\pi$, and midline $y = -3$.",
+    "answer": "$B = \\frac{2\\pi}{\\pi} = 2$; $|A| = 4$; $C = -3$.\n$$y = 4\\sin(2x) - 3$$",
+    "key_concept": "Find B from the period using B = 2π / period, then assemble y = A sin(Bx) + C."
+  },
+  {
+    "id": "trig_graphing-q013",
+    "unit": "Trigonometric Graphing",
+    "topic": "Write-equation",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "A sinusoidal curve has maximum $7$ and minimum $1$ and period $4\\pi$. Write an equation for it.",
+    "answer": "Amplitude $= \\frac{7-1}{2} = 3$; midline $= \\frac{7+1}{2} = 4$.\n$B = \\frac{2\\pi}{4\\pi} = \\frac{1}{2}$.\n$$y = 3\\sin\\!\\left(\\frac{x}{2}\\right) + 4$$",
+    "key_concept": "Compute amplitude and midline from max/min; then find B from the period."
+  },
+  {
+    "id": "trig_graphing-q014",
+    "unit": "Trigonometric Graphing",
+    "topic": "Tangent transformations",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "State the period of each:\n(a) $y = 3\\tan x$ (b) $y = \\tan(3\\theta)$ (c) $y = 4\\tan(2\\theta)$ (d) $y = \\tan\\!\\left(\\dfrac{\\theta}{2}\\right)$",
+    "answer": "(a) $\\pi$ (b) $\\dfrac{\\pi}{3}$ (c) $\\dfrac{\\pi}{2}$ (d) $\\dfrac{\\pi}{1/2} = 2\\pi$\n\nFor tangent: Period $= \\dfrac{\\pi}{|B|}$.",
+    "key_concept": "Tangent period = π/|B|, not 2π/|B|."
+  },
+  {
+    "id": "trig_graphing-q015",
+    "unit": "Trigonometric Graphing",
+    "topic": "Tangent transformations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For $y = 2\\tan\\!\\left(\\dfrac{\\theta}{3}\\right) + 1$: (a) period, (b) vertical shift, (c) $y$-intercept.",
+    "answer": "(a) Period $= \\dfrac{\\pi}{1/3} = 3\\pi$\n(b) Vertical shift $= +1$ (midline $y = 1$)\n(c) At $\\theta = 0$: $y = 2\\tan(0) + 1 = 1$",
+    "key_concept": "Tangent y-intercept is always the vertical shift C, since tan(0) = 0."
+  },
+  {
+    "id": "trig_graphing-q016",
+    "unit": "Trigonometric Graphing",
+    "topic": "Identify-error",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student claims: \"The period of $y = \\sin(2x)$ is $4\\pi$ because doubling the argument doubles the period.\" Identify and correct the error.",
+    "answer": "The student has the relationship **backwards**. A larger $B$ compresses the period.\n\nCorrect: Period $= \\dfrac{2\\pi}{|B|} = \\dfrac{2\\pi}{2} = \\pi$.\n\nDoubling $B$ **halves** the period (the graph completes a cycle twice as fast).",
+    "key_concept": "Larger B → shorter period; period = 2π/|B|."
+  },
+  {
+    "id": "trig_graphing-q017",
+    "unit": "Trigonometric Graphing",
+    "topic": "Identify-error",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student says the amplitude of $y = \\tan x$ is $1$ because $\\tan(\\pi/4) = 1$. Identify the error.",
+    "answer": "**Error:** The tangent function has no amplitude. Amplitude is defined only for bounded functions (those with a maximum and minimum). Since $\\tan x \\to \\pm\\infty$ near the asymptotes, it has no finite max or min, and therefore no amplitude.\n\n$\\tan(\\pi/4) = 1$ is simply one output value, not a maximum.",
+    "key_concept": "Amplitude is undefined for tangent because it has no maximum or minimum."
+  },
+  {
+    "id": "trig_graphing-q018",
+    "unit": "Trigonometric Graphing",
+    "topic": "Worksheet functions",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For each, state amplitude (or \"none\"), period, midline, max, and min:\n(a) $y = \\frac{1}{2}\\sin 4\\theta - 2$ (b) $y = \\frac{1}{2}\\cos\\!\\left(\\frac{\\theta}{2}\\right) + 1$ (c) $y = 2\\cos\\!\\left(\\frac{\\theta}{2}\\right) - 2$",
+    "answer": "(a) amp $= \\frac{1}{2}$, period $= \\frac{\\pi}{2}$, midline $y = -2$, max $= -\\frac{3}{2}$, min $= -\\frac{5}{2}$\n(b) amp $= \\frac{1}{2}$, period $= 4\\pi$, midline $y = 1$, max $= \\frac{3}{2}$, min $= \\frac{1}{2}$\n(c) amp $= 2$, period $= 4\\pi$, midline $y = -2$, max $= 0$, min $= -4$",
+    "key_concept": "Apply the parameter formulas systematically; max and min are C ± |A|."
+  },
+  {
+    "id": "trig_graphing-q019",
+    "unit": "Trigonometric Graphing",
+    "topic": "Reflection",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For $y = -4\\sin x$: (a) state the amplitude and period; (b) where does the minimum occur? (c) where does the maximum occur? (d) How is this graph different from $y = 4\\sin x$?",
+    "answer": "(a) amplitude $= 4$, period $= 2\\pi$\n(b) minimum of $-4$ at $x = \\frac{\\pi}{2}$ (where $+4\\sin x$ has its maximum)\n(c) maximum of $4$ at $x = \\frac{3\\pi}{2}$ (where $+4\\sin x$ has its minimum)\n(d) The graph is reflected over the $x$-axis — the peaks and valleys are switched.",
+    "key_concept": "Negative A reflects the graph; the min/max positions swap compared to the positive version."
+  },
+  {
+    "id": "trig_graphing-q020",
+    "unit": "Trigonometric Graphing",
+    "topic": "True/false",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or false: The period of $y = \\cos(Bx)$ is always longer than the period of $y = \\sin(Bx)$ for the same value of $B$.",
+    "answer": "**False.** Both $y = \\cos(Bx)$ and $y = \\sin(Bx)$ have the same period $\\dfrac{2\\pi}{|B|}$. The cosine and sine functions have identical periods; they differ only in their starting position (cosine starts at a maximum, sine starts at zero).",
+    "key_concept": "Sin and cos have the same period formula; cosine is just a shifted version of sine."
+  },
+  {
+    "id": "trig_graphing-q021",
+    "unit": "Trigonometric Graphing",
+    "topic": "Write-equation from features",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write an equation for a sinusoidal function with maximum $5$, minimum $-1$, period $\\pi$, that starts at the midline going upward at $x = 0$.",
+    "answer": "Amplitude $= \\frac{5-(-1)}{2} = 3$; midline $= \\frac{5+(-1)}{2} = 2$.\n$B = \\frac{2\\pi}{\\pi} = 2$.\nStarts at midline going up → use positive sine.\n$$y = 3\\sin(2x) + 2$$",
+    "key_concept": "A curve that starts at the midline going upward is modeled with positive sine; starting at max uses cosine."
+  },
+  {
+    "id": "trig_graphing-q022",
+    "unit": "Trigonometric Graphing",
+    "topic": "Applied sinusoidal model",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A buoy's height above sea level (in feet) is $h(t) = 3\\sin\\!\\left(\\dfrac{\\pi}{6}t\\right) + 5$, where $t$ is in seconds. (a) Maximum height? (b) Period? (c) Height at $t = 0$? (d) When does the buoy first reach its maximum height?",
+    "answer": "(a) Max $= 5 + 3 = 8$ ft; Min $= 5 - 3 = 2$ ft\n(b) Period $= \\dfrac{2\\pi}{\\pi/6} = 12$ seconds\n(c) $h(0) = 3\\sin(0) + 5 = 5$ ft (starts at midline)\n(d) First maximum when $\\dfrac{\\pi}{6}t = \\dfrac{\\pi}{2} \\implies t = 3$ seconds",
+    "key_concept": "Read amplitude, period, midline directly from the equation; solve for t when the sine argument equals π/2."
+  },
+  {
+    "id": "trig_graphing-q023",
+    "unit": "Trigonometric Graphing",
+    "topic": "Exam review values",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Find exact values (exam review):\n(a) $\\tan\\!\\left(\\dfrac{3\\pi}{4}\\right)$ (b) $\\csc\\!\\left(-\\dfrac{7\\pi}{4}\\right)$ (c) $\\cos\\!\\left(-\\dfrac{3\\pi}{2}\\right)$ (d) $\\cos\\!\\left(-\\dfrac{\\pi}{4}\\right)$",
+    "answer": "(a) $\\frac{3\\pi}{4} = 135°$: QII, ref $45°$, tan $-$ → $-1$\n(b) $-\\frac{7\\pi}{4} \\to \\frac{\\pi}{4} = 45°$: $\\sin 45° = \\frac{\\sqrt{2}}{2}$, $\\csc = \\sqrt{2}$\n(c) $-\\frac{3\\pi}{2} \\to 90°$: $\\cos 90° = 0$\n(d) $-\\frac{\\pi}{4} \\to 315°$: QIV, ref $45°$, cos $+$ → $\\frac{\\sqrt{2}}{2}$",
+    "key_concept": "Negative angles: add 2π (or 360°) to find the coterminal standard angle."
+  },
+  {
+    "id": "trig_graphing-q024",
+    "unit": "Trigonometric Graphing",
+    "topic": "Period comparison",
+    "difficulty": "hard",
+    "type": "multiple-choice",
+    "prompt": "Which of the following has the **longest** period?\n(A) $y = \\sin(4x)$ (B) $y = \\cos\\!\\left(\\frac{x}{2}\\right)$ (C) $y = 3\\sin(2x) + 1$ (D) $y = \\tan\\!\\left(\\frac{x}{3}\\right)$",
+    "answer": "**(B)** $y = \\cos\\!\\left(\\frac{x}{2}\\right)$ has period $\\dfrac{2\\pi}{1/2} = 4\\pi$.\n\nChecks:\n(A) Period $= \\frac{2\\pi}{4} = \\frac{\\pi}{2}$\n(B) Period $= 4\\pi$\n(C) Period $= \\frac{2\\pi}{2} = \\pi$\n(D) Period $= \\frac{\\pi}{1/3} = 3\\pi$\n\nLongest: $4\\pi$.",
+    "key_concept": "Compare periods by applying the correct formula to each; remember tan uses π/|B|."
+  },
+  {
+    "id": "trig_graphing-q025",
+    "unit": "Trigonometric Graphing",
+    "topic": "Full analysis",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Fully analyze $y = -1 + 3\\sin(2\\theta)$: state amplitude, period, midline, max, min, and the coordinates of the first maximum and minimum in $[0, 2\\pi]$.",
+    "answer": "Rewrite: $y = 3\\sin(2\\theta) - 1$\n\nAmplitude $= 3$; Period $= \\pi$; Midline $y = -1$; Max $= 2$; Min $= -4$\n\nFirst maximum when $2\\theta = \\frac{\\pi}{2} \\implies \\theta = \\frac{\\pi}{4}$: point $\\left(\\frac{\\pi}{4}, 2\\right)$\n\nFirst minimum when $2\\theta = \\frac{3\\pi}{2} \\implies \\theta = \\frac{3\\pi}{4}$: point $\\left(\\frac{3\\pi}{4}, -4\\right)$",
+    "key_concept": "Find max/min locations by solving Bθ = π/2 (max) and Bθ = 3π/2 (min), then solving for θ."
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "radicals_complex-q001",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rational Exponents",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Rewrite $\\sqrt[5]{a^3}$ using a rational exponent.",
+    "answer": "$\\sqrt[5]{a^3} = a^{3/5}$\n\nThe index becomes the denominator; the power becomes the numerator.",
+    "key_concept": "Converting between radical notation and rational exponent form"
+  },
+  {
+    "id": "radicals_complex-q002",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rational Exponents",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Evaluate $32^{3/5}$.",
+    "answer": "$32^{3/5} = \\left(\\sqrt[5]{32}\\right)^3 = 2^3 = 8$\n\nTake the fifth root first: $\\sqrt[5]{32} = 2$ since $2^5 = 32$. Then cube: $2^3 = 8$.",
+    "key_concept": "Evaluating expressions with rational exponents by taking root first"
+  },
+  {
+    "id": "radicals_complex-q003",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Simplifying Radicals",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify $\\sqrt{180}$.",
+    "answer": "$\\sqrt{180} = \\sqrt{36 \\cdot 5} = 6\\sqrt{5}$\n\nThe largest perfect square factor of 180 is 36.",
+    "key_concept": "Simplifying square roots by factoring out perfect squares"
+  },
+  {
+    "id": "radicals_complex-q004",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Simplifying Radicals",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Simplify $\\sqrt{50x^3y^4}$ completely.",
+    "answer": "$\\sqrt{50x^3y^4} = \\sqrt{25x^2y^4 \\cdot 2x} = 5xy^2\\sqrt{2x}$\n\nFactor: $50 = 25 \\cdot 2$, $x^3 = x^2 \\cdot x$, $y^4$ is already a perfect square. Extract the pairs.",
+    "key_concept": "Simplifying radicals with variable expressions"
+  },
+  {
+    "id": "radicals_complex-q005",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Adding and Subtracting Radicals",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify $3\\sqrt{8} - \\sqrt{18} + \\sqrt{50}$.",
+    "answer": "$\\sqrt{8} = 2\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$, $\\sqrt{50} = 5\\sqrt{2}$\n\n$3(2\\sqrt{2}) - 3\\sqrt{2} + 5\\sqrt{2} = 6\\sqrt{2} - 3\\sqrt{2} + 5\\sqrt{2} = 8\\sqrt{2}$",
+    "key_concept": "Simplifying then combining like radicals"
+  },
+  {
+    "id": "radicals_complex-q006",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Multiplying Radicals",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Expand and simplify $\\left(2 + \\sqrt{3}\\right)^2$.",
+    "answer": "$(2+\\sqrt{3})^2 = 4 + 4\\sqrt{3} + 3 = 7 + 4\\sqrt{3}$\n\nUse $(a+b)^2 = a^2 + 2ab + b^2$ with $a = 2$, $b = \\sqrt{3}$.",
+    "key_concept": "Squaring a binomial containing a radical"
+  },
+  {
+    "id": "radicals_complex-q007",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Multiplying Radicals",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Multiply and simplify $\\left(\\sqrt{6} + \\sqrt{2}\\right)\\left(\\sqrt{6} - \\sqrt{2}\\right)$.",
+    "answer": "$(\\sqrt{6})^2 - (\\sqrt{2})^2 = 6 - 2 = 4$\n\nDifference of squares: $(a+b)(a-b) = a^2 - b^2$. The result is rational.",
+    "key_concept": "Difference of squares with radicals produces a rational result"
+  },
+  {
+    "id": "radicals_complex-q008",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rationalizing Denominators",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Rationalize the denominator: $\\dfrac{10}{\\sqrt{5}}$.",
+    "answer": "$\\dfrac{10}{\\sqrt{5}} \\cdot \\dfrac{\\sqrt{5}}{\\sqrt{5}} = \\dfrac{10\\sqrt{5}}{5} = 2\\sqrt{5}$",
+    "key_concept": "Rationalizing a monomial square root denominator"
+  },
+  {
+    "id": "radicals_complex-q009",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rationalizing Denominators",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Rationalize the denominator and simplify: $\\dfrac{3}{1 - \\sqrt{2}}$.",
+    "answer": "$\\dfrac{3}{1-\\sqrt{2}} \\cdot \\dfrac{1+\\sqrt{2}}{1+\\sqrt{2}} = \\dfrac{3(1+\\sqrt{2})}{1-2} = \\dfrac{3+3\\sqrt{2}}{-1} = -3 - 3\\sqrt{2}$",
+    "key_concept": "Rationalizing with a binomial denominator using the conjugate"
+  },
+  {
+    "id": "radicals_complex-q010",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Solve $\\sqrt{5x - 4} = 6$.",
+    "answer": "$(\\sqrt{5x-4})^2 = 36$\n\n$5x - 4 = 36 \\implies 5x = 40 \\implies x = 8$\n\nCheck: $\\sqrt{40-4} = \\sqrt{36} = 6$. ✓",
+    "key_concept": "Solving a basic radical equation by squaring both sides"
+  },
+  {
+    "id": "radicals_complex-q011",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve and check for extraneous solutions: $\\sqrt{x + 3} = x - 3$.",
+    "answer": "Square: $x + 3 = x^2 - 6x + 9$\n\n$0 = x^2 - 7x + 6 = (x-1)(x-6)$\n\n$x = 1$ or $x = 6$\n\nCheck $x=1$: $\\sqrt{4} = 2 \\neq -2$. Extraneous.\n\nCheck $x=6$: $\\sqrt{9} = 3 = 6-3$. ✓\n\nSolution: $x = 6$",
+    "key_concept": "Identifying and rejecting extraneous solutions in radical equations"
+  },
+  {
+    "id": "radicals_complex-q012",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\dfrac{1}{\\sqrt{n}} = 1 - \\dfrac{2}{n}$.",
+    "answer": "Multiply both sides by $n$: $\\sqrt{n} = n - 2$\n\nSquare: $n = n^2 - 4n + 4$\n\n$0 = n^2 - 5n + 4 = (n-1)(n-4)$\n\n$n = 1$ or $n = 4$\n\nCheck $n=1$: $1 = 1 - 2 = -1$. False. Extraneous.\n\nCheck $n=4$: $\\frac{1}{2} = 1 - \\frac{1}{2} = \\frac{1}{2}$. ✓\n\nSolution: $n = 4$",
+    "key_concept": "Radical equation requiring algebraic manipulation before squaring"
+  },
+  {
+    "id": "radicals_complex-q013",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve $\\sqrt{3x + 7} - \\sqrt{x + 1} = 2$.",
+    "answer": "Isolate one radical: $\\sqrt{3x+7} = 2 + \\sqrt{x+1}$\n\nSquare: $3x+7 = 4 + 4\\sqrt{x+1} + (x+1)$\n\n$3x+7 = x+5 + 4\\sqrt{x+1}$\n\n$2x+2 = 4\\sqrt{x+1}$\n\n$x+1 = 2\\sqrt{x+1}$\n\nSquare again: $(x+1)^2 = 4(x+1)$\n\n$(x+1)^2 - 4(x+1) = 0$\n\n$(x+1)(x+1-4) = 0$\n\n$x = -1$ or $x = 3$\n\nCheck $x=-1$: $\\sqrt{4} - \\sqrt{0} = 2$. ✓\n\nCheck $x=3$: $\\sqrt{16} - \\sqrt{4} = 4-2 = 2$. ✓\n\nSolutions: $x = -1$ and $x = 3$",
+    "key_concept": "Two-radical equation requiring two rounds of squaring"
+  },
+  {
+    "id": "radicals_complex-q014",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Imaginary Unit",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify $\\sqrt{-75}$.",
+    "answer": "$\\sqrt{-75} = i\\sqrt{75} = i \\cdot 5\\sqrt{3} = 5i\\sqrt{3}$",
+    "key_concept": "Writing a square root of a negative number in terms of $i$"
+  },
+  {
+    "id": "radicals_complex-q015",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Powers of i",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify $i^{53}$.",
+    "answer": "$53 = 4(13) + 1$, remainder 1.\n\n$i^{53} = i^1 = i$",
+    "key_concept": "Finding powers of $i$ using the period-4 cycle"
+  },
+  {
+    "id": "radicals_complex-q016",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Number Arithmetic",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Multiply $(2 - 5i)(2 + 5i)$. What type of number is the result?",
+    "answer": "$(2-5i)(2+5i) = 4 + 25 = 29$\n\nThe result is a positive real number. This is always the case for a complex number times its conjugate: $(a+bi)(a-bi) = a^2 + b^2$.",
+    "key_concept": "Product of conjugate pairs is always real and positive"
+  },
+  {
+    "id": "radicals_complex-q017",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Number Arithmetic",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Compute $(1 + i)^4$.",
+    "answer": "$(1+i)^2 = 1 + 2i + i^2 = 1 + 2i - 1 = 2i$\n\n$(1+i)^4 = (2i)^2 = 4i^2 = 4(-1) = -4$",
+    "key_concept": "Squaring twice is often faster than expanding four factors at once"
+  },
+  {
+    "id": "radicals_complex-q018",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Dividing Complex Numbers",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Divide $\\dfrac{3 + 4i}{1 + 2i}$ and write in $a + bi$ form.",
+    "answer": "$\\dfrac{3+4i}{1+2i} \\cdot \\dfrac{1-2i}{1-2i} = \\dfrac{(3+4i)(1-2i)}{1+4} = \\dfrac{3-6i+4i-8i^2}{5} = \\dfrac{3-2i+8}{5} = \\dfrac{11-2i}{5}$\n\n$= \\dfrac{11}{5} - \\dfrac{2}{5}i$",
+    "key_concept": "Dividing complex numbers using the conjugate of the denominator"
+  },
+  {
+    "id": "radicals_complex-q019",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Dividing Complex Numbers",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Simplify $\\dfrac{(1 + i)^2}{1 - i}$.",
+    "answer": "$(1+i)^2 = 1 + 2i + i^2 = 2i$\n\n$\\dfrac{2i}{1-i} \\cdot \\dfrac{1+i}{1+i} = \\dfrac{2i(1+i)}{1+1} = \\dfrac{2i + 2i^2}{2} = \\dfrac{2i - 2}{2} = -1 + i$",
+    "key_concept": "Simplifying a compound complex fraction"
+  },
+  {
+    "id": "radicals_complex-q020",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Identify Error",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student simplified $\\sqrt{9 + 16} = \\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$. Identify the error and give the correct answer.",
+    "answer": "**Error:** $\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}$. Radicals do not distribute over addition.\n\n**Correct:** $\\sqrt{9 + 16} = \\sqrt{25} = 5$\n\nVerify the error: $3 + 4 = 7 \\neq 5$.",
+    "key_concept": "Radicals do not distribute over addition or subtraction"
+  },
+  {
+    "id": "radicals_complex-q021",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rationalizing Denominators",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Simplify $\\dfrac{\\sqrt{3} + \\sqrt{2}}{\\sqrt{3} - \\sqrt{2}}$ and write without radicals in the denominator.",
+    "answer": "$\\dfrac{\\sqrt{3}+\\sqrt{2}}{\\sqrt{3}-\\sqrt{2}} \\cdot \\dfrac{\\sqrt{3}+\\sqrt{2}}{\\sqrt{3}+\\sqrt{2}} = \\dfrac{(\\sqrt{3}+\\sqrt{2})^2}{3-2} = \\dfrac{3 + 2\\sqrt{6} + 2}{1} = 5 + 2\\sqrt{6}$",
+    "key_concept": "Rationalizing when both numerator and denominator contain radicals"
+  },
+  {
+    "id": "radicals_complex-q022",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Numbers",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or False: Every real number is a complex number. Justify your answer.",
+    "answer": "**True.** Every real number $a$ can be written as $a + 0i$, which is a complex number with $b = 0$. The real numbers are a subset of the complex numbers.",
+    "key_concept": "Real numbers are a special case of complex numbers"
+  },
+  {
+    "id": "radicals_complex-q023",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Powers of i",
+    "difficulty": "medium",
+    "type": "multiple-choice",
+    "prompt": "Which of the following equals $i^{-1}$?\n\nA) $i$\nB) $-i$\nC) $1$\nD) $-1$",
+    "answer": "**B) $-i$**\n\n$i^{-1} = \\dfrac{1}{i} \\cdot \\dfrac{i}{i} = \\dfrac{i}{i^2} = \\dfrac{i}{-1} = -i$\n\nAlternatively: $i^{-1} = i^{-1} \\cdot i^4 = i^3 = -i$.",
+    "key_concept": "Negative powers of $i$ can be found by adding multiples of 4"
+  },
+  {
+    "id": "radicals_complex-q024",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "The time $t$ (in seconds) for a pendulum of length $L$ (in feet) to complete one full swing is approximately $t = 2\\pi\\sqrt{\\dfrac{L}{32}}$. A pendulum completes one swing in $\\pi$ seconds. Find its length.",
+    "answer": "$\\pi = 2\\pi\\sqrt{\\dfrac{L}{32}}$\n\nDivide both sides by $2\\pi$: $\\dfrac{1}{2} = \\sqrt{\\dfrac{L}{32}}$\n\nSquare: $\\dfrac{1}{4} = \\dfrac{L}{32}$\n\n$L = 8$ feet\n\nCheck: $2\\pi\\sqrt{\\frac{8}{32}} = 2\\pi\\sqrt{\\frac{1}{4}} = 2\\pi \\cdot \\frac{1}{2} = \\pi$. ✓",
+    "key_concept": "Solving a real-world radical equation"
+  },
+  {
+    "id": "radicals_complex-q025",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Number Arithmetic",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "Find all complex numbers $z$ such that $z^2 = -5 + 12i$. Write in $a + bi$ form.\n\n(Hint: let $z = a + bi$ and expand.)",
+    "answer": "Let $z = a + bi$. Then $z^2 = a^2 - b^2 + 2abi$.\n\nSet equal to $-5 + 12i$:\n- Real part: $a^2 - b^2 = -5$\n- Imaginary part: $2ab = 12 \\implies ab = 6 \\implies b = \\dfrac{6}{a}$\n\nSubstitute: $a^2 - \\dfrac{36}{a^2} = -5$\n\nLet $u = a^2$: $u - \\dfrac{36}{u} = -5 \\implies u^2 + 5u - 36 = 0 \\implies (u+9)(u-4) = 0$\n\n$u = 4$ (since $u = a^2 \\geq 0$), so $a = \\pm 2$.\n\nIf $a = 2$: $b = 3$. If $a = -2$: $b = -3$.\n\n$z = 2 + 3i$ or $z = -2 - 3i$",
+    "key_concept": "Finding square roots of complex numbers by equating real and imaginary parts"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "quadratic_functions-q001",
+    "unit": "Quadratic Functions",
+    "topic": "Completing the Square",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Solve $(3x+1)^2 = 8$.",
+    "answer": "Take the square root of both sides:\n\n$3x + 1 = \\pm\\sqrt{8} = \\pm 2\\sqrt{2}$\n\n$3x = -1 \\pm 2\\sqrt{2}$\n\n$$x = \\frac{-1 \\pm 2\\sqrt{2}}{3}$$",
+    "key_concept": "Solving a perfect-square quadratic by taking square roots directly"
+  },
+  {
+    "id": "quadratic_functions-q002",
+    "unit": "Quadratic Functions",
+    "topic": "Completing the Square",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve by completing the square: $2x^2 + 6x + 3 = 0$.",
+    "answer": "Divide by 2: $x^2 + 3x + \\dfrac{3}{2} = 0$\n\n$x^2 + 3x = -\\dfrac{3}{2}$\n\nAdd $\\left(\\dfrac{3}{2}\\right)^2 = \\dfrac{9}{4}$:\n\n$x^2 + 3x + \\dfrac{9}{4} = -\\dfrac{3}{2} + \\dfrac{9}{4} = \\dfrac{3}{4}$\n\n$\\left(x + \\dfrac{3}{2}\\right)^2 = \\dfrac{3}{4}$\n\n$x + \\dfrac{3}{2} = \\pm\\dfrac{\\sqrt{3}}{2}$\n\n$$x = \\frac{-3 \\pm \\sqrt{3}}{2}$$",
+    "key_concept": "Completing the square when $a \\neq 1$: divide first"
+  },
+  {
+    "id": "quadratic_functions-q003",
+    "unit": "Quadratic Functions",
+    "topic": "Quadratic Formula",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "Consider $2x^2 + 8x + 10 = 0$. What are its roots?\n\nA) $x = 2 \\pm i$\nB) $x = -2 \\pm i$\nC) $x = 1 \\pm i$\nD) $x = -1 \\pm i$",
+    "answer": "**B) $x = -2 \\pm i$**\n\n$\\Delta = 64 - 80 = -16$\n\n$x = \\dfrac{-8 \\pm \\sqrt{-16}}{4} = \\dfrac{-8 \\pm 4i}{4} = -2 \\pm i$",
+    "key_concept": "Applying the quadratic formula when the discriminant is negative"
+  },
+  {
+    "id": "quadratic_functions-q004",
+    "unit": "Quadratic Functions",
+    "topic": "Quadratic Formula",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve $4x^2 - 3x + 2 = 0$ using the quadratic formula. Leave in $a + bi$ form.",
+    "answer": "$a = 4$, $b = -3$, $c = 2$\n\n$\\Delta = 9 - 32 = -23$\n\n$$x = \\frac{3 \\pm \\sqrt{-23}}{8} = \\frac{3 \\pm i\\sqrt{23}}{8}$$",
+    "key_concept": "Quadratic formula yielding complex roots"
+  },
+  {
+    "id": "quadratic_functions-q005",
+    "unit": "Quadratic Functions",
+    "topic": "Discriminant",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Without solving, determine the nature of the roots of $5x^2 + 7x + 2 = 0$ and $3x^2 - 4x + 2 = 0$.",
+    "answer": "$5x^2 + 7x + 2$: $\\Delta = 49 - 40 = 9 > 0$. **Two distinct real roots.**\n\n$3x^2 - 4x + 2$: $\\Delta = 16 - 24 = -8 < 0$. **Two complex conjugate roots, no real roots.**",
+    "key_concept": "Using the discriminant to classify roots without solving"
+  },
+  {
+    "id": "quadratic_functions-q006",
+    "unit": "Quadratic Functions",
+    "topic": "Discriminant",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find all real values of $k$ for which $2x^2 + kx + 3 = 0$ has a double root.",
+    "answer": "Double root $\\iff \\Delta = 0$:\n\n$k^2 - 4(2)(3) = 0 \\implies k^2 = 24 \\implies k = \\pm 2\\sqrt{6}$",
+    "key_concept": "Setting the discriminant equal to zero to find a double root condition"
+  },
+  {
+    "id": "quadratic_functions-q007",
+    "unit": "Quadratic Functions",
+    "topic": "Discriminant",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Find the value of $k$ such that $3x^2 - 6x + k = 0$ has two real roots. Express as an inequality.",
+    "answer": "Two real roots $\\iff \\Delta > 0$:\n\n$(-6)^2 - 4(3)(k) > 0$\n\n$36 - 12k > 0$\n\n$$k < 3$$",
+    "key_concept": "Using discriminant inequality to find the range of a parameter"
+  },
+  {
+    "id": "quadratic_functions-q008",
+    "unit": "Quadratic Functions",
+    "topic": "Equations in Quadratic Form",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve over the complex numbers: $x^4 + x^2 - 12 = 0$.",
+    "answer": "Let $u = x^2$: $u^2 + u - 12 = 0$\n\n$(u+4)(u-3) = 0$\n\n$u = -4$ or $u = 3$\n\nBack-substitute:\n- $x^2 = -4 \\implies x = \\pm 2i$\n- $x^2 = 3 \\implies x = \\pm\\sqrt{3}$\n\nFour solutions: $\\pm\\sqrt{3},\\ \\pm 2i$",
+    "key_concept": "Using substitution to reduce a degree-4 polynomial to a quadratic"
+  },
+  {
+    "id": "quadratic_functions-q009",
+    "unit": "Quadratic Functions",
+    "topic": "Equations in Quadratic Form",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve over the complex numbers: $(x^2 - x)^2 - 5(x^2 - x) - 6 = 0$.",
+    "answer": "Let $u = x^2 - x$: $u^2 - 5u - 6 = 0$\n\n$(u-6)(u+1) = 0 \\implies u = 6$ or $u = -1$\n\nCase 1: $x^2 - x - 6 = 0 \\implies (x-3)(x+2) = 0 \\implies x = 3,\\ -2$\n\nCase 2: $x^2 - x + 1 = 0 \\implies x = \\dfrac{1 \\pm i\\sqrt{3}}{2}$\n\nFour solutions: $3,\\ -2,\\ \\dfrac{1+i\\sqrt{3}}{2},\\ \\dfrac{1-i\\sqrt{3}}{2}$",
+    "key_concept": "Identifying and applying u-substitution with a composite expression"
+  },
+  {
+    "id": "quadratic_functions-q010",
+    "unit": "Quadratic Functions",
+    "topic": "Equations in Quadratic Form",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $x^{-2} - 2x^{-1} - 1 = 0$.",
+    "answer": "Let $u = x^{-1}$: $u^2 - 2u - 1 = 0$\n\n$u = \\dfrac{2 \\pm \\sqrt{4+4}}{2} = 1 \\pm \\sqrt{2}$\n\n$x = \\dfrac{1}{1+\\sqrt{2}} = \\sqrt{2} - 1$ and $x = \\dfrac{1}{1-\\sqrt{2}} = -1 - \\sqrt{2}$",
+    "key_concept": "Quadratic form with negative exponents; rationalize when taking reciprocals"
+  },
+  {
+    "id": "quadratic_functions-q011",
+    "unit": "Quadratic Functions",
+    "topic": "Vertex Form",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Write $y = x^2 - 6x + 11$ in vertex form $y - k = a(x-h)^2$. State the vertex.",
+    "answer": "$y = (x^2 - 6x + 9) + 2 = (x-3)^2 + 2$\n\nVertex form: $y - 2 = (x-3)^2$\n\nVertex: $(3, 2)$",
+    "key_concept": "Completing the square to convert standard form to vertex form"
+  },
+  {
+    "id": "quadratic_functions-q012",
+    "unit": "Quadratic Functions",
+    "topic": "Vertex Form",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find a vertex-form equation for the parabola with vertex $(-2, 5)$ that passes through the point $(2, 9)$.",
+    "answer": "$y - 5 = a(x + 2)^2$\n\nPlug in $(2, 9)$: $9 - 5 = a(2+2)^2 = 16a$\n\n$4 = 16a \\implies a = \\dfrac{1}{4}$\n\n$$y - 5 = \\frac{1}{4}(x+2)^2$$",
+    "key_concept": "Writing a vertex-form equation from vertex and one point"
+  },
+  {
+    "id": "quadratic_functions-q013",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "Graph $f(x) = 2x^2 - 4x + 1$, rewriting in vertex form first. Label: vertex, axis of symmetry, $y$-intercept. State domain and range.",
+    "answer": "$f(x) = 2(x^2 - 2x) + 1 = 2(x^2-2x+1-1)+1 = 2(x-1)^2 - 1$\n\nVertex form: $f(x) + 1 = 2(x-1)^2$\n\n- Vertex: $(1, -1)$\n- Axis of symmetry: $x = 1$\n- Opens upward ($a = 2 > 0$)\n- $y$-intercept: $f(0) = 1$, point $(0,1)$\n- Zeros: $2(x-1)^2 = 1 \\implies (x-1)^2 = \\frac{1}{2} \\implies x = 1 \\pm \\frac{\\sqrt{2}}{2}$\n- Domain: all reals; Range: $f(x) \\geq -1$",
+    "key_concept": "Converting to vertex form to graph efficiently"
+  },
+  {
+    "id": "quadratic_functions-q014",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "Graph $y = -2(3-x)(x-7)$. Label vertex, axis of symmetry, intercepts. State domain and range.",
+    "answer": "Zeros: $x = 3$ and $x = 7$.\n\nAxis of symmetry: $x = 5$.\n\nVertex: $y(5) = -2(3-5)(5-7) = -2(-2)(-2) = -8$. Vertex $(5, -8)$.\n\nExpand: $y = 2x^2 - 20x + 42$ (so $a = 2 > 0$, opens upward).\n\n$y$-intercept: $y(0) = -2(3)(0-7) = 42$.\n\nDomain: all reals. Range: $y \\geq -8$.",
+    "key_concept": "Graphing from factored form; axis of symmetry is midpoint of zeros"
+  },
+  {
+    "id": "quadratic_functions-q015",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "difficulty": "hard",
+    "type": "identify-error",
+    "prompt": "The graph of $y = ax^2 + bx + c$ opens upward, crosses the $y$-axis above the origin, and the vertex is to the left of the $y$-axis. A student claims $b < 0$ because the parabola is shifted left. Identify the error.",
+    "answer": "The student confused horizontal shift of the vertex with the sign of $b$.\n\nThe axis of symmetry is $x = -b/(2a)$. Vertex to the left means $-b/(2a) < 0$. With $a > 0$, this means $-b < 0$, so $b > 0$.\n\nThe sign of $b$ depends on both the vertex location AND the sign of $a$. When $a > 0$ and vertex is to the left, $b$ is positive, not negative.",
+    "key_concept": "Relating the sign of $b$ to the vertex location using $x = -b/(2a)$"
+  },
+  {
+    "id": "quadratic_functions-q016",
+    "unit": "Quadratic Functions",
+    "topic": "Writing Quadratic Equations",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Find a quadratic function with minimum $-9$ and zeros $\\dfrac{1}{2}$ and $-\\dfrac{5}{2}$.",
+    "answer": "$f(x) = a\\left(x - \\dfrac{1}{2}\\right)\\left(x + \\dfrac{5}{2}\\right)$\n\nVertex $x$-coordinate: midpoint $= \\dfrac{1/2 + (-5/2)}{2} = -1$.\n\n$f(-1) = a\\left(-\\dfrac{3}{2}\\right)\\left(\\dfrac{3}{2}\\right) = -\\dfrac{9a}{4} = -9 \\implies a = 4$\n\n$$f(x) = 4x^2 + 8x - 5$$",
+    "key_concept": "Writing a quadratic from zeros and a minimum value; vertex is midpoint of zeros"
+  },
+  {
+    "id": "quadratic_functions-q017",
+    "unit": "Quadratic Functions",
+    "topic": "Writing Quadratic Equations",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Find the equation of the parabola with one root $-4$, axis of symmetry $x = 1$, and range $y \\geq -3$.",
+    "answer": "Axis at $x = 1$, one root $-4$ (distance $5$ from axis).\n\nOther root: $1 + 5 = 6$.\n\nRange $y \\geq -3$: minimum $= -3$, vertex $(1, -3)$.\n\nVertex form: $y + 3 = a(x-1)^2$\n\nPlug in root $(6, 0)$: $3 = a(25) \\implies a = \\dfrac{3}{25}$\n\n$$y = \\frac{3}{25}(x-1)^2 - 3$$",
+    "key_concept": "Using symmetry to find the second root; vertex from range; vertex form with one extra condition"
+  },
+  {
+    "id": "quadratic_functions-q018",
+    "unit": "Quadratic Functions",
+    "topic": "Writing Quadratic Equations",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Find a quadratic equation with integral coefficients having roots $\\dfrac{2+\\sqrt{3}}{3}$ and $\\dfrac{2-\\sqrt{3}}{3}$.",
+    "answer": "Sum $= \\dfrac{4}{3}$. Product $= \\dfrac{4-3}{9} = \\dfrac{1}{9}$.\n\n$y = a\\left(x^2 - \\dfrac{4}{3}x + \\dfrac{1}{9}\\right)$\n\nLet $a = 9$:\n\n$$y = 9x^2 - 12x + 1$$",
+    "key_concept": "Using Vieta's in reverse to write a quadratic with irrational roots"
+  },
+  {
+    "id": "quadratic_functions-q019",
+    "unit": "Quadratic Functions",
+    "topic": "Vieta's Formulas",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Without solving, find the sum and product of the roots of $3x^2 - 7x + 4 = 0$.",
+    "answer": "$r + s = -\\dfrac{b}{a} = -\\dfrac{-7}{3} = \\dfrac{7}{3}$\n\n$rs = \\dfrac{c}{a} = \\dfrac{4}{3}$",
+    "key_concept": "Applying Vieta's formulas directly from the coefficients"
+  },
+  {
+    "id": "quadratic_functions-q020",
+    "unit": "Quadratic Functions",
+    "topic": "Vieta's Formulas",
+    "difficulty": "medium",
+    "type": "word-problem",
+    "prompt": "Two positive real numbers have a sum of $7$ and a product of $11$. Find the numbers.",
+    "answer": "The numbers are roots of $x^2 - 7x + 11 = 0$.\n\n$\\Delta = 49 - 44 = 5 > 0$ (two real roots).\n\n$$x = \\frac{7 \\pm \\sqrt{5}}{2}$$\n\nBoth values are positive (since $\\sqrt{5} < 7$).\n\nThe numbers are $\\dfrac{7+\\sqrt{5}}{2}$ and $\\dfrac{7-\\sqrt{5}}{2}$.",
+    "key_concept": "Using Vieta's to set up a quadratic from sum/product conditions"
+  },
+  {
+    "id": "quadratic_functions-q021",
+    "unit": "Quadratic Functions",
+    "topic": "Vieta's Formulas",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or False: If $r$ and $s$ are roots of $2x^2 - 5x + 3 = 0$, then $r + s = 5$ and $rs = 3$.",
+    "answer": "**False.** Vieta's formulas give $r + s = -b/a$ and $rs = c/a$, not $-b$ and $c$.\n\n$r + s = -(-5)/2 = \\dfrac{5}{2}$ and $rs = 3/2$.\n\nThe student forgot to divide by the leading coefficient $a = 2$.",
+    "key_concept": "Vieta's formulas require dividing by the leading coefficient"
+  },
+  {
+    "id": "quadratic_functions-q022",
+    "unit": "Quadratic Functions",
+    "topic": "Optimization",
+    "difficulty": "medium",
+    "type": "word-problem",
+    "prompt": "A ball is thrown upward with initial velocity $48$ ft/s from a height of $4$ feet. Its height at time $t$ seconds is $h(t) = -16t^2 + 48t + 4$. Find the maximum height and when it occurs.",
+    "answer": "$t_{\\text{vertex}} = -\\dfrac{48}{2(-16)} = \\dfrac{48}{32} = \\dfrac{3}{2}$ seconds\n\n$h\\!\\left(\\dfrac{3}{2}\\right) = -16\\left(\\dfrac{9}{4}\\right) + 48\\left(\\dfrac{3}{2}\\right) + 4 = -36 + 72 + 4 = 40$ feet\n\nMaximum height: $40$ feet at $t = 1.5$ seconds.",
+    "key_concept": "Vertex of a projectile equation gives maximum height and time"
+  },
+  {
+    "id": "quadratic_functions-q023",
+    "unit": "Quadratic Functions",
+    "topic": "Optimization",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "The length of a rectangle is $4$ cm less than $4$ times the width. If the area is $31$ cm², find the dimensions to the nearest hundredth of a centimeter.",
+    "answer": "Let $w$ = width. Length $= 4w - 4$.\n\n$w(4w-4) = 31 \\implies 4w^2 - 4w - 31 = 0$\n\n$w = \\dfrac{4 \\pm \\sqrt{16 + 496}}{8} = \\dfrac{4 \\pm \\sqrt{512}}{8} = \\dfrac{4 \\pm 16\\sqrt{2}}{8} = \\dfrac{1 + 2\\sqrt{2} \\cdot 2}{2}$\n\n$\\sqrt{512} = 16\\sqrt{2} \\approx 22.627$\n\n$w = \\dfrac{4 + 22.627}{8} \\approx \\dfrac{26.627}{8} \\approx 3.33$ cm\n\n$l = 4(3.33) - 4 \\approx 9.31$ cm",
+    "key_concept": "Setting up a quadratic area equation and solving with the quadratic formula"
+  },
+  {
+    "id": "quadratic_functions-q024",
+    "unit": "Quadratic Functions",
+    "topic": "Optimization",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A farmer fences a rectangular field against a straight river (one long side needs no fence). With $300$ m of fencing available, find the dimensions that maximize the area and state that area.",
+    "answer": "Let $w$ = width (two sides), $l$ = length (one side).\n\nConstraint: $2w + l = 300 \\implies l = 300 - 2w$\n\n$A = wl = w(300-2w) = -2w^2 + 300w$\n\n$w_{\\text{vertex}} = -\\dfrac{300}{2(-2)} = 75$ m\n\n$l = 300 - 150 = 150$ m\n\n$A_{\\text{max}} = 75 \\times 150 = 11250$ m²",
+    "key_concept": "One-side-free fencing optimization; optimal split is $l = 2w$"
+  },
+  {
+    "id": "quadratic_functions-q025",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the domain, range, and zeros of $g(x) = x^2 - 6x + 4$.",
+    "answer": "Vertex: $x = \\dfrac{6}{2} = 3$, $g(3) = 9 - 18 + 4 = -5$. Vertex $(3, -5)$.\n\n**Domain:** all real numbers.\n\n**Range:** $g(x) \\geq -5$.\n\n**Zeros:** $x^2 - 6x + 4 = 0 \\implies x = \\dfrac{6 \\pm \\sqrt{36-16}}{2} = \\dfrac{6 \\pm \\sqrt{20}}{2} = 3 \\pm \\sqrt{5}$.",
+    "key_concept": "Finding range from vertex; zeros from quadratic formula"
+  }
+]

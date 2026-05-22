@@ -1,0 +1,282 @@
+[
+  {
+    "id": "log_exp-001",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "What does $a^{m/n}$ equal in radical form?",
+    "back": "$a^{m/n} = \\left(\\sqrt[n]{a}\\right)^m = \\sqrt[n]{a^m}$\n\nTake the root first (index $n$), then raise to the power $m$. Taking the root first keeps numbers smaller.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-002",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "What does a negative exponent mean? Give the rule.",
+    "back": "$x^{-m} = \\dfrac{1}{x^m}$\n\nA negative exponent means take the reciprocal. For a fraction: $\\left(\\dfrac{a}{b}\\right)^{-m} = \\left(\\dfrac{b}{a}\\right)^m$",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-003",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "State all 9 laws from the Exponent Bible.",
+    "back": "1. $x^m x^n = x^{m+n}$\n2. $x^m / x^n = x^{m-n}$\n3. $x^{-m} = 1/x^m$\n4. $x^0 = 1$\n5. $(x^m)^n = x^{mn}$\n6. $\\sqrt[n]{x} = x^{1/n}$\n7. $(\\sqrt[n]{x})^m = x^{m/n}$\n8. $(xy)^n = x^n y^n$ and $(x/y)^n = x^n/y^n$\n9. $(x+y)^n \\neq x^n + y^n$ — you CANNOT distribute an exponent over addition",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-004",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "Simplify $27^{2/3}$.",
+    "back": "$27^{2/3} = \\left(\\sqrt[3]{27}\\right)^2 = 3^2 = 9$\n\nTake the cube root first: $\\sqrt[3]{27} = 3$. Then square: $3^2 = 9$.",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-005",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "front": "Simplify $\\left(\\dfrac{4}{9}\\right)^{-3/2}$.",
+    "back": "Step 1 — negative exponent means flip the fraction:\n$$\\left(\\frac{9}{4}\\right)^{3/2}$$\nStep 2 — take the square root, then cube:\n$$\\left(\\frac{3}{2}\\right)^3 = \\frac{27}{8}$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-006",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Exponential Functions",
+    "front": "What are the key features of $y = b^x$ for $b > 1$?",
+    "back": "- Domain: all real numbers\n- Range: $y > 0$\n- Asymptote: $y = 0$ (the $x$-axis)\n- Always passes through $(0, 1)$ and $(1, b)$\n- Graph increases (grows) left to right\n- Never touches the $x$-axis",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-007",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Exponential Functions",
+    "front": "What is different about $y = b^x$ when $0 < b < 1$?",
+    "back": "When $0 < b < 1$ the function **decays** — it decreases left to right.\n\nAll other features are the same: passes through $(0,1)$, asymptote $y = 0$, domain all reals, range $y > 0$.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-008",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Compositions of Functions",
+    "front": "What does $(f \\circ g)(x)$ mean? How do you compute it?",
+    "back": "$(f \\circ g)(x) = f(g(x))$\n\nApply $g$ first, then feed that result into $f$.\n\nImportant: $(f \\circ g)(x) \\neq (g \\circ f)(x)$ in general — order matters.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-009",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Inverse Functions",
+    "front": "How do you find the inverse of a function $f(x)$?",
+    "back": "1. Replace $f(x)$ with $y$.\n2. Swap $x$ and $y$.\n3. Solve for $y$.\n4. Write $f^{-1}(x) = \\ldots$\n\nVerification: $(f \\circ f^{-1})(x) = x$ AND $(f^{-1} \\circ f)(x) = x$",
+    "type": "procedure"
+  },
+  {
+    "id": "log_exp-010",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Inverse Functions",
+    "front": "How are $y = \\log_b x$ and $y = b^x$ related graphically?",
+    "back": "They are **inverses** of each other — their graphs are reflections over the line $y = x$.\n\nEvery point $(a, b)$ on one graph corresponds to the point $(b, a)$ on the other.\n\nExample: $g(x) = \\log_4 x$ has inverse $g^{-1}(x) = 4^x$.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-011",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "front": "State the definition of $\\log_b x$ using a biconditional.",
+    "back": "$$\\log_b x = y \\iff b^y = x$$\n\nThe log asks: \"What power of $b$ gives $x$?\"\n\nConstraints: $b > 0$, $b \\neq 1$, and $x > 0$ (domain of log is positive numbers only).",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-012",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "front": "What is the domain of $\\log_b x$? Why?",
+    "back": "Domain: $x > 0$ (strictly positive).\n\nReason: $b^y$ is always positive for any real $y$, so there is no exponent you can put on $b$ to get a negative number or zero.\n\n$\\log_b(\\text{negative}) = $ undefined. $\\log_b 0 = $ undefined.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-013",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "front": "What is the common log? What is the natural log?",
+    "back": "**Common log:** $\\log x = \\log_{10} x$ (base 10, implied when no base is written)\n\n**Natural log:** $\\ln x = \\log_e x$ where $e \\approx 2.718$\n\nBoth obey all the same log laws.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-014",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Basic Log Properties",
+    "front": "State the four key log identities (the ones involving $b^0$, $b^1$, and inverses).",
+    "back": "1. $\\log_b 1 = 0$ &nbsp;&nbsp;&nbsp; (because $b^0 = 1$)\n2. $\\log_b b = 1$ &nbsp;&nbsp;&nbsp; (because $b^1 = b$)\n3. $b^{\\log_b x} = x$ &nbsp;&nbsp;&nbsp; (exponential undoes log)\n4. $\\log_b b^x = x$ &nbsp;&nbsp;&nbsp; (log undoes exponential)",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-015",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Basic Log Properties",
+    "front": "Evaluate $\\log_2 \\sqrt{8}$. Show all steps.",
+    "back": "$$\\log_2 \\sqrt{8} = \\log_2 8^{1/2} = \\log_2 (2^3)^{1/2} = \\log_2 2^{3/2} = \\frac{3}{2}$$\n\nExpress the argument as a power of the base, then use $\\log_b b^x = x$.",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-016",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Basic Log Properties",
+    "front": "Evaluate $\\log_3 \\dfrac{1}{81}$.",
+    "back": "$$\\log_3 \\frac{1}{81} = \\log_3 3^{-4} = -4$$\n\nSince $81 = 3^4$, so $\\frac{1}{81} = 3^{-4}$.",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-017",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "State the three laws of logarithms.",
+    "back": "1. **Product:** $\\log_b(MN) = \\log_b M + \\log_b N$\n2. **Quotient:** $\\log_b(M/N) = \\log_b M - \\log_b N$\n3. **Power:** $\\log_b M^k = k\\log_b M$\n\nThese mirror the laws of exponents because logs ARE exponents.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-018",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "COMMON MISTAKE: What does $\\log(M + N)$ equal?",
+    "back": "**Nothing simpler.** $\\log(M + N)$ CANNOT be simplified.\n\n$\\log(M+N) \\neq \\log M + \\log N$\n\nThe product law says $\\log(M \\cdot N) = \\log M + \\log N$ — it only applies to a PRODUCT, not a SUM. This is the #1 error in the unit.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-019",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "Expand $\\log_b \\dfrac{x^2\\sqrt{y}}{z^3}$ completely.",
+    "back": "Step 1 — Quotient law:\n$$\\log_b(x^2\\sqrt{y}) - \\log_b z^3$$\nStep 2 — Product law:\n$$\\log_b x^2 + \\log_b y^{1/2} - \\log_b z^3$$\nStep 3 — Power law:\n$$2\\log_b x + \\frac{1}{2}\\log_b y - 3\\log_b z$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-020",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "Condense $3\\log x - \\dfrac{1}{2}\\log y + 2\\log z$ into a single log.",
+    "back": "Step 1 — Power law (coefficients become exponents):\n$$\\log x^3 - \\log y^{1/2} + \\log z^2$$\nStep 2 — Combine (+ means multiply, − means divide):\n$$\\log\\!\\left(\\frac{x^3 z^2}{\\sqrt{y}}\\right)$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-021",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "What is $\\log_b M^k$? Common mistake to avoid?",
+    "back": "$\\log_b M^k = k\\log_b M$\n\nThe exponent $k$ becomes a **coefficient** (moves in front).\n\nCommon mistake: $\\log_b M^k \\neq (\\log_b M)^k$\n\nThe exponent does NOT stay as an exponent on the entire log expression.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-022",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "front": "Domain warning: Is $\\log x^2 = 2\\log x$?",
+    "back": "Not exactly. $\\log x^2 = 2\\log|x|$, not $2\\log x$.\n\nWhen $x < 0$: $x^2 > 0$ so $\\log x^2$ is defined, but $\\log x$ is not.\n\nIn most class problems $x > 0$ is assumed, but on proofs or harder problems, write $2\\log|x|$.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-023",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "front": "State the change of base formula and the reciprocal base identity.",
+    "back": "**Change of base:**\n$$\\log_b n = \\frac{\\log n}{\\log b} = \\frac{\\ln n}{\\ln b}$$\n\n**Reciprocal base identity:**\n$$\\log_b n = \\frac{1}{\\log_n b}$$\n\nSo $\\log_b n$ and $\\log_n b$ are always reciprocals of each other.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-024",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "front": "Simplify $\\dfrac{1}{\\log_2 6} + \\dfrac{1}{\\log_5 6}$.",
+    "back": "Use $\\dfrac{1}{\\log_b n} = \\log_n b$:\n\n$$= \\log_6 2 + \\log_6 5$$\n\nProduct law (same base now):\n\n$$= \\log_6(2 \\cdot 5) = \\log_6 10$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-025",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "front": "What are $\\log_2 8$ and $\\log_8 2$? What relationship do they show?",
+    "back": "$\\log_2 8 = 3$ and $\\log_8 2 = \\dfrac{1}{3}$\n\nThey are **reciprocals**. This illustrates the identity:\n$$\\log_b n = \\frac{1}{\\log_n b}$$\n\nAlso: $\\log_3 \\sqrt{3} = \\dfrac{1}{2}$ and $\\log_{\\sqrt{3}} 3 = 2$ — same pattern.",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-026",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "front": "What is the procedure for solving a logarithmic equation?",
+    "back": "1. **Isolate** — get all logs on one side, combined into a single log using the laws.\n2. **Convert** — rewrite $\\log_b x = y$ as $b^y = x$ (exponential form).\n3. **Solve** the resulting algebraic equation.\n4. **Check domain** — substitute back and verify all log arguments are positive. Reject any extraneous solutions.",
+    "type": "procedure"
+  },
+  {
+    "id": "log_exp-027",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "front": "Solve $\\log_4(x-6) + \\log_4 x = 2$. Show all steps including domain check.",
+    "back": "Step 1 — Product law: $\\log_4[x(x-6)] = 2$\nStep 2 — Convert: $x(x-6) = 16$\nStep 3 — Expand: $x^2 - 6x - 16 = 0 \\Rightarrow (x-8)(x+2) = 0$\n$x = 8$ or $x = -2$\nStep 4 — Check: $x = -2$ makes $\\log_4(-8)$ — undefined. Reject.\n\n$$\\boxed{x = 8}$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-028",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "front": "Why must you always check answers in log equations?",
+    "back": "Combining logs using the product/quotient law can introduce **extraneous solutions** — values that satisfy the algebra but violate the domain ($x > 0$ for all log arguments).\n\nExample: solving $\\log_4(x-6) + \\log_4 x = 2$ produces $x = 8$ and $x = -2$, but $x = -2$ makes $\\log_4(-8)$ — undefined. Always check.",
+    "type": "definition"
+  },
+  {
+    "id": "log_exp-029",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Nested Logarithms",
+    "front": "How do you solve a nested logarithm like $\\log_5(\\log_3 x) = 0$?",
+    "back": "Work from the outside in.\n\nStep 1: $5^0 = \\log_3 x \\Rightarrow 1 = \\log_3 x$\nStep 2: $3^1 = x \\Rightarrow x = 3$\n\nCheck: $\\log_3 3 = 1$ and $\\log_5(1) = 0$ ✓\n\nPattern: each '= 0' layer peels off as $b^0 = 1$.",
+    "type": "procedure"
+  },
+  {
+    "id": "log_exp-030",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Nested Logarithms",
+    "front": "Solve $\\log_5(\\log_3 x) = 0$.",
+    "back": "Step 1: $5^0 = \\log_3 x \\Rightarrow 1 = \\log_3 x$\nStep 2: $3^1 = x$\n\n$$\\boxed{x = 3}$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-031",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "front": "What are the three strategies for solving exponential equations?",
+    "back": "1. **Common base** — rewrite both sides as powers of the same base, then equate exponents. (e.g., $8^x = 2^7 \\cdot 4^9 \\Rightarrow 2^{3x} = 2^{25}$)\n\n2. **Take log of both sides** — use the power law to bring the variable down. (e.g., $3^x = 20 \\Rightarrow x\\log 3 = \\log 20$)\n\n3. **Substitution** — when $b^{2x}$ and $b^x$ both appear, let $u = b^x$ to get a quadratic.",
+    "type": "procedure"
+  },
+  {
+    "id": "log_exp-032",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "front": "Solve $3^x + 1 = 2 \\cdot 3^{-x}$ using substitution.",
+    "back": "Step 1 — Multiply both sides by $3^x$:\n$$(3^x)^2 + 3^x = 2$$\nStep 2 — Let $u = 3^x$: $u^2 + u - 2 = 0$\nStep 3 — Factor: $(u+2)(u-1) = 0 \\Rightarrow u = -2$ or $u = 1$\nStep 4 — Back-sub: $3^x = -2$ impossible; $3^x = 1 = 3^0 \\Rightarrow x = 0$\n\n$$\\boxed{x = 0}$$",
+    "type": "example"
+  },
+  {
+    "id": "log_exp-033",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "front": "State the discrete compound growth formula and what each variable means.",
+    "back": "$$A = P(1+r)^t$$\n\n- $A$ = final amount\n- $P$ = initial amount (principal)\n- $r$ = growth rate per period (decimal)\n- $t$ = number of periods\n\nWhen $r < 0$, this is exponential decay.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-034",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "front": "State the continuous growth/decay formula and what each variable means.",
+    "back": "$$A = Pe^{rt}$$\n\n- $A$ = final amount\n- $P$ = initial amount\n- $r$ = continuous rate (positive = growth, negative = decay)\n- $t$ = time\n- $e \\approx 2.718$ (Euler's number)\n\nUsed when growth is happening continuously at every instant.",
+    "type": "formula"
+  },
+  {
+    "id": "log_exp-035",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "front": "How do you find the half-life from $A = Pe^{rt}$?",
+    "back": "Set $A = P/2$ and solve for $t$:\n\n$$\\frac{P}{2} = Pe^{rt} \\Rightarrow \\frac{1}{2} = e^{rt} \\Rightarrow \\ln\\!\\left(\\frac{1}{2}\\right) = rt$$\n\n$$t_{\\text{half}} = \\frac{-\\ln 2}{r}$$\n\n(Since $r < 0$ for decay, the half-life $t_{\\text{half}}$ is positive.)",
+    "type": "procedure"
+  }
+]

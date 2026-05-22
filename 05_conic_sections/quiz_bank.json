@@ -1,0 +1,252 @@
+[
+  {
+    "id": "conic_sections-q001",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "difficulty": "easy",
+    "type": "write-equation",
+    "prompt": "Write the standard form equation of the circle with center $(6, -7)$ and circumference $10\\pi$.",
+    "answer": "Circumference $= 2\\pi r = 10\\pi \\Rightarrow r = 5 \\Rightarrow r^2 = 25$.\n\n$$(x - 6)^2 + (y + 7)^2 = 25$$",
+    "key_concept": "Using $C = 2\\pi r$ to find the radius before writing the circle equation"
+  },
+  {
+    "id": "conic_sections-q002",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write the standard form equation of the circle with endpoints of a diameter $(-11, -17)$ and $(-5, -13)$.",
+    "answer": "Center $= \\left(\\frac{-11+(-5)}{2},\\ \\frac{-17+(-13)}{2}\\right) = (-8, -15)$.\n\n$r^2 = (-5-(-8))^2 + (-13-(-15))^2 = 9 + 4 = 13$.\n\n$$(x+8)^2 + (y+15)^2 = 13$$",
+    "key_concept": "Finding the center as the midpoint of a diameter and using the distance formula for r²"
+  },
+  {
+    "id": "conic_sections-q003",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write the equation of the circle that has center $(-3, 1)$ and is tangent to the line $x = 4$.",
+    "answer": "The radius equals the horizontal distance from center $(-3, 1)$ to the line $x = 4$:\n$$r = |-3 - 4| = 7, \\quad r^2 = 49$$\n\n$$(x+3)^2 + (y-1)^2 = 49$$",
+    "key_concept": "Radius equals horizontal distance from center to a vertical tangent line"
+  },
+  {
+    "id": "conic_sections-q004",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "easy",
+    "type": "identify-features",
+    "prompt": "For the parabola $y = \\dfrac{1}{4}(x+3)^2 - 3$, identify the vertex, focus, directrix, and axis of symmetry.",
+    "answer": "Vertex: $(-3, -3)$. Here $a = \\frac{1}{4}$, so $c = \\frac{1}{4a} = 1$.\n\n- Focus: $(-3,\\ -3 + 1) = (-3, -2)$\n- Directrix: $y = -3 - 1 = -4$\n- Axis of symmetry: $x = -3$",
+    "key_concept": "Using c = 1/(4a) to find the focal distance from vertex form"
+  },
+  {
+    "id": "conic_sections-q005",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "medium",
+    "type": "identify-features",
+    "prompt": "Find the vertex, focus, and directrix of $y = -2x^2 + 16x - 32$ by completing the square.",
+    "answer": "$y = -2(x^2 - 8x) - 32 = -2(x^2 - 8x + 16) - 32 + 32 = -2(x-4)^2$\n\nVertex: $(4, 0)$. $a = -2$, $c = \\frac{1}{4(-2)} = -\\frac{1}{8}$.\n\n- Focus: $\\left(4, -\\frac{1}{8}\\right)$\n- Directrix: $y = \\frac{1}{8}$",
+    "key_concept": "Completing the square then applying c = 1/(4a); negative c means opens down"
+  },
+  {
+    "id": "conic_sections-q006",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write the vertex form equation of the parabola that opens up or down, has vertex $(4, -9)$, and passes through $(6, -13)$.",
+    "answer": "Let $y + 9 = \\frac{1}{4c}(x-4)^2$. Substitute $(6, -13)$:\n\n$$-13 + 9 = \\frac{1}{4c}(6-4)^2$$\n$$-4 = \\frac{1}{4c}(4) \\implies -1 = \\frac{1}{4c}$$\n\n$$\\boxed{y + 9 = -1(x-4)^2}$$",
+    "key_concept": "Substituting a known point into the conic form to determine the coefficient 1/(4c)"
+  },
+  {
+    "id": "conic_sections-q007",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "medium",
+    "type": "identify-features",
+    "prompt": "Identify the vertex, focus, directrix, and axis of symmetry of $x = -2y^2 + 16y - 36$.",
+    "answer": "$x = -2(y^2 - 8y) - 36 = -2(y-4)^2 - 4$\n\nSo $x + 4 = -2(y-4)^2$. Horizontal parabola; $c = \\frac{1}{4(-2)} = -\\frac{1}{8}$ (opens left).\n\n- Vertex: $(-4, 4)$\n- Focus: $\\left(-4 - \\frac{1}{8},\\ 4\\right) = \\left(-\\frac{33}{8}, 4\\right)$\n- Directrix: $x = -4 + \\frac{1}{8} = -\\frac{31}{8}$\n- Axis of symmetry: $y = 4$",
+    "key_concept": "Recognizing a horizontal parabola when y is the squared variable"
+  },
+  {
+    "id": "conic_sections-q008",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write the equation of the parabola with focus $\\left(3, \\dfrac{81}{8}\\right)$ and directrix $y = \\dfrac{79}{8}$.",
+    "answer": "The vertex is halfway between focus and directrix:\n$$k = \\frac{81/8 + 79/8}{2} = \\frac{160/8}{2} = 10$$\n\nSo vertex is $(3, 10)$. $c = \\frac{81}{8} - 10 = \\frac{81}{8} - \\frac{80}{8} = \\frac{1}{8}$. So $\\frac{1}{4c} = 2$.\n\n$$y = 2(x-3)^2 + 10$$",
+    "key_concept": "Finding the vertex as the midpoint between focus and directrix"
+  },
+  {
+    "id": "conic_sections-q009",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "difficulty": "easy",
+    "type": "identify-features",
+    "prompt": "Identify the center, vertices, co-vertices, and foci of $\\dfrac{(x-2)^2}{9} + \\dfrac{y^2}{49} = 1$.",
+    "answer": "$a^2 = 49$ (under $y^2$, vertical major axis), $b^2 = 9$, $c^2 = 40$, $c = 2\\sqrt{10}$.\n\n- Center: $(2, 0)$\n- Vertices: $(2, 7)$ and $(2, -7)$\n- Co-vertices: $(5, 0)$ and $(-1, 0)$\n- Foci: $(2, 2\\sqrt{10})$ and $(2, -2\\sqrt{10})$",
+    "key_concept": "The larger denominator determines a² and the major axis direction"
+  },
+  {
+    "id": "conic_sections-q010",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Convert $49x^2 + 9y^2 - 196x - 245 = 0$ to standard form and identify center, vertices, co-vertices, and foci.",
+    "answer": "$49(x^2 - 4x + 4) + 9y^2 = 245 + 196 = 441$\n\n$$\\frac{(x-2)^2}{9} + \\frac{y^2}{49} = 1$$\n\nCenter $(2, 0)$. $a^2 = 49$ (vertical). $b^2 = 9$. $c = 2\\sqrt{10}$.\n\nVertices: $(2, \\pm 7)$. Co-vertices: $(\\pm 1 + 2, 0) \\to (5,0), (-1,0)$. Foci: $(2, \\pm 2\\sqrt{10})$.",
+    "key_concept": "Completing the square in one variable; remember to add 49(4) = 196 to the right side"
+  },
+  {
+    "id": "conic_sections-q011",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Find the equation of the ellipse with foci $(-3, 4)$ and $(9, 4)$ and sum of focal radii 14.",
+    "answer": "Center $= (3, 4)$. $2a = 14 \\Rightarrow a = 7, a^2 = 49$.\n$c = 9 - 3 = 6, c^2 = 36$. $b^2 = 49 - 36 = 13$. Horizontal major axis.\n\n$$\\frac{(x-3)^2}{49} + \\frac{(y-4)^2}{13} = 1$$",
+    "key_concept": "Sum of focal radii = 2a; use the focal distance formula c² = a² − b²"
+  },
+  {
+    "id": "conic_sections-q012",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write the equation of the ellipse with foci $(\\sqrt{11}, -1)$ and $(-\\sqrt{11}, -1)$ and minor axis endpoints $(0, 4)$ and $(0, -6)$.",
+    "answer": "Center of minor axis: midpoint of $(0,4)$ and $(0,-6)$ is $(0, -1)$. Center $= (0, -1)$. ✓\n\n$c = \\sqrt{11}$, $c^2 = 11$ (horizontal foci). $b = 5$ (half the minor axis length), $b^2 = 25$.\n\n$a^2 = b^2 + c^2 = 25 + 11 = 36$.\n\n$$\\frac{x^2}{36} + \\frac{(y+1)^2}{25} = 1$$",
+    "key_concept": "Minor axis endpoints give b directly; use a² = b² + c² for ellipses"
+  },
+  {
+    "id": "conic_sections-q013",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "easy",
+    "type": "identify-features",
+    "prompt": "Identify the center, vertices, foci, and asymptotes of $\\dfrac{x^2}{16} - \\dfrac{(y-3)^2}{4} = 1$.",
+    "answer": "Horizontal hyperbola. Center $(0, 3)$. $a^2 = 16$, $b^2 = 4$, $c^2 = 20$, $c = 2\\sqrt{5}$.\n\n- Vertices: $(4, 3)$ and $(-4, 3)$\n- Foci: $(2\\sqrt{5}, 3)$ and $(-2\\sqrt{5}, 3)$\n- Asymptotes: $y - 3 = \\pm\\dfrac{2}{4}x = \\pm\\dfrac{1}{2}x$",
+    "key_concept": "Asymptote slope for horizontal hyperbola is ±b/a"
+  },
+  {
+    "id": "conic_sections-q014",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Convert $x^2 - 4y^2 - 2x - 16y - 11 = 0$ to standard form and identify center, vertices, foci, and asymptotes.",
+    "answer": "$(x^2 - 2x + 1) - 4(y^2 + 4y + 4) = 11 + 1 - 16 = -4$\n\n$(x-1)^2 - 4(y+2)^2 = -4$\n\n$$\\frac{(y+2)^2}{1} - \\frac{(x-1)^2}{4} = 1$$\n\nVertical hyperbola. Center $(1,-2)$. $a=1$, $b=2$, $c=\\sqrt{5}$.\nVertices: $(1,-1)$ and $(1,-3)$. Foci: $(1, -2\\pm\\sqrt{5})$.\nAsymptotes: $y + 2 = \\pm\\frac{1}{2}(x-1)$.",
+    "key_concept": "When dividing by a negative to get standard form, the y-term becomes positive — making it a vertical hyperbola"
+  },
+  {
+    "id": "conic_sections-q015",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Find the equation of the hyperbola with foci $(-3, -2)$ and $(-3, 8)$ and difference of focal radii 8.",
+    "answer": "Center $(-3, 3)$. $2a = 8 \\Rightarrow a = 4, a^2 = 16$.\n$c = 5, c^2 = 25$. $b^2 = 25 - 16 = 9$. Vertical (foci share $x=-3$).\n\n$$\\frac{(y-3)^2}{16} - \\frac{(x+3)^2}{9} = 1$$",
+    "key_concept": "For hyperbolas: b² = c² − a² (note: c² = a² + b² so b² = c² − a²)"
+  },
+  {
+    "id": "conic_sections-q016",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write the standard form equation of the hyperbola with vertices $(10, -6)$ and $(-12, -6)$ and perimeter of central rectangle equal to 100.",
+    "answer": "Center: midpoint of vertices $= (-1, -6)$. $a = 11$ (half of $10 - (-12) = 22$). Horizontal.\n\nPerimeter of central rectangle $= 4a + 4b = 100$\n$44 + 4b = 100 \\Rightarrow b = 14$, $b^2 = 196$.\n\n$$\\frac{(x+1)^2}{121} - \\frac{(y+6)^2}{196} = 1$$",
+    "key_concept": "Central rectangle has perimeter 4a + 4b; use this to find b when perimeter is given"
+  },
+  {
+    "id": "conic_sections-q017",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "hard",
+    "type": "identify-error",
+    "prompt": "A student solves for the equation of a hyperbola with vertices $(4,5)$ and $(4,-1)$ and writes:\n$$\\frac{(x-4)^2}{9} - \\frac{(y-2)^2}{169} = 1$$\nIdentify all errors.",
+    "answer": "Errors:\n1. The vertices $(4,5)$ and $(4,-1)$ share $x=4$, so the transverse axis is **vertical** — the $(y-k)^2$ term must be positive.\n2. Center is $(4, 2)$ (midpoint), $a = 3$, $a^2 = 9$ — the $9$ goes under the $(y-k)^2$ term, not $(x-k)^2$.\n\nThe correct form should be $\\dfrac{(y-2)^2}{9} - \\dfrac{(x-4)^2}{b^2} = 1$. Without additional information, $b^2$ cannot be determined.",
+    "key_concept": "Orientation of hyperbola is determined by which axis the vertices lie on — vertical vertices → vertical hyperbola"
+  },
+  {
+    "id": "conic_sections-q018",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "Which conic section is represented by $4x^2 + 4y^2 - 8x + 16y - 20 = 0$?\n\nA) Parabola\nB) Ellipse\nC) Circle\nD) Hyperbola",
+    "answer": "C) Circle.\n\nThe coefficients of $x^2$ and $y^2$ are both $4$ — equal and same sign.\n\nDividing through by 4: $x^2 + y^2 - 2x + 4y - 5 = 0$.\nCompleting the square: $(x-1)^2 + (y+2)^2 = 10$.\nCenter $(1,-2)$, $r = \\sqrt{10}$.",
+    "key_concept": "Equal coefficients on x² and y² (same sign) → circle"
+  },
+  {
+    "id": "conic_sections-q019",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Classify, convert to standard form, and identify all key features of $16x^2 + 25y^2 + 32x - 100y - 284 = 0$.",
+    "answer": "Coefficients $16$ and $25$ are unequal positive → **Ellipse**.\n\n$16(x^2+2x+1) + 25(y^2-4y+4) = 284 + 16 + 100 = 400$\n\n$$\\frac{(x+1)^2}{25} + \\frac{(y-2)^2}{16} = 1$$\n\nCenter $(-1,2)$. $a^2=25$ (horizontal), $b^2=16$, $c^2=9$, $c=3$.\nVertices: $(4,2)$ and $(-6,2)$. Co-vertices: $(-1,6)$ and $(-1,-2)$. Foci: $(2,2)$ and $(-4,2)$.",
+    "key_concept": "Add coefficient × CTS value to right side; the larger denominator determines a² and axis direction"
+  },
+  {
+    "id": "conic_sections-q020",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Classify, convert to standard form, and identify the vertex and focus of $x^2 + y + 12x + 34 = 0$.",
+    "answer": "Only $x^2$ present → **Parabola**.\n\n$x^2 + 12x = -y - 34$\n$(x+6)^2 - 36 = -y - 34$\n$(x+6)^2 = -y + 2 = -(y-2)$\n\nVertex $(-6, 2)$. $4c = -1$, so $c = -\\frac{1}{4}$.\nFocus: $(-6,\\ 2 - \\frac{1}{4}) = (-6, \\frac{7}{4})$.",
+    "key_concept": "A single squared variable → parabola; complete the square in that variable"
+  },
+  {
+    "id": "conic_sections-q021",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "difficulty": "hard",
+    "type": "identify-error",
+    "prompt": "A student claims $-25x^2 = -4y^2 + 50x + 125$ is an ellipse because \"$x^2$ and $y^2$ are both present.\" Find the error, correctly classify the conic, and write its equation in standard form.",
+    "answer": "The student ignored the **signs** of the squared terms. Rearranging:\n$4y^2 - 25x^2 - 50x - 125 = 0$\nCoefficients: $-25$ on $x^2$ and $+4$ on $y^2$ — opposite signs → **Hyperbola**.\n\n$4y^2 - 25(x^2 + 2x + 1) = 125 - 25 = 100$\n$\\frac{y^2}{25} - \\frac{(x+1)^2}{4} = 1$\n\nVertical hyperbola. Center $(-1, 0)$, $a=5$, $b=2$, $c=\\sqrt{29}$.",
+    "key_concept": "Must check the SIGNS of the x² and y² coefficients, not just their presence"
+  },
+  {
+    "id": "conic_sections-q022",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Solve the system: $x^2 + y^2 = 25$ and $y = 3$.",
+    "answer": "Substitute $y = 3$:\n$$x^2 + 9 = 25 \\Rightarrow x^2 = 16 \\Rightarrow x = \\pm 4$$\n\nSolutions: $(4, 3)$ and $(-4, 3)$.",
+    "key_concept": "Direct substitution of a constant into the conic equation"
+  },
+  {
+    "id": "conic_sections-q023",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve the system:\n$$-2y^2 + 33x - y + 72 = 0$$\n$$-3x + y - 4 = 0$$",
+    "answer": "From line: $y = 3x + 4$. Substitute:\n$-2(3x+4)^2 + 33x - (3x+4) + 72 = 0$\n$-2(9x^2+24x+16) + 30x + 68 = 0$\n$-18x^2 - 48x - 32 + 30x + 68 = 0$\n$-18x^2 - 18x + 36 = 0$\n$x^2 + x - 2 = (x+2)(x-1) = 0$\n\n$x = -2 \\Rightarrow y = -2$: $(-2, -2)$.\n$x = 1 \\Rightarrow y = 7$: $(1, 7)$.",
+    "key_concept": "Solve the linear equation for y first; substitute into the quadratic"
+  },
+  {
+    "id": "conic_sections-q024",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve the system:\n$$4y^2 - 3x - 6y - 3 = 0$$\n$$x - 2y = -1$$",
+    "answer": "From line: $x = 2y - 1$. Substitute:\n$4y^2 - 3(2y-1) - 6y - 3 = 0$\n$4y^2 - 6y + 3 - 6y - 3 = 0$\n$4y^2 - 12y = 0$\n$4y(y-3) = 0$\n$y = 0$ or $y = 3$\n\n$y=0$: $x = -1$. $(-1, 0)$.\n$y=3$: $x = 5$. $(5, 3)$.",
+    "key_concept": "Substituting from the linear equation eliminates x, leaving a factorable quadratic in y"
+  },
+  {
+    "id": "conic_sections-q025",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve the system:\n$$2y^2 + x + 16y + 5 = 0$$\n$$y^2 + x + 8y + 5 = 0$$",
+    "answer": "Subtract equation 2 from equation 1:\n$(2y^2 + x + 16y + 5) - (y^2 + x + 8y + 5) = 0$\n$y^2 + 8y = 0$\n$y(y+8) = 0$\n$y = 0$ or $y = -8$\n\nSub into equation 2:\n$y=0$: $0 + x + 0 + 5 = 0 \\Rightarrow x = -5$. $(-5, 0)$.\n$y=-8$: $64 + x - 64 + 5 = 0 \\Rightarrow x = -5$. $(-5, -8)$.",
+    "key_concept": "Subtracting two conic equations eliminates x (and the constant), giving a factorable equation in y alone"
+  }
+]

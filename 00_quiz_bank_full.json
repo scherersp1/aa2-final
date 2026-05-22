@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "radicals_complex-q001",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rational Exponents",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Rewrite $\\sqrt[5]{a^3}$ using a rational exponent.",
+    "answer": "$\\sqrt[5]{a^3} = a^{3/5}$\n\nThe index becomes the denominator; the power becomes the numerator.",
+    "key_concept": "Converting between radical notation and rational exponent form"
+  },
+  {
+    "id": "radicals_complex-q002",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rational Exponents",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Evaluate $32^{3/5}$.",
+    "answer": "$32^{3/5} = \\left(\\sqrt[5]{32}\\right)^3 = 2^3 = 8$\n\nTake the fifth root first: $\\sqrt[5]{32} = 2$ since $2^5 = 32$. Then cube: $2^3 = 8$.",
+    "key_concept": "Evaluating expressions with rational exponents by taking root first"
+  },
+  {
+    "id": "radicals_complex-q003",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Simplifying Radicals",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify $\\sqrt{180}$.",
+    "answer": "$\\sqrt{180} = \\sqrt{36 \\cdot 5} = 6\\sqrt{5}$\n\nThe largest perfect square factor of 180 is 36.",
+    "key_concept": "Simplifying square roots by factoring out perfect squares"
+  },
+  {
+    "id": "radicals_complex-q004",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Simplifying Radicals",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Simplify $\\sqrt{50x^3y^4}$ completely.",
+    "answer": "$\\sqrt{50x^3y^4} = \\sqrt{25x^2y^4 \\cdot 2x} = 5xy^2\\sqrt{2x}$\n\nFactor: $50 = 25 \\cdot 2$, $x^3 = x^2 \\cdot x$, $y^4$ is already a perfect square. Extract the pairs.",
+    "key_concept": "Simplifying radicals with variable expressions"
+  },
+  {
+    "id": "radicals_complex-q005",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Adding and Subtracting Radicals",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify $3\\sqrt{8} - \\sqrt{18} + \\sqrt{50}$.",
+    "answer": "$\\sqrt{8} = 2\\sqrt{2}$, $\\sqrt{18} = 3\\sqrt{2}$, $\\sqrt{50} = 5\\sqrt{2}$\n\n$3(2\\sqrt{2}) - 3\\sqrt{2} + 5\\sqrt{2} = 6\\sqrt{2} - 3\\sqrt{2} + 5\\sqrt{2} = 8\\sqrt{2}$",
+    "key_concept": "Simplifying then combining like radicals"
+  },
+  {
+    "id": "radicals_complex-q006",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Multiplying Radicals",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Expand and simplify $\\left(2 + \\sqrt{3}\\right)^2$.",
+    "answer": "$(2+\\sqrt{3})^2 = 4 + 4\\sqrt{3} + 3 = 7 + 4\\sqrt{3}$\n\nUse $(a+b)^2 = a^2 + 2ab + b^2$ with $a = 2$, $b = \\sqrt{3}$.",
+    "key_concept": "Squaring a binomial containing a radical"
+  },
+  {
+    "id": "radicals_complex-q007",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Multiplying Radicals",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Multiply and simplify $\\left(\\sqrt{6} + \\sqrt{2}\\right)\\left(\\sqrt{6} - \\sqrt{2}\\right)$.",
+    "answer": "$(\\sqrt{6})^2 - (\\sqrt{2})^2 = 6 - 2 = 4$\n\nDifference of squares: $(a+b)(a-b) = a^2 - b^2$. The result is rational.",
+    "key_concept": "Difference of squares with radicals produces a rational result"
+  },
+  {
+    "id": "radicals_complex-q008",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rationalizing Denominators",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Rationalize the denominator: $\\dfrac{10}{\\sqrt{5}}$.",
+    "answer": "$\\dfrac{10}{\\sqrt{5}} \\cdot \\dfrac{\\sqrt{5}}{\\sqrt{5}} = \\dfrac{10\\sqrt{5}}{5} = 2\\sqrt{5}$",
+    "key_concept": "Rationalizing a monomial square root denominator"
+  },
+  {
+    "id": "radicals_complex-q009",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rationalizing Denominators",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Rationalize the denominator and simplify: $\\dfrac{3}{1 - \\sqrt{2}}$.",
+    "answer": "$\\dfrac{3}{1-\\sqrt{2}} \\cdot \\dfrac{1+\\sqrt{2}}{1+\\sqrt{2}} = \\dfrac{3(1+\\sqrt{2})}{1-2} = \\dfrac{3+3\\sqrt{2}}{-1} = -3 - 3\\sqrt{2}$",
+    "key_concept": "Rationalizing with a binomial denominator using the conjugate"
+  },
+  {
+    "id": "radicals_complex-q010",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Solve $\\sqrt{5x - 4} = 6$.",
+    "answer": "$(\\sqrt{5x-4})^2 = 36$\n\n$5x - 4 = 36 \\implies 5x = 40 \\implies x = 8$\n\nCheck: $\\sqrt{40-4} = \\sqrt{36} = 6$. \u2713",
+    "key_concept": "Solving a basic radical equation by squaring both sides"
+  },
+  {
+    "id": "radicals_complex-q011",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve and check for extraneous solutions: $\\sqrt{x + 3} = x - 3$.",
+    "answer": "Square: $x + 3 = x^2 - 6x + 9$\n\n$0 = x^2 - 7x + 6 = (x-1)(x-6)$\n\n$x = 1$ or $x = 6$\n\nCheck $x=1$: $\\sqrt{4} = 2 \\neq -2$. Extraneous.\n\nCheck $x=6$: $\\sqrt{9} = 3 = 6-3$. \u2713\n\nSolution: $x = 6$",
+    "key_concept": "Identifying and rejecting extraneous solutions in radical equations"
+  },
+  {
+    "id": "radicals_complex-q012",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\dfrac{1}{\\sqrt{n}} = 1 - \\dfrac{2}{n}$.",
+    "answer": "Multiply both sides by $n$: $\\sqrt{n} = n - 2$\n\nSquare: $n = n^2 - 4n + 4$\n\n$0 = n^2 - 5n + 4 = (n-1)(n-4)$\n\n$n = 1$ or $n = 4$\n\nCheck $n=1$: $1 = 1 - 2 = -1$. False. Extraneous.\n\nCheck $n=4$: $\\frac{1}{2} = 1 - \\frac{1}{2} = \\frac{1}{2}$. \u2713\n\nSolution: $n = 4$",
+    "key_concept": "Radical equation requiring algebraic manipulation before squaring"
+  },
+  {
+    "id": "radicals_complex-q013",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve $\\sqrt{3x + 7} - \\sqrt{x + 1} = 2$.",
+    "answer": "Isolate one radical: $\\sqrt{3x+7} = 2 + \\sqrt{x+1}$\n\nSquare: $3x+7 = 4 + 4\\sqrt{x+1} + (x+1)$\n\n$3x+7 = x+5 + 4\\sqrt{x+1}$\n\n$2x+2 = 4\\sqrt{x+1}$\n\n$x+1 = 2\\sqrt{x+1}$\n\nSquare again: $(x+1)^2 = 4(x+1)$\n\n$(x+1)^2 - 4(x+1) = 0$\n\n$(x+1)(x+1-4) = 0$\n\n$x = -1$ or $x = 3$\n\nCheck $x=-1$: $\\sqrt{4} - \\sqrt{0} = 2$. \u2713\n\nCheck $x=3$: $\\sqrt{16} - \\sqrt{4} = 4-2 = 2$. \u2713\n\nSolutions: $x = -1$ and $x = 3$",
+    "key_concept": "Two-radical equation requiring two rounds of squaring"
+  },
+  {
+    "id": "radicals_complex-q014",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Imaginary Unit",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify $\\sqrt{-75}$.",
+    "answer": "$\\sqrt{-75} = i\\sqrt{75} = i \\cdot 5\\sqrt{3} = 5i\\sqrt{3}$",
+    "key_concept": "Writing a square root of a negative number in terms of $i$"
+  },
+  {
+    "id": "radicals_complex-q015",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Powers of i",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify $i^{53}$.",
+    "answer": "$53 = 4(13) + 1$, remainder 1.\n\n$i^{53} = i^1 = i$",
+    "key_concept": "Finding powers of $i$ using the period-4 cycle"
+  },
+  {
+    "id": "radicals_complex-q016",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Number Arithmetic",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Multiply $(2 - 5i)(2 + 5i)$. What type of number is the result?",
+    "answer": "$(2-5i)(2+5i) = 4 + 25 = 29$\n\nThe result is a positive real number. This is always the case for a complex number times its conjugate: $(a+bi)(a-bi) = a^2 + b^2$.",
+    "key_concept": "Product of conjugate pairs is always real and positive"
+  },
+  {
+    "id": "radicals_complex-q017",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Number Arithmetic",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Compute $(1 + i)^4$.",
+    "answer": "$(1+i)^2 = 1 + 2i + i^2 = 1 + 2i - 1 = 2i$\n\n$(1+i)^4 = (2i)^2 = 4i^2 = 4(-1) = -4$",
+    "key_concept": "Squaring twice is often faster than expanding four factors at once"
+  },
+  {
+    "id": "radicals_complex-q018",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Dividing Complex Numbers",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Divide $\\dfrac{3 + 4i}{1 + 2i}$ and write in $a + bi$ form.",
+    "answer": "$\\dfrac{3+4i}{1+2i} \\cdot \\dfrac{1-2i}{1-2i} = \\dfrac{(3+4i)(1-2i)}{1+4} = \\dfrac{3-6i+4i-8i^2}{5} = \\dfrac{3-2i+8}{5} = \\dfrac{11-2i}{5}$\n\n$= \\dfrac{11}{5} - \\dfrac{2}{5}i$",
+    "key_concept": "Dividing complex numbers using the conjugate of the denominator"
+  },
+  {
+    "id": "radicals_complex-q019",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Dividing Complex Numbers",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Simplify $\\dfrac{(1 + i)^2}{1 - i}$.",
+    "answer": "$(1+i)^2 = 1 + 2i + i^2 = 2i$\n\n$\\dfrac{2i}{1-i} \\cdot \\dfrac{1+i}{1+i} = \\dfrac{2i(1+i)}{1+1} = \\dfrac{2i + 2i^2}{2} = \\dfrac{2i - 2}{2} = -1 + i$",
+    "key_concept": "Simplifying a compound complex fraction"
+  },
+  {
+    "id": "radicals_complex-q020",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Identify Error",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student simplified $\\sqrt{9 + 16} = \\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$. Identify the error and give the correct answer.",
+    "answer": "**Error:** $\\sqrt{a + b} \\neq \\sqrt{a} + \\sqrt{b}$. Radicals do not distribute over addition.\n\n**Correct:** $\\sqrt{9 + 16} = \\sqrt{25} = 5$\n\nVerify the error: $3 + 4 = 7 \\neq 5$.",
+    "key_concept": "Radicals do not distribute over addition or subtraction"
+  },
+  {
+    "id": "radicals_complex-q021",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Rationalizing Denominators",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Simplify $\\dfrac{\\sqrt{3} + \\sqrt{2}}{\\sqrt{3} - \\sqrt{2}}$ and write without radicals in the denominator.",
+    "answer": "$\\dfrac{\\sqrt{3}+\\sqrt{2}}{\\sqrt{3}-\\sqrt{2}} \\cdot \\dfrac{\\sqrt{3}+\\sqrt{2}}{\\sqrt{3}+\\sqrt{2}} = \\dfrac{(\\sqrt{3}+\\sqrt{2})^2}{3-2} = \\dfrac{3 + 2\\sqrt{6} + 2}{1} = 5 + 2\\sqrt{6}$",
+    "key_concept": "Rationalizing when both numerator and denominator contain radicals"
+  },
+  {
+    "id": "radicals_complex-q022",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Numbers",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or False: Every real number is a complex number. Justify your answer.",
+    "answer": "**True.** Every real number $a$ can be written as $a + 0i$, which is a complex number with $b = 0$. The real numbers are a subset of the complex numbers.",
+    "key_concept": "Real numbers are a special case of complex numbers"
+  },
+  {
+    "id": "radicals_complex-q023",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Powers of i",
+    "difficulty": "medium",
+    "type": "multiple-choice",
+    "prompt": "Which of the following equals $i^{-1}$?\n\nA) $i$\nB) $-i$\nC) $1$\nD) $-1$",
+    "answer": "**B) $-i$**\n\n$i^{-1} = \\dfrac{1}{i} \\cdot \\dfrac{i}{i} = \\dfrac{i}{i^2} = \\dfrac{i}{-1} = -i$\n\nAlternatively: $i^{-1} = i^{-1} \\cdot i^4 = i^3 = -i$.",
+    "key_concept": "Negative powers of $i$ can be found by adding multiples of 4"
+  },
+  {
+    "id": "radicals_complex-q024",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Radical Equations",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "The time $t$ (in seconds) for a pendulum of length $L$ (in feet) to complete one full swing is approximately $t = 2\\pi\\sqrt{\\dfrac{L}{32}}$. A pendulum completes one swing in $\\pi$ seconds. Find its length.",
+    "answer": "$\\pi = 2\\pi\\sqrt{\\dfrac{L}{32}}$\n\nDivide both sides by $2\\pi$: $\\dfrac{1}{2} = \\sqrt{\\dfrac{L}{32}}$\n\nSquare: $\\dfrac{1}{4} = \\dfrac{L}{32}$\n\n$L = 8$ feet\n\nCheck: $2\\pi\\sqrt{\\frac{8}{32}} = 2\\pi\\sqrt{\\frac{1}{4}} = 2\\pi \\cdot \\frac{1}{2} = \\pi$. \u2713",
+    "key_concept": "Solving a real-world radical equation"
+  },
+  {
+    "id": "radicals_complex-q025",
+    "unit": "Radicals and Complex Numbers",
+    "topic": "Complex Number Arithmetic",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "Find all complex numbers $z$ such that $z^2 = -5 + 12i$. Write in $a + bi$ form.\n\n(Hint: let $z = a + bi$ and expand.)",
+    "answer": "Let $z = a + bi$. Then $z^2 = a^2 - b^2 + 2abi$.\n\nSet equal to $-5 + 12i$:\n- Real part: $a^2 - b^2 = -5$\n- Imaginary part: $2ab = 12 \\implies ab = 6 \\implies b = \\dfrac{6}{a}$\n\nSubstitute: $a^2 - \\dfrac{36}{a^2} = -5$\n\nLet $u = a^2$: $u - \\dfrac{36}{u} = -5 \\implies u^2 + 5u - 36 = 0 \\implies (u+9)(u-4) = 0$\n\n$u = 4$ (since $u = a^2 \\geq 0$), so $a = \\pm 2$.\n\nIf $a = 2$: $b = 3$. If $a = -2$: $b = -3$.\n\n$z = 2 + 3i$ or $z = -2 - 3i$",
+    "key_concept": "Finding square roots of complex numbers by equating real and imaginary parts"
+  },
+  {
+    "id": "quadratic_functions-q001",
+    "unit": "Quadratic Functions",
+    "topic": "Completing the Square",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Solve $(3x+1)^2 = 8$.",
+    "answer": "Take the square root of both sides:\n\n$3x + 1 = \\pm\\sqrt{8} = \\pm 2\\sqrt{2}$\n\n$3x = -1 \\pm 2\\sqrt{2}$\n\n$$x = \\frac{-1 \\pm 2\\sqrt{2}}{3}$$",
+    "key_concept": "Solving a perfect-square quadratic by taking square roots directly"
+  },
+  {
+    "id": "quadratic_functions-q002",
+    "unit": "Quadratic Functions",
+    "topic": "Completing the Square",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve by completing the square: $2x^2 + 6x + 3 = 0$.",
+    "answer": "Divide by 2: $x^2 + 3x + \\dfrac{3}{2} = 0$\n\n$x^2 + 3x = -\\dfrac{3}{2}$\n\nAdd $\\left(\\dfrac{3}{2}\\right)^2 = \\dfrac{9}{4}$:\n\n$x^2 + 3x + \\dfrac{9}{4} = -\\dfrac{3}{2} + \\dfrac{9}{4} = \\dfrac{3}{4}$\n\n$\\left(x + \\dfrac{3}{2}\\right)^2 = \\dfrac{3}{4}$\n\n$x + \\dfrac{3}{2} = \\pm\\dfrac{\\sqrt{3}}{2}$\n\n$$x = \\frac{-3 \\pm \\sqrt{3}}{2}$$",
+    "key_concept": "Completing the square when $a \\neq 1$: divide first"
+  },
+  {
+    "id": "quadratic_functions-q003",
+    "unit": "Quadratic Functions",
+    "topic": "Quadratic Formula",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "Consider $2x^2 + 8x + 10 = 0$. What are its roots?\n\nA) $x = 2 \\pm i$\nB) $x = -2 \\pm i$\nC) $x = 1 \\pm i$\nD) $x = -1 \\pm i$",
+    "answer": "**B) $x = -2 \\pm i$**\n\n$\\Delta = 64 - 80 = -16$\n\n$x = \\dfrac{-8 \\pm \\sqrt{-16}}{4} = \\dfrac{-8 \\pm 4i}{4} = -2 \\pm i$",
+    "key_concept": "Applying the quadratic formula when the discriminant is negative"
+  },
+  {
+    "id": "quadratic_functions-q004",
+    "unit": "Quadratic Functions",
+    "topic": "Quadratic Formula",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve $4x^2 - 3x + 2 = 0$ using the quadratic formula. Leave in $a + bi$ form.",
+    "answer": "$a = 4$, $b = -3$, $c = 2$\n\n$\\Delta = 9 - 32 = -23$\n\n$$x = \\frac{3 \\pm \\sqrt{-23}}{8} = \\frac{3 \\pm i\\sqrt{23}}{8}$$",
+    "key_concept": "Quadratic formula yielding complex roots"
+  },
+  {
+    "id": "quadratic_functions-q005",
+    "unit": "Quadratic Functions",
+    "topic": "Discriminant",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Without solving, determine the nature of the roots of $5x^2 + 7x + 2 = 0$ and $3x^2 - 4x + 2 = 0$.",
+    "answer": "$5x^2 + 7x + 2$: $\\Delta = 49 - 40 = 9 > 0$. **Two distinct real roots.**\n\n$3x^2 - 4x + 2$: $\\Delta = 16 - 24 = -8 < 0$. **Two complex conjugate roots, no real roots.**",
+    "key_concept": "Using the discriminant to classify roots without solving"
+  },
+  {
+    "id": "quadratic_functions-q006",
+    "unit": "Quadratic Functions",
+    "topic": "Discriminant",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find all real values of $k$ for which $2x^2 + kx + 3 = 0$ has a double root.",
+    "answer": "Double root $\\iff \\Delta = 0$:\n\n$k^2 - 4(2)(3) = 0 \\implies k^2 = 24 \\implies k = \\pm 2\\sqrt{6}$",
+    "key_concept": "Setting the discriminant equal to zero to find a double root condition"
+  },
+  {
+    "id": "quadratic_functions-q007",
+    "unit": "Quadratic Functions",
+    "topic": "Discriminant",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Find the value of $k$ such that $3x^2 - 6x + k = 0$ has two real roots. Express as an inequality.",
+    "answer": "Two real roots $\\iff \\Delta > 0$:\n\n$(-6)^2 - 4(3)(k) > 0$\n\n$36 - 12k > 0$\n\n$$k < 3$$",
+    "key_concept": "Using discriminant inequality to find the range of a parameter"
+  },
+  {
+    "id": "quadratic_functions-q008",
+    "unit": "Quadratic Functions",
+    "topic": "Equations in Quadratic Form",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve over the complex numbers: $x^4 + x^2 - 12 = 0$.",
+    "answer": "Let $u = x^2$: $u^2 + u - 12 = 0$\n\n$(u+4)(u-3) = 0$\n\n$u = -4$ or $u = 3$\n\nBack-substitute:\n- $x^2 = -4 \\implies x = \\pm 2i$\n- $x^2 = 3 \\implies x = \\pm\\sqrt{3}$\n\nFour solutions: $\\pm\\sqrt{3},\\ \\pm 2i$",
+    "key_concept": "Using substitution to reduce a degree-4 polynomial to a quadratic"
+  },
+  {
+    "id": "quadratic_functions-q009",
+    "unit": "Quadratic Functions",
+    "topic": "Equations in Quadratic Form",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve over the complex numbers: $(x^2 - x)^2 - 5(x^2 - x) - 6 = 0$.",
+    "answer": "Let $u = x^2 - x$: $u^2 - 5u - 6 = 0$\n\n$(u-6)(u+1) = 0 \\implies u = 6$ or $u = -1$\n\nCase 1: $x^2 - x - 6 = 0 \\implies (x-3)(x+2) = 0 \\implies x = 3,\\ -2$\n\nCase 2: $x^2 - x + 1 = 0 \\implies x = \\dfrac{1 \\pm i\\sqrt{3}}{2}$\n\nFour solutions: $3,\\ -2,\\ \\dfrac{1+i\\sqrt{3}}{2},\\ \\dfrac{1-i\\sqrt{3}}{2}$",
+    "key_concept": "Identifying and applying u-substitution with a composite expression"
+  },
+  {
+    "id": "quadratic_functions-q010",
+    "unit": "Quadratic Functions",
+    "topic": "Equations in Quadratic Form",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $x^{-2} - 2x^{-1} - 1 = 0$.",
+    "answer": "Let $u = x^{-1}$: $u^2 - 2u - 1 = 0$\n\n$u = \\dfrac{2 \\pm \\sqrt{4+4}}{2} = 1 \\pm \\sqrt{2}$\n\n$x = \\dfrac{1}{1+\\sqrt{2}} = \\sqrt{2} - 1$ and $x = \\dfrac{1}{1-\\sqrt{2}} = -1 - \\sqrt{2}$",
+    "key_concept": "Quadratic form with negative exponents; rationalize when taking reciprocals"
+  },
+  {
+    "id": "quadratic_functions-q011",
+    "unit": "Quadratic Functions",
+    "topic": "Vertex Form",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Write $y = x^2 - 6x + 11$ in vertex form $y - k = a(x-h)^2$. State the vertex.",
+    "answer": "$y = (x^2 - 6x + 9) + 2 = (x-3)^2 + 2$\n\nVertex form: $y - 2 = (x-3)^2$\n\nVertex: $(3, 2)$",
+    "key_concept": "Completing the square to convert standard form to vertex form"
+  },
+  {
+    "id": "quadratic_functions-q012",
+    "unit": "Quadratic Functions",
+    "topic": "Vertex Form",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find a vertex-form equation for the parabola with vertex $(-2, 5)$ that passes through the point $(2, 9)$.",
+    "answer": "$y - 5 = a(x + 2)^2$\n\nPlug in $(2, 9)$: $9 - 5 = a(2+2)^2 = 16a$\n\n$4 = 16a \\implies a = \\dfrac{1}{4}$\n\n$$y - 5 = \\frac{1}{4}(x+2)^2$$",
+    "key_concept": "Writing a vertex-form equation from vertex and one point"
+  },
+  {
+    "id": "quadratic_functions-q013",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "Graph $f(x) = 2x^2 - 4x + 1$, rewriting in vertex form first. Label: vertex, axis of symmetry, $y$-intercept. State domain and range.",
+    "answer": "$f(x) = 2(x^2 - 2x) + 1 = 2(x^2-2x+1-1)+1 = 2(x-1)^2 - 1$\n\nVertex form: $f(x) + 1 = 2(x-1)^2$\n\n- Vertex: $(1, -1)$\n- Axis of symmetry: $x = 1$\n- Opens upward ($a = 2 > 0$)\n- $y$-intercept: $f(0) = 1$, point $(0,1)$\n- Zeros: $2(x-1)^2 = 1 \\implies (x-1)^2 = \\frac{1}{2} \\implies x = 1 \\pm \\frac{\\sqrt{2}}{2}$\n- Domain: all reals; Range: $f(x) \\geq -1$",
+    "key_concept": "Converting to vertex form to graph efficiently"
+  },
+  {
+    "id": "quadratic_functions-q014",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "Graph $y = -2(3-x)(x-7)$. Label vertex, axis of symmetry, intercepts. State domain and range.",
+    "answer": "Zeros: $x = 3$ and $x = 7$.\n\nAxis of symmetry: $x = 5$.\n\nVertex: $y(5) = -2(3-5)(5-7) = -2(-2)(-2) = -8$. Vertex $(5, -8)$.\n\nExpand: $y = 2x^2 - 20x + 42$ (so $a = 2 > 0$, opens upward).\n\n$y$-intercept: $y(0) = -2(3)(0-7) = 42$.\n\nDomain: all reals. Range: $y \\geq -8$.",
+    "key_concept": "Graphing from factored form; axis of symmetry is midpoint of zeros"
+  },
+  {
+    "id": "quadratic_functions-q015",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "difficulty": "hard",
+    "type": "identify-error",
+    "prompt": "The graph of $y = ax^2 + bx + c$ opens upward, crosses the $y$-axis above the origin, and the vertex is to the left of the $y$-axis. A student claims $b < 0$ because the parabola is shifted left. Identify the error.",
+    "answer": "The student confused horizontal shift of the vertex with the sign of $b$.\n\nThe axis of symmetry is $x = -b/(2a)$. Vertex to the left means $-b/(2a) < 0$. With $a > 0$, this means $-b < 0$, so $b > 0$.\n\nThe sign of $b$ depends on both the vertex location AND the sign of $a$. When $a > 0$ and vertex is to the left, $b$ is positive, not negative.",
+    "key_concept": "Relating the sign of $b$ to the vertex location using $x = -b/(2a)$"
+  },
+  {
+    "id": "quadratic_functions-q016",
+    "unit": "Quadratic Functions",
+    "topic": "Writing Quadratic Equations",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Find a quadratic function with minimum $-9$ and zeros $\\dfrac{1}{2}$ and $-\\dfrac{5}{2}$.",
+    "answer": "$f(x) = a\\left(x - \\dfrac{1}{2}\\right)\\left(x + \\dfrac{5}{2}\\right)$\n\nVertex $x$-coordinate: midpoint $= \\dfrac{1/2 + (-5/2)}{2} = -1$.\n\n$f(-1) = a\\left(-\\dfrac{3}{2}\\right)\\left(\\dfrac{3}{2}\\right) = -\\dfrac{9a}{4} = -9 \\implies a = 4$\n\n$$f(x) = 4x^2 + 8x - 5$$",
+    "key_concept": "Writing a quadratic from zeros and a minimum value; vertex is midpoint of zeros"
+  },
+  {
+    "id": "quadratic_functions-q017",
+    "unit": "Quadratic Functions",
+    "topic": "Writing Quadratic Equations",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Find the equation of the parabola with one root $-4$, axis of symmetry $x = 1$, and range $y \\geq -3$.",
+    "answer": "Axis at $x = 1$, one root $-4$ (distance $5$ from axis).\n\nOther root: $1 + 5 = 6$.\n\nRange $y \\geq -3$: minimum $= -3$, vertex $(1, -3)$.\n\nVertex form: $y + 3 = a(x-1)^2$\n\nPlug in root $(6, 0)$: $3 = a(25) \\implies a = \\dfrac{3}{25}$\n\n$$y = \\frac{3}{25}(x-1)^2 - 3$$",
+    "key_concept": "Using symmetry to find the second root; vertex from range; vertex form with one extra condition"
+  },
+  {
+    "id": "quadratic_functions-q018",
+    "unit": "Quadratic Functions",
+    "topic": "Writing Quadratic Equations",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Find a quadratic equation with integral coefficients having roots $\\dfrac{2+\\sqrt{3}}{3}$ and $\\dfrac{2-\\sqrt{3}}{3}$.",
+    "answer": "Sum $= \\dfrac{4}{3}$. Product $= \\dfrac{4-3}{9} = \\dfrac{1}{9}$.\n\n$y = a\\left(x^2 - \\dfrac{4}{3}x + \\dfrac{1}{9}\\right)$\n\nLet $a = 9$:\n\n$$y = 9x^2 - 12x + 1$$",
+    "key_concept": "Using Vieta's in reverse to write a quadratic with irrational roots"
+  },
+  {
+    "id": "quadratic_functions-q019",
+    "unit": "Quadratic Functions",
+    "topic": "Vieta's Formulas",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Without solving, find the sum and product of the roots of $3x^2 - 7x + 4 = 0$.",
+    "answer": "$r + s = -\\dfrac{b}{a} = -\\dfrac{-7}{3} = \\dfrac{7}{3}$\n\n$rs = \\dfrac{c}{a} = \\dfrac{4}{3}$",
+    "key_concept": "Applying Vieta's formulas directly from the coefficients"
+  },
+  {
+    "id": "quadratic_functions-q020",
+    "unit": "Quadratic Functions",
+    "topic": "Vieta's Formulas",
+    "difficulty": "medium",
+    "type": "word-problem",
+    "prompt": "Two positive real numbers have a sum of $7$ and a product of $11$. Find the numbers.",
+    "answer": "The numbers are roots of $x^2 - 7x + 11 = 0$.\n\n$\\Delta = 49 - 44 = 5 > 0$ (two real roots).\n\n$$x = \\frac{7 \\pm \\sqrt{5}}{2}$$\n\nBoth values are positive (since $\\sqrt{5} < 7$).\n\nThe numbers are $\\dfrac{7+\\sqrt{5}}{2}$ and $\\dfrac{7-\\sqrt{5}}{2}$.",
+    "key_concept": "Using Vieta's to set up a quadratic from sum/product conditions"
+  },
+  {
+    "id": "quadratic_functions-q021",
+    "unit": "Quadratic Functions",
+    "topic": "Vieta's Formulas",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or False: If $r$ and $s$ are roots of $2x^2 - 5x + 3 = 0$, then $r + s = 5$ and $rs = 3$.",
+    "answer": "**False.** Vieta's formulas give $r + s = -b/a$ and $rs = c/a$, not $-b$ and $c$.\n\n$r + s = -(-5)/2 = \\dfrac{5}{2}$ and $rs = 3/2$.\n\nThe student forgot to divide by the leading coefficient $a = 2$.",
+    "key_concept": "Vieta's formulas require dividing by the leading coefficient"
+  },
+  {
+    "id": "quadratic_functions-q022",
+    "unit": "Quadratic Functions",
+    "topic": "Optimization",
+    "difficulty": "medium",
+    "type": "word-problem",
+    "prompt": "A ball is thrown upward with initial velocity $48$ ft/s from a height of $4$ feet. Its height at time $t$ seconds is $h(t) = -16t^2 + 48t + 4$. Find the maximum height and when it occurs.",
+    "answer": "$t_{\\text{vertex}} = -\\dfrac{48}{2(-16)} = \\dfrac{48}{32} = \\dfrac{3}{2}$ seconds\n\n$h\\!\\left(\\dfrac{3}{2}\\right) = -16\\left(\\dfrac{9}{4}\\right) + 48\\left(\\dfrac{3}{2}\\right) + 4 = -36 + 72 + 4 = 40$ feet\n\nMaximum height: $40$ feet at $t = 1.5$ seconds.",
+    "key_concept": "Vertex of a projectile equation gives maximum height and time"
+  },
+  {
+    "id": "quadratic_functions-q023",
+    "unit": "Quadratic Functions",
+    "topic": "Optimization",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "The length of a rectangle is $4$ cm less than $4$ times the width. If the area is $31$ cm\u00b2, find the dimensions to the nearest hundredth of a centimeter.",
+    "answer": "Let $w$ = width. Length $= 4w - 4$.\n\n$w(4w-4) = 31 \\implies 4w^2 - 4w - 31 = 0$\n\n$w = \\dfrac{4 \\pm \\sqrt{16 + 496}}{8} = \\dfrac{4 \\pm \\sqrt{512}}{8} = \\dfrac{4 \\pm 16\\sqrt{2}}{8} = \\dfrac{1 + 2\\sqrt{2} \\cdot 2}{2}$\n\n$\\sqrt{512} = 16\\sqrt{2} \\approx 22.627$\n\n$w = \\dfrac{4 + 22.627}{8} \\approx \\dfrac{26.627}{8} \\approx 3.33$ cm\n\n$l = 4(3.33) - 4 \\approx 9.31$ cm",
+    "key_concept": "Setting up a quadratic area equation and solving with the quadratic formula"
+  },
+  {
+    "id": "quadratic_functions-q024",
+    "unit": "Quadratic Functions",
+    "topic": "Optimization",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A farmer fences a rectangular field against a straight river (one long side needs no fence). With $300$ m of fencing available, find the dimensions that maximize the area and state that area.",
+    "answer": "Let $w$ = width (two sides), $l$ = length (one side).\n\nConstraint: $2w + l = 300 \\implies l = 300 - 2w$\n\n$A = wl = w(300-2w) = -2w^2 + 300w$\n\n$w_{\\text{vertex}} = -\\dfrac{300}{2(-2)} = 75$ m\n\n$l = 300 - 150 = 150$ m\n\n$A_{\\text{max}} = 75 \\times 150 = 11250$ m\u00b2",
+    "key_concept": "One-side-free fencing optimization; optimal split is $l = 2w$"
+  },
+  {
+    "id": "quadratic_functions-q025",
+    "unit": "Quadratic Functions",
+    "topic": "Graphing Parabolas",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the domain, range, and zeros of $g(x) = x^2 - 6x + 4$.",
+    "answer": "Vertex: $x = \\dfrac{6}{2} = 3$, $g(3) = 9 - 18 + 4 = -5$. Vertex $(3, -5)$.\n\n**Domain:** all real numbers.\n\n**Range:** $g(x) \\geq -5$.\n\n**Zeros:** $x^2 - 6x + 4 = 0 \\implies x = \\dfrac{6 \\pm \\sqrt{36-16}}{2} = \\dfrac{6 \\pm \\sqrt{20}}{2} = 3 \\pm \\sqrt{5}$.",
+    "key_concept": "Finding range from vertex; zeros from quadratic formula"
+  },
+  {
+    "id": "poly_variation-q001",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Polynomial Long Division",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Divide using long division:\n$$\\frac{x^3 - 3x^2 + 2x - 1}{x - 1}$$\nExpress your answer as $Q(x) + \\dfrac{R}{D(x)}$.",
+    "answer": "Perform long division:\n- $x^3 \\div x = x^2$; $x^2(x-1) = x^3 - x^2$; subtract: $-2x^2 + 2x - 1$\n- $-2x^2 \\div x = -2x$; $-2x(x-1) = -2x^2 + 2x$; subtract: $-1$\n- Remainder $-1$.\n\n$$\\boxed{x^2 - 2x + \\frac{-1}{x-1}}$$",
+    "key_concept": "Polynomial long division: subtract and bring down, one degree at a time"
+  },
+  {
+    "id": "poly_variation-q002",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Polynomial Long Division",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Divide:\n$$\\frac{2x^4 + 3x^2 - 5}{x^2 - 2}$$\n(Note: $x^3$ and $x$ terms are missing.)",
+    "answer": "Insert placeholders: $2x^4 + 0x^3 + 3x^2 + 0x - 5$.\n\n- $2x^4 \\div x^2 = 2x^2$. $2x^2(x^2-2) = 2x^4 - 4x^2$. Subtract: $7x^2 + 0x - 5$.\n- $7x^2 \\div x^2 = 7$. $7(x^2-2) = 7x^2 - 14$. Subtract: $9$.\n\n$$\\boxed{2x^2 + 7 + \\frac{9}{x^2-2}}$$",
+    "key_concept": "Inserting zero placeholders for missing degree terms"
+  },
+  {
+    "id": "poly_variation-q003",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Polynomial Long Division",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "When $P(x)$ is divided by $(x - 2)$, the quotient is $x^2 + 3x - 1$ and the remainder is $5$. Find $P(x)$.",
+    "answer": "$P(x) = D(x) \\cdot Q(x) + R = (x-2)(x^2 + 3x - 1) + 5$\n\nExpand: $x^3 + 3x^2 - x - 2x^2 - 6x + 2 + 5$\n\n$$\\boxed{P(x) = x^3 + x^2 - 7x + 7}$$",
+    "key_concept": "Reconstructing the dividend from quotient, divisor, and remainder"
+  },
+  {
+    "id": "poly_variation-q004",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Synthetic Division",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Use synthetic division to compute:\n$$\\frac{2x^3 - 3x^2 + 4x + 5}{x - 1}$$",
+    "answer": "Use $c = 1$, coefficients $2, -3, 4, 5$:\n```\n1 |  2   -3    4    5\n  |       2   -1    3\n  |  2   -1    3    8\n```\n$$\\boxed{2x^2 - x + 3 \\text{ remainder } 8}$$",
+    "key_concept": "Synthetic division procedure: bring down, multiply, add"
+  },
+  {
+    "id": "poly_variation-q005",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Remainder Theorem",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Without performing any division, find the remainder when $P(x) = x^4 - 2x^3 + x - 7$ is divided by $(x + 3)$.",
+    "answer": "By the Remainder Theorem, remainder $= P(-3)$:\n$$P(-3) = 81 - 2(-27) + (-3) - 7 = 81 + 54 - 3 - 7 = 125$$\n$$\\boxed{R = 125}$$",
+    "key_concept": "Remainder Theorem: $R = P(c)$ when dividing by $(x - c)$"
+  },
+  {
+    "id": "poly_variation-q006",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Remainder Theorem",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find $k$ so that when $P(x) = x^3 + kx^2 - kx + 1$ is divided by $(x - 2)$, the remainder is $0$.",
+    "answer": "Remainder $= P(2) = 0$:\n$$8 + 4k - 2k + 1 = 0 \\Rightarrow 9 + 2k = 0 \\Rightarrow k = -\\frac{9}{2}$$\n$$\\boxed{k = -\\frac{9}{2}}$$",
+    "key_concept": "Using the Remainder Theorem to set up and solve for an unknown coefficient"
+  },
+  {
+    "id": "poly_variation-q007",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Factor Theorem",
+    "difficulty": "easy",
+    "type": "true-false",
+    "prompt": "True or False: $(x + 4)$ is a factor of $P(x) = x^3 + 3x^2 - 4x - 12$. Justify your answer.",
+    "answer": "Test $P(-4) = -64 + 48 + 16 - 12 = -12 \\neq 0$.\n\n$\\boxed{\\text{False.}}$ Since $P(-4) \\neq 0$, the Factor Theorem tells us $(x+4)$ is NOT a factor.\n\n(Note: $(x-2)$, $(x+2)$, and $(x+3)$ are the actual factors.)",
+    "key_concept": "Factor Theorem: $(x-c)$ is a factor iff $P(c) = 0$"
+  },
+  {
+    "id": "poly_variation-q008",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Factor Theorem",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student writes: \"To check if $(x - 5)$ is a factor of $P(x) = x^3 - 5x^2 + 3x - 15$, I compute $P(5) = 125 - 125 + 15 - 15 = 0$. So yes, $(x - 5)$ is a factor.\" Is the student correct? If yes, factor $P(x)$ completely.",
+    "answer": "The student is correct that $P(5) = 0$, so $(x-5)$ is a factor.\n\nSynthetic with $c = 5$, coefficients $1, -5, 3, -15$:\n```\n5 |  1   -5    3   -15\n  |       5    0    15\n  |  1    0    3     0\n```\n$P(x) = (x-5)(x^2 + 3)$\n\n$x^2 + 3$ has no real roots (discriminant $< 0$).\n$$\\boxed{P(x) = (x-5)(x^2+3), \\quad x = 5 \\text{ only real root}}$$",
+    "key_concept": "Factor Theorem applied to verify and then factor out a known factor"
+  },
+  {
+    "id": "poly_variation-q009",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Rational Root Theorem",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "Which of the following could NOT be a rational root of $P(x) = 4x^3 - x + 6$?\n\n(A) $\\frac{3}{2}$ \n(B) $\\frac{1}{4}$ \n(C) $\\frac{5}{4}$ \n(D) $-3$",
+    "answer": "Factors of constant $6$: $\\pm 1, \\pm 2, \\pm 3, \\pm 6$. Factors of leading coefficient $4$: $\\pm 1, \\pm 2, \\pm 4$.\n\nPossible rational roots include fractions $\\frac{p}{q}$ from those lists. $\\frac{5}{4}$: numerator $5$ does not divide $6$.\n\n$$\\boxed{(C) \\; \\frac{5}{4}}$$\n\nCannot be a rational root since $5 \\nmid 6$.",
+    "key_concept": "Rational Root Theorem: numerator divides constant term, denominator divides leading coefficient"
+  },
+  {
+    "id": "poly_variation-q010",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Solving Cubics",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find all roots of $P(x) = x^3 - 2x^2 - x + 2$. You may test $x = -1$ as a starting point.",
+    "answer": "Test $x = -1$: $P(-1) = -1 - 2 + 1 + 2 = 0$. Root confirmed.\n\nSynthetic with $c = -1$:\n```\n-1 |  1   -2   -1    2\n   |      -1    3   -2\n   |  1   -3    2    0\n```\n$P(x) = (x+1)(x^2 - 3x + 2) = (x+1)(x-2)(x-1)$\n\n$$\\boxed{x = -1, 1, 2}$$",
+    "key_concept": "Test one root via Factor Theorem, then factor the depressed quadratic"
+  },
+  {
+    "id": "poly_variation-q011",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Solving Cubics",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find all roots of $P(x) = 2x^3 - 5x^2 - 4x + 3$.",
+    "answer": "Rational root candidates: $\\pm 1, \\pm 3, \\pm \\frac{1}{2}, \\pm \\frac{3}{2}$.\n\nTest $x = 3$:\n```\n3 |  2   -5   -4    3\n  |       6    3   -3\n  |  2    1   -1    0\n```\n$P(x) = (x-3)(2x^2 + x - 1) = (x-3)(2x-1)(x+1)$\n\n$$\\boxed{x = 3, \\frac{1}{2}, -1}$$",
+    "key_concept": "Rational Root Theorem narrows candidates; synthetic division factors it"
+  },
+  {
+    "id": "poly_variation-q012",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Solving Quartics",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Find all roots of $P(x) = 2x^4 - 5x^3 - 11x^2 + 20x + 12$, given that $x = -2$ and $x = 3$ are roots.",
+    "answer": "Divide out $x = -2$:\n```\n-2 |  2   -5  -11   20   12\n   |      -4   18  -14  -12\n   |  2   -9    7    6    0\n```\nDivide $2x^3 - 9x^2 + 7x + 6$ by $x = 3$:\n```\n3 |  2   -9    7    6\n  |       6   -9   -6\n  |  2   -3   -2    0\n```\n$P(x) = (x+2)(x-3)(2x^2-3x-2) = (x+2)(x-3)(2x+1)(x-2)$\n\n$$\\boxed{x = -2, 3, -\\frac{1}{2}, 2}$$",
+    "key_concept": "Divide out each known root one at a time to reduce the degree"
+  },
+  {
+    "id": "poly_variation-q013",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Conjugate Root Theorem",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "A polynomial $P(x)$ with real coefficients has degree 3. Two of its roots are $x = 4$ and $x = 1 - 3i$. Write $P(x)$ in fully expanded form with leading coefficient 1.",
+    "answer": "Since coefficients are real and $1 - 3i$ is a root, $1 + 3i$ is also a root.\n\nFactors: $(x - 4)$, $(x - (1-3i))$, $(x - (1+3i))$\n\nProduct of complex pair:\n$(x-(1-3i))(x-(1+3i)) = (x-1)^2 + 9 = x^2 - 2x + 10$\n\n$$P(x) = (x-4)(x^2 - 2x + 10) = x^3 - 6x^2 + 18x - 40$$\n\n$$\\boxed{P(x) = x^3 - 6x^2 + 18x - 40}$$",
+    "key_concept": "Complex roots come in conjugate pairs; build quadratic factors from pairs"
+  },
+  {
+    "id": "poly_variation-q014",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Conjugate Root Theorem",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "$P(k) = 2k^3 + \\sqrt{3}\\,k^2 - 15k + 6\\sqrt{3}$ has root $k = \\sqrt{3}$. Find all other roots.",
+    "answer": "Synthetic with $c = \\sqrt{3}$, coefficients $2, \\sqrt{3}, -15, 6\\sqrt{3}$:\n\nRow 1: $2, \\sqrt{3}, -15, 6\\sqrt{3}$\nMultiply/add: $2\\sqrt{3}$, then $\\sqrt{3}(\\sqrt{3}+\\sqrt{3}) = 2\\sqrt{3}\\cdot\\sqrt{3} + \\sqrt{3}^2 = ...$\n\nBottom row: $2, 3\\sqrt{3}, -6, 0$\n\nDepressed polynomial: $2k^2 + 3\\sqrt{3}\\,k - 6$\n\nQuadratic formula:\n$$k = \\frac{-3\\sqrt{3} \\pm \\sqrt{27 + 48}}{4} = \\frac{-3\\sqrt{3} \\pm \\sqrt{75}}{4} = \\frac{-3\\sqrt{3} \\pm 5\\sqrt{3}}{4}$$\n\n$$k = \\frac{2\\sqrt{3}}{4} = \\frac{\\sqrt{3}}{2} \\quad \\text{or} \\quad k = \\frac{-8\\sqrt{3}}{4} = -2\\sqrt{3}$$\n\n$$\\boxed{k = \\sqrt{3}, \\; \\frac{\\sqrt{3}}{2}, \\; -2\\sqrt{3}}$$",
+    "key_concept": "Synthetic division works with irrational values of $c$; simplify carefully"
+  },
+  {
+    "id": "poly_variation-q015",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Direct Variation",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "$y$ varies directly with $x$. When $x = 5$, $y = 20$. Find $y$ when $x = 8$.",
+    "answer": "Direct variation: $\\dfrac{y_1}{x_1} = \\dfrac{y_2}{x_2}$\n\n$$\\frac{20}{5} = \\frac{y}{8} \\Rightarrow 4 = \\frac{y}{8} \\Rightarrow y = 32$$\n\nOr: $k = \\frac{20}{5} = 4$, so $y = 4x$. At $x = 8$: $y = 32$.\n\n$$\\boxed{y = 32}$$",
+    "key_concept": "Direct variation: constant ratio $y/x = k$"
+  },
+  {
+    "id": "poly_variation-q016",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Inverse Variation",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "$y$ varies inversely with $x$. When $x = 3$, $y = 8$. Find $y$ when $x = 6$.",
+    "answer": "Inverse variation: $x_1 y_1 = x_2 y_2$\n\n$$(3)(8) = (6)(y) \\Rightarrow 24 = 6y \\Rightarrow y = 4$$\n\n$$\\boxed{y = 4}$$",
+    "key_concept": "Inverse variation: constant product $xy = k$"
+  },
+  {
+    "id": "poly_variation-q017",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Combined Variation",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "$z$ varies jointly with $x$ and $y$ and inversely with $w^2$. When $x = 2$, $y = 3$, $w = 2$, $z = 6$. Find $z$ when $x = 4$, $y = 9$, $w = 3$.",
+    "answer": "Equation: $z = \\dfrac{kxy}{w^2}$\n\nFind $k$: $6 = \\dfrac{k(2)(3)}{4} = \\dfrac{6k}{4} \\Rightarrow 6 = \\frac{3k}{2} \\Rightarrow k = 4$\n\nNow: $z = \\dfrac{4(4)(9)}{9} = \\dfrac{144}{9} = 16$\n\n$$\\boxed{z = 16}$$",
+    "key_concept": "Combined variation: identify each relationship, write the equation, find $k$, then solve"
+  },
+  {
+    "id": "poly_variation-q018",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Combined Variation",
+    "difficulty": "medium",
+    "type": "word-problem",
+    "prompt": "The time $t$ required to dig a ditch varies directly with the length $L$ of the ditch and inversely with the number of workers $n$. A crew of 4 workers digs a 60-ft ditch in 3 hours. How long would it take 6 workers to dig a 100-ft ditch?",
+    "answer": "Equation: $t = \\dfrac{kL}{n}$\n\nFind $k$: $3 = \\dfrac{k(60)}{4} \\Rightarrow 3 = 15k \\Rightarrow k = \\frac{1}{5}$\n\n$t = \\dfrac{\\frac{1}{5}(100)}{6} = \\dfrac{20}{6} = \\dfrac{10}{3} \\approx 3.33$ hours\n\n$$\\boxed{t = \\frac{10}{3} \\approx 3.3 \\text{ hours}}$$",
+    "key_concept": "Direct-inverse combined variation in a real-world context"
+  },
+  {
+    "id": "poly_variation-q019",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Equations in Quadratic Form",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve by substitution:\n$$2(y^2 - 4)^2 + 5(y^2 - 4) - 3 = 0$$",
+    "answer": "Let $B = y^2 - 4$:\n$$2B^2 + 5B - 3 = 0 \\Rightarrow (2B-1)(B+3) = 0$$\n\n$B = \\frac{1}{2}$: $y^2 - 4 = \\frac{1}{2} \\Rightarrow y^2 = \\frac{9}{2} \\Rightarrow y = \\pm\\dfrac{3\\sqrt{2}}{2}$\n\n$B = -3$: $y^2 - 4 = -3 \\Rightarrow y^2 = 1 \\Rightarrow y = \\pm 1$\n\n$$\\boxed{y = \\pm 1, \\; y = \\pm\\frac{3\\sqrt{2}}{2}}$$",
+    "key_concept": "Substitution to reduce a disguised quadratic; always back-substitute"
+  },
+  {
+    "id": "poly_variation-q020",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Equations in Quadratic Form",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $x^{-4} + 5x^{-2} - 36 = 0$",
+    "answer": "Let $B = x^{-2}$ (so $B^2 = x^{-4}$):\n$$B^2 + 5B - 36 = 0 \\Rightarrow (B+9)(B-4) = 0$$\n\n$B = -9$: $x^{-2} = -9 \\Rightarrow x^2 = -\\frac{1}{9} \\Rightarrow x = \\pm\\frac{i}{3}$\n\n$B = 4$: $x^{-2} = 4 \\Rightarrow x^2 = \\frac{1}{4} \\Rightarrow x = \\pm\\frac{1}{2}$\n\n$$\\boxed{x = \\pm\\frac{1}{2}, \\; x = \\pm\\frac{i}{3}}$$",
+    "key_concept": "Negative exponents: let $B = x^{-2}$ so $B^2 = x^{-4}$"
+  },
+  {
+    "id": "poly_variation-q021",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Equations in Quadratic Form",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve $3|x|^2 - 7|x| - 5 = 0$. Give exact or decimal answers.",
+    "answer": "Let $B = |x|$ (requires $B \\geq 0$):\n$$3B^2 - 7B - 5 = 0$$\n$$B = \\frac{7 \\pm \\sqrt{49 + 60}}{6} = \\frac{7 \\pm \\sqrt{109}}{6}$$\n\n$B \\approx \\frac{7 + 10.44}{6} \\approx 2.91$ or $B \\approx \\frac{7 - 10.44}{6} \\approx -0.57$.\n\nDiscard $B \\approx -0.57$ (absolute value cannot be negative).\n\n$|x| = 2.91 \\Rightarrow x = \\pm 2.91$\n\n$$\\boxed{x \\approx \\pm 2.91}$$",
+    "key_concept": "When the variable inside is $|x|$, discard any negative $B$ values \u2014 absolute value is always non-negative"
+  },
+  {
+    "id": "poly_variation-q022",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Synthetic Division",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Find $k$ so that $(x + 2)$ is a factor of $2x^3 + 3x^2 + k$.",
+    "answer": "If $(x+2)$ is a factor, then $P(-2) = 0$.\n\nSynthetic with $c = -2$, coefficients $2, 3, 0, k$:\n```\n-2 |  2    3    0    k\n   |      -4    2   -4\n   |  2   -1    2  (k-4)\n```\nFor remainder $= 0$: $k - 4 = 0 \\Rightarrow k = 4$\n\n$$\\boxed{k = 4}$$",
+    "key_concept": "Factor Theorem: if $(x-c)$ is a factor, the remainder when dividing by $(x-c)$ must be $0$"
+  },
+  {
+    "id": "poly_variation-q023",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Variation",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "The gravitational force $F$ between two objects varies jointly with their masses $m_1$ and $m_2$ and inversely with the square of the distance $d$ between them. When $m_1 = 2$, $m_2 = 3$, and $d = 6$, $F = 1$. Find $F$ when $m_1 = 4$, $m_2 = 9$, and $d = 3$.",
+    "answer": "Equation: $F = \\dfrac{k m_1 m_2}{d^2}$\n\nFind $k$: $1 = \\dfrac{k(2)(3)}{36} = \\dfrac{6k}{36} \\Rightarrow k = 6$\n\nFind new $F$: $F = \\dfrac{6(4)(9)}{9} = \\dfrac{216}{9} = 24$\n\n$$\\boxed{F = 24}$$",
+    "key_concept": "Joint and inverse variation combined in a physics context"
+  },
+  {
+    "id": "poly_variation-q024",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Polynomial Division",
+    "difficulty": "hard",
+    "type": "identify-error",
+    "prompt": "A student divides $x^3 - 7x + 4$ by $x - 2$ using synthetic division as follows:\n```\n2 |  1   -7    4\n  |       2  -10\n  |  1   -5   -6\n```\nThe student says the quotient is $x^2 - 5x - 6$, remainder $0$. Find the error and give the correct answer.",
+    "answer": "The student forgot to insert a $0$ placeholder for the missing $x^2$ term.\n\nCorrect setup: $x^3 + 0x^2 - 7x + 4$, coefficients $1, 0, -7, 4$:\n```\n2 |  1    0   -7    4\n  |       2    4   -6\n  |  1    2   -3   -2\n```\nQuotient: $x^2 + 2x - 3$, remainder $-2$.\n\n$$\\boxed{\\frac{x^3 - 7x + 4}{x-2} = x^2 + 2x - 3 - \\frac{2}{x-2}}$$\n\nThe error: omitting the $0$ for the missing $x^2$ term caused every column to shift one position.",
+    "key_concept": "Missing terms in the dividend must be represented by $0$ coefficients in synthetic division"
+  },
+  {
+    "id": "poly_variation-q025",
+    "unit": "Polynomial Equations & Variation",
+    "topic": "Solving Quartics",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve completely: $(4x^3 + 2x^2 - 4x + 3) = 0$, given that $2x + 3$ is a factor.",
+    "answer": "Divide $4x^3 + 2x^2 - 4x + 3$ by $2x + 3$ (use $c = -3/2$ on $x + 3/2$, then divide quotient by $2$):\n\nSynthetic with $c = -3/2$, coefficients $4, 2, -4, 3$:\n```\n-3/2 |  4    2   -4    3\n     |      -6    6   -3\n     |  4   -4    2    0\n```\nDivide by $2$: quotient is $2x^2 - 2x + 1$.\n\nSolve $2x^2 - 2x + 1 = 0$:\n$$x = \\frac{2 \\pm \\sqrt{4 - 8}}{4} = \\frac{2 \\pm 2i}{4} = \\frac{1}{2} \\pm \\frac{i}{2}$$\n\n$$\\boxed{x = -\\frac{3}{2}, \\quad x = \\frac{1}{2} \\pm \\frac{i}{2}}$$",
+    "key_concept": "Synthetic division with non-monic linear divisor; complex roots arise from negative discriminant"
+  },
+  {
+    "id": "rational_functions-q001",
+    "unit": "Rational Functions",
+    "topic": "Vertical Asymptotes",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Find the vertical asymptote(s) of $f(x) = \\dfrac{-2}{x - 2}$.",
+    "answer": "The denominator equals zero when $x - 2 = 0 \\Rightarrow x = 2$.\n\nNo cancellation possible (numerator is constant).\n\n$$\\boxed{x = 2}$$",
+    "key_concept": "Vertical asymptote: denominator = 0 after canceling any holes"
+  },
+  {
+    "id": "rational_functions-q002",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "What is the horizontal asymptote of $f(x) = \\dfrac{3x + 9}{x + 1}$?\n\n(A) $y = 0$ \n(B) $y = 3$ \n(C) $y = 9$ \n(D) No horizontal asymptote",
+    "answer": "Both numerator and denominator have degree 1 (equal degrees). The horizontal asymptote is the ratio of leading coefficients:\n\n$$y = \\frac{3}{1} = 3$$\n\n$$\\boxed{(B) \\; y = 3}$$",
+    "key_concept": "Equal degrees: HA = ratio of leading coefficients"
+  },
+  {
+    "id": "rational_functions-q003",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "State the horizontal asymptote (or lack thereof) for each:\n\na) $f(x) = \\dfrac{5x^2}{x^3 - 1}$\n\nb) $f(x) = \\dfrac{x^3 + 2x}{x^2 - 4}$\n\nc) $f(x) = \\dfrac{-4x^2 + 1}{2x^2 + 3}$",
+    "answer": "a) Degree 2 numerator, degree 3 denominator: $n < m$. $\\boxed{y = 0}$\n\nb) Degree 3 numerator, degree 2 denominator: $n > m$. $\\boxed{\\text{No horizontal asymptote}}$\n\nc) Equal degrees: $y = \\dfrac{-4}{2} = -2$. $\\boxed{y = -2}$",
+    "key_concept": "Three-case rule for horizontal asymptotes based on degree comparison"
+  },
+  {
+    "id": "rational_functions-q004",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find any holes in $f(x) = \\dfrac{x^2 - x - 6}{x^2 - 9}$. Give the coordinates of each hole.",
+    "answer": "Factor: $\\dfrac{(x-3)(x+2)}{(x-3)(x+3)}$\n\n$(x-3)$ cancels \u2192 hole at $x = 3$.\n\nSimplified function: $\\dfrac{x+2}{x+3}$\n\nAt $x = 3$: $\\dfrac{5}{6}$\n\n$$\\boxed{\\text{Hole at } \\left(3, \\frac{5}{6}\\right)}$$",
+    "key_concept": "Factor both and cancel: canceled factor gives a hole, not a VA"
+  },
+  {
+    "id": "rational_functions-q005",
+    "unit": "Rational Functions",
+    "topic": "Holes vs. Vertical Asymptotes",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student analyzes $f(x) = \\dfrac{x^2 - x - 6}{x^2 - 9}$ and writes: \"The vertical asymptotes are $x = 3$ and $x = -3$ because those are where the denominator equals zero.\" Identify the error and give the correct analysis.",
+    "answer": "The error: the student didn't factor and cancel first.\n\n$f(x) = \\dfrac{(x-3)(x+2)}{(x-3)(x+3)}$\n\n$(x-3)$ appears in both \u2192 it cancels \u2192 **hole** at $x = 3$, NOT a VA.\n\nAfter canceling, only $(x+3)$ remains in denominator:\n\n- **Hole** at $\\left(3, \\frac{5}{6}\\right)$ (open circle)\n- **VA**: $x = -3$ only\n\n$$\\boxed{\\text{Only one VA: } x = -3. \\text{ Hole at } \\left(3, \\frac{5}{6}\\right)}$$",
+    "key_concept": "Always cancel before identifying VAs \u2014 canceled factors become holes, not asymptotes"
+  },
+  {
+    "id": "rational_functions-q006",
+    "unit": "Rational Functions",
+    "topic": "Intercepts",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "For $f(x) = \\dfrac{x^2 - 4}{x^2 + 3x}$:\n\na) Find the $x$-intercepts.\nb) Find the $y$-intercept, or explain why there isn't one.",
+    "answer": "Factor: $\\dfrac{(x-2)(x+2)}{x(x+3)}$. No cancellation.\n\na) Set numerator $= 0$: $(x-2)(x+2) = 0 \\Rightarrow x = 2, -2$.\nNeither makes the denominator zero. **$x$-intercepts: $(2, 0)$ and $(-2, 0)$**.\n\nb) $x = 0$ makes the denominator $= 0$ (it's a VA). **No $y$-intercept.**",
+    "key_concept": "No y-intercept when x = 0 is a vertical asymptote"
+  },
+  {
+    "id": "rational_functions-q007",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Perform a complete sign analysis for $f(x) = \\dfrac{(x-2)(x+2)}{x(x+3)}$. List all sign-post values and the sign of $f$ in each interval.",
+    "answer": "Sign posts: $x = -3$ (VA), $x = -2$ (zero), $x = 0$ (VA), $x = 2$ (zero).\n\n| Interval | Test $x$ | Sign |\n|----------|----------|------|\n| $x < -3$ | $-4$ | $+$ |\n| $-3 < x < -2$ | $-2.5$ | $-$ |\n| $-2 < x < 0$ | $-1$ | $+$ |\n| $0 < x < 2$ | $1$ | $-$ |\n| $x > 2$ | $3$ | $+$ |\n\nSign pattern: $+, -, +, -, +$",
+    "key_concept": "Sign analysis identifies above/below x-axis in each region between critical values"
+  },
+  {
+    "id": "rational_functions-q008",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "Sketch a complete graph of $f(x) = \\dfrac{4}{x + 2}$. Label the VA, HA, and any intercepts.",
+    "answer": "Factor: already factored.\n\n- No holes (no cancellation possible)\n- VA: $x = -2$\n- HA: degree 0 / degree 1, so $y = 0$\n- $x$-intercept: numerator $= 4 \\neq 0$. None.\n- $y$-intercept: $f(0) = \\frac{4}{2} = 2$. Point $(0, 2)$.\n\nSign analysis:\n- $x < -2$: $f < 0$ (below $x$-axis)\n- $x > -2$: $f > 0$ (above $x$-axis)\n\nGraph: hyperbola with dashed lines $x = -2$ and $y = 0$. Right branch in quadrant I approaching both asymptotes. Left branch in quadrant III (relative to asymptote).",
+    "key_concept": "Basic rational function $f = k/(x-a)$: two branches, one above and one below the HA"
+  },
+  {
+    "id": "rational_functions-q009",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "For $f(x) = \\dfrac{x^2 - 5x + 4}{-x^2 - x + 6}$, find all asymptotes, holes, and intercepts. Then state the sign of $f$ on each interval.",
+    "answer": "Factor numerator: $(x-4)(x-1)$.\nFactor denominator: $-(x+3)(x-2)$.\n\nNo common factors \u2192 no holes.\n\n- VA: $x = -3$ and $x = 2$\n- HA: equal degrees, leading coefficients $1/(-1) = -1$, so $y = -1$\n- $x$-intercepts: $x = 4$ and $x = 1$\n- $y$-intercept: $f(0) = \\frac{4}{6} = \\frac{2}{3}$\n\nSign posts: $-3, 1, 2, 4$.\n\n| Interval | Sign |\n|----------|------|\n| $x < -3$ | $-$ |\n| $-3 < x < 1$ | $+$ |\n| $1 < x < 2$ | $-$ |\n| $2 < x < 4$ | $+$ |\n| $x > 4$ | $-$ |",
+    "key_concept": "Full analysis: factor, cancel, then systematically apply all 8 steps"
+  },
+  {
+    "id": "rational_functions-q010",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "hard",
+    "type": "graph",
+    "prompt": "Sketch a complete graph of $f(x) = \\dfrac{(x-3)^2(x+1)}{(x^2-1)(x+2)^2}$. Show every step.",
+    "answer": "Step 1: Factor denominator: $(x-1)(x+1)(x+2)^2$.\n\nStep 2: Cancel $(x+1)$. Simplified: $\\dfrac{(x-3)^2}{(x-1)(x+2)^2}$. Hole at $x = -1$.\n\nStep 3: Hole coordinates: $\\dfrac{(-4)^2}{(-2)(1)^2} = -8$. Hole at $(-1, -8)$.\n\nStep 4: VA: $x = 1$ and $x = -2$.\n\nStep 5: HA: numerator degree 2, denominator degree 3. $y = 0$.\n\nStep 6: $x$-intercept: $(x-3)^2 = 0 \\Rightarrow x = 3$. Point $(3, 0)$.\n\nStep 7: $y$-intercept: $\\dfrac{9}{(-1)(4)} = -\\frac{9}{4}$. Point $(0, -9/4)$.\n\nStep 8: Sign analysis of $\\dfrac{(x-3)^2}{(x-1)(x+2)^2}$:\n- $(x-3)^2 \\geq 0$ always\n- $(x+2)^2 \\geq 0$ always\n- Sign = sign of $\\frac{1}{x-1}$\n\n| Interval | Sign |\n|----------|------|\n| $x < -2$ | $-$ |\n| $-2 < x < 1$ | $-$ |\n| $1 < x < 3$ | $+$ |\n| $x > 3$ | $+$ |\n\nAt $x = 3$: graph touches $x$-axis and turns back (even power in numerator).",
+    "key_concept": "Even-multiplicity zero \u2192 graph touches x-axis and turns; odd-multiplicity \u2192 graph crosses"
+  },
+  {
+    "id": "rational_functions-q011",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "hard",
+    "type": "graph",
+    "prompt": "Analyze $f(x) = \\dfrac{2x^3 - 6x^2}{x^3 + 5x^2 + 6x}$ completely (holes, VAs, HA, intercepts). What is the domain?",
+    "answer": "Factor: $\\dfrac{2x^2(x-3)}{x(x+2)(x+3)}$. Cancel $x$.\n\nSimplified: $\\dfrac{2x(x-3)}{(x+2)(x+3)}$\n\n- Hole at $x = 0$: simplified gives $\\dfrac{2(0)(-3)}{(2)(3)} = 0$. Hole at $(0, 0)$.\n- VA: $x = -2$ and $x = -3$\n- HA: equal degrees \u2192 $y = 2$\n- $x$-intercepts: $2x(x-3) = 0 \\Rightarrow x = 0$ (hole) or $x = 3$. Only true intercept: $(3, 0)$\n- $y$-intercept: none ($x = 0$ is a hole)\n\nDomain: $\\{x \\mid x \\neq -3, -2, 0\\}$",
+    "key_concept": "A zero of the numerator that coincides with a hole is not an x-intercept"
+  },
+  {
+    "id": "rational_functions-q012",
+    "unit": "Rational Functions",
+    "topic": "Writing Equations",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write an equation for a rational function with:\n- VA at $x = 4$\n- HA at $y = 0$\n- $x$-intercept at $(-1, 0)$\n- No holes",
+    "answer": "- VA at $x = 4$: denominator has $(x - 4)$\n- $x$-intercept at $x = -1$: numerator has $(x + 1)$\n- HA at $y = 0$: need degree of numerator $<$ degree of denominator\n\nCurrent: $\\dfrac{x+1}{x-4}$ \u2192 both degree 1, HA would be $y = 1$. Need to add degree to denominator:\n\n$$f(x) = \\frac{x+1}{(x-4)^2}$$\n\nCheck: numerator degree 1 $<$ denominator degree 2 \u2192 $y = 0$. VA at $x = 4$. $x$-intercept at $x = -1$. No common factors.\n\n$$\\boxed{f(x) = \\frac{x+1}{(x-4)^2}}$$\n\n(Other answers valid, e.g., $\\dfrac{x+1}{(x-4)(x+3)}$.)",
+    "key_concept": "To get HA = 0, numerator degree must be strictly less than denominator degree"
+  },
+  {
+    "id": "rational_functions-q013",
+    "unit": "Rational Functions",
+    "topic": "Writing Equations",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write an equation for a rational function with:\n- VA at $x = -2$\n- HA at $y = -1$\n- Hole at $(3, 0)$\n- $x$-intercept at $(2, 0)$\n- $y$-intercept at $(0, 1)$",
+    "answer": "Build the pieces:\n- VA at $x = -2$: denominator gets $(x+2)$\n- $x$-intercept at $x = 2$: numerator gets $(x-2)$\n- Hole at $x = 3$: BOTH get $(x-3)$\n- HA at $y = -1$: equal degrees with ratio $-1$; add $-1$ factor\n\nTry: $f(x) = \\dfrac{-(x-2)(x-3)}{(x+2)(x-3)}$\n\nCheck HA: equal degrees, $-1/1 = -1$. \u2713\n\nCheck $y$-intercept: $f(0) = \\dfrac{-(0-2)(0-3)}{(0+2)(0-3)} = \\dfrac{-(6)}{-6} = 1$. \u2713\n\n$$\\boxed{f(x) = \\frac{-(x-2)(x-3)}{(x+2)(x-3)}}$$",
+    "key_concept": "Holes require the same factor in BOTH numerator and denominator"
+  },
+  {
+    "id": "rational_functions-q014",
+    "unit": "Rational Functions",
+    "topic": "Domain",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "State the domain of $f(x) = \\dfrac{x - 1}{x^2 - 7x + 12}$.",
+    "answer": "Factor denominator: $x^2 - 7x + 12 = (x-3)(x-4)$.\n\nDenominator $= 0$ at $x = 3$ and $x = 4$.\n\nCheck for holes: $(x-1)$ doesn't cancel with $(x-3)$ or $(x-4)$. Both are VAs.\n\n$$\\boxed{\\text{Domain: } \\{x \\mid x \\neq 3, x \\neq 4\\}}$$",
+    "key_concept": "Domain excludes all x-values where the original denominator equals zero"
+  },
+  {
+    "id": "rational_functions-q015",
+    "unit": "Rational Functions",
+    "topic": "Domain",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or False: If $f(x) = \\dfrac{(x-2)(x+5)}{(x+5)(x-3)}$, then $x = -5$ is in the domain of $f$ because $(x+5)$ cancels and the simplified function $\\dfrac{x-2}{x-3}$ is defined at $x = -5$.",
+    "answer": "$\\boxed{\\text{False.}}$\n\nThe original function requires the denominator $(x+5)(x-3) \\neq 0$. At $x = -5$, the original denominator is zero \u2014 the function is undefined.\n\nCancellation is a simplification tool, not a change in domain. The domain of the simplified function may include $x = -5$, but the domain of the original function does not.\n\nNote: there IS a hole at $x = -5$, which means the graph approaches a point but there is a gap. The hole is at $x = -5$, $y = \\dfrac{-7}{-8} = \\dfrac{7}{8}$.",
+    "key_concept": "Canceling common factors does NOT change the domain \u2014 the original denominator determines the domain"
+  },
+  {
+    "id": "rational_functions-q016",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "For $f(x) = \\dfrac{-2}{x^2 - 4}$, explain why the graph never crosses the $x$-axis, then identify all asymptotes.",
+    "answer": "The numerator is $-2$, a nonzero constant. It can never equal zero, so $f(x) = 0$ has no solution \u2192 **no $x$-intercepts, graph never crosses $x$-axis**.\n\n- Factor denominator: $(x-2)(x+2)$, no cancellation\n- VA: $x = 2$ and $x = -2$\n- HA: degree 0 / degree 2, so $y = 0$\n- Sign: numerator $< 0$ always; denominator sign determines $f$'s sign\n  - $x^2 - 4 > 0$ when $|x| > 2$ \u2192 $f < 0$ on $(-\\infty,-2)$ and $(2,\\infty)$\n  - $x^2 - 4 < 0$ when $-2 < x < 2$ \u2192 $f > 0$ on $(-2, 2)$",
+    "key_concept": "Constant nonzero numerator means no x-intercepts; sign of f depends on denominator's sign"
+  },
+  {
+    "id": "rational_functions-q017",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "For $f(x) = \\dfrac{2x^3 - 6x^2}{x^3 + 5x^2 + 6x}$:\na) Factor completely and identify any holes.\nb) The hole lies on the $x$-axis. Why does this happen here?\nc) Is the hole an $x$-intercept?",
+    "answer": "a) Factor: $\\dfrac{2x^2(x-3)}{x(x+2)(x+3)}$. Cancel $x$.\n\nSimplified: $\\dfrac{2x(x-3)}{(x+2)(x+3)}$\n\nHole at $x = 0$: $f(0) = \\dfrac{2(0)(0-3)}{(2)(3)} = \\dfrac{0}{6} = 0$. Hole at $(0, 0)$.\n\nb) The hole is on the $x$-axis because the simplified function evaluates to $0$ at $x = 0$ \u2014 the simplified numerator $2x(x-3)$ equals $0$ at $x = 0$.\n\nc) **No.** $(0, 0)$ is a hole, not an $x$-intercept. Even though it lies on the $x$-axis, the function is undefined at $x = 0$. An $x$-intercept requires $f(x) = 0$ AND $x$ being in the domain.",
+    "key_concept": "A hole on the x-axis is NOT an x-intercept; the function is undefined there"
+  },
+  {
+    "id": "rational_functions-q018",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "For $f(x) = \\dfrac{(x-3)^2}{(x-1)(x+2)^2}$, perform sign analysis. Why does the graph not change sign across $x = 3$ or across $x = -2$?",
+    "answer": "Sign posts: $x = -2$ (VA), $x = 1$ (VA), $x = 3$ (zero).\n\nKey observation:\n- $(x-3)^2 \\geq 0$ always (square, even power)\n- $(x+2)^2 \\geq 0$ always (square, even power)\n\nSo sign of $f$ = sign of $\\dfrac{1}{x-1}$:\n\n| Interval | Sign of $(x-1)$ | Sign of $f$ |\n|----------|----------------|------------|\n| $x < -2$ | $-$ | $-$ |\n| $-2 < x < 1$ | $-$ | $-$ |\n| $1 < x < 3$ | $+$ | $+$ |\n| $x > 3$ | $+$ | $+$ |\n\n**Why no sign change at $x = 3$**: $(x-3)^2$ has even multiplicity \u2014 it touches zero but doesn't flip sign. Graph touches $x$-axis at $x = 3$ and turns back.\n\n**Why no sign change at $x = -2$**: $(x+2)^2$ has even multiplicity in denominator \u2014 $f$ goes to $+\\infty$ from both sides of $x = -2$ (same sign).",
+    "key_concept": "Even-power factors don't change sign: even-power zeros give tangent behavior, even-power VAs give same-side blowup"
+  },
+  {
+    "id": "rational_functions-q019",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A patient's blood concentration of a drug $t$ hours after injection is given by $C(t) = \\dfrac{5t}{t^2 + 4}$ (in mg/L). Find the time when the concentration is maximum by analyzing the function. What happens to the concentration as $t \\to \\infty$?",
+    "answer": "To find maximum, note $C(0) = 0$, and as $t \\to \\infty$: HA analysis.\n\nDegree of numerator (1) $<$ degree of denominator (2): $y = 0$. As $t \\to \\infty$, $C \\to 0$.\n\nFor maximum, set numerator derivative approach: midpoint of the \"roots\" of the equation. Set $C(t)$ equal and solve, or note:\n\nBy AM-GM or calculus, $t^2 + 4 \\geq 2\\cdot 2t = 4t$, so $C = \\dfrac{5t}{t^2+4} \\leq \\dfrac{5t}{4t} = \\dfrac{5}{4}$.\n\nEquality when $t^2 = 4 \\Rightarrow t = 2$. Maximum concentration is $C(2) = \\dfrac{10}{8} = \\dfrac{5}{4}$ mg/L at $t = 2$ hours.\n\nAs $t \\to \\infty$: the HA is $y = 0$, meaning the drug is metabolized and concentration approaches 0.",
+    "key_concept": "HA describes long-run behavior; rational functions model drug concentration and other real-world decay"
+  },
+  {
+    "id": "rational_functions-q020",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find ALL holes, VAs, and the HA for:\n$$f(x) = \\frac{x^3 - x}{x^2 - 1}$$",
+    "answer": "Factor numerator: $x^3 - x = x(x^2-1) = x(x-1)(x+1)$.\nFactor denominator: $x^2 - 1 = (x-1)(x+1)$.\n\n$f(x) = \\dfrac{x(x-1)(x+1)}{(x-1)(x+1)}$\n\nBoth $(x-1)$ and $(x+1)$ cancel!\n\nSimplified: $f(x) = x$.\n\n- Hole at $x = 1$: $f(1) = 1$. Hole at $(1, 1)$.\n- Hole at $x = -1$: $f(-1) = -1$. Hole at $(-1, -1)$.\n- No VAs (denominator completely canceled).\n- No HA: simplified function $f(x) = x$ has no horizontal asymptote.\n\n$$\\boxed{\\text{Holes at }(1, 1)\\text{ and }(-1,-1)\\text{; no VAs; no HA.}}$$",
+    "key_concept": "When all denominator factors cancel, there are only holes and no VAs; the simplified form may be a polynomial"
+  },
+  {
+    "id": "rational_functions-q021",
+    "unit": "Rational Functions",
+    "topic": "Intercepts",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "For $f(x) = \\dfrac{3x + 9}{x + 1}$, find the $x$-intercept and $y$-intercept. Show your work.",
+    "answer": "$x$-intercept: set numerator $= 0$:\n$3x + 9 = 0 \\Rightarrow 3x = -9 \\Rightarrow x = -3$\n\nCheck: denominator at $x = -3$: $-3 + 1 = -2 \\neq 0$. Valid intercept.\n\n$x$-intercept: $(-3, 0)$\n\n$y$-intercept: set $x = 0$:\n$f(0) = \\dfrac{3(0)+9}{0+1} = \\dfrac{9}{1} = 9$\n\n$y$-intercept: $(0, 9)$",
+    "key_concept": "x-intercept: set numerator = 0; y-intercept: set x = 0"
+  },
+  {
+    "id": "rational_functions-q022",
+    "unit": "Rational Functions",
+    "topic": "Writing Equations",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write an equation for a rational function $f(x)$ that has:\n- VA at $x = 1$ and $x = -1$\n- HA at $y = 0$\n- $x$-intercepts at $x = 3$ and $x = -3$\n- No holes",
+    "answer": "- VAs at $x = 1, -1$: denominator needs $(x-1)(x+1) = x^2-1$\n- $x$-intercepts at $x = 3, -3$: numerator needs $(x-3)(x+3) = x^2-9$\n- HA at $y = 0$: need numerator degree $<$ denominator degree\n\nCurrent: $\\dfrac{(x^2-9)}{(x^2-1)}$ \u2014 equal degrees, HA $= 1 \\neq 0$.\n\nAdd a denominator factor: $f(x) = \\dfrac{x^2-9}{(x^2-1)(x+5)}$ or similar.\n\nSimplest: $f(x) = \\dfrac{x^2-9}{x^3-x} = \\dfrac{(x-3)(x+3)}{x(x-1)(x+1)}$\n\nNote: this introduces a VA at $x = 0$ and changes HA to $y = 0$ (degree 2 / degree 3).\n\nAlternate: $\\dfrac{(x-3)(x+3)}{(x-1)^2(x+1)^2}$ gives HA $y = 0$ without adding more intercepts.\n\n$$\\boxed{f(x) = \\frac{(x-3)(x+3)}{(x-1)^2(x+1)^2}}$$",
+    "key_concept": "To get HA = 0, degree of numerator must be strictly less than degree of denominator"
+  },
+  {
+    "id": "rational_functions-q023",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "hard",
+    "type": "graph",
+    "prompt": "Graph $f(x) = \\dfrac{3}{(x+2)^2}$ and determine on which intervals $f(x) > 0$. Explain what the graph looks like near $x = -2$.",
+    "answer": "- No holes (no cancellation)\n- VA: $x = -2$\n- HA: degree 0 / degree 2, $y = 0$\n- $x$-intercept: none (numerator $= 3 > 0$)\n- $y$-intercept: $f(0) = \\frac{3}{4}$\n\nSign: numerator $= 3 > 0$. Denominator $(x+2)^2 \\geq 0$. So $f(x) > 0$ for ALL $x \\neq -2$.\n\nNear $x = -2$: $(x+2)^2 \\to 0^+$ from both sides, so $f(x) \\to +\\infty$ from both sides (even power). The graph goes up on BOTH sides of the VA, forming a U-shape that opens toward $y = 0$.\n\nThis contrasts with odd-power VAs where the graph goes to $+\\infty$ on one side and $-\\infty$ on the other.",
+    "key_concept": "Even-power denominator factors: function goes to +infinity from both sides of VA if numerator is positive"
+  },
+  {
+    "id": "rational_functions-q024",
+    "unit": "Rational Functions",
+    "topic": "Domain",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the domain of $f(x) = \\dfrac{-3}{\\sqrt{x^2+5x+6}}$.",
+    "answer": "Need $x^2 + 5x + 6 > 0$ (strictly: can't be zero since it's in the denominator, and can't be negative for square root).\n\nFactor: $(x+2)(x+3) > 0$.\n\nSign analysis:\n- $x < -3$: $(-)(-) > 0$ \u2713\n- $-3 < x < -2$: $(+)(-) < 0$ \u2717\n- $x > -2$: $(+)(+) > 0$ \u2713\n\nBoth $x = -3$ and $x = -2$ give denominator $= 0$, excluded.\n\n$$\\boxed{(-\\infty, -3) \\cup (-2, \\infty)}$$",
+    "key_concept": "Square root in denominator requires the radicand to be strictly positive"
+  },
+  {
+    "id": "rational_functions-q025",
+    "unit": "Rational Functions",
+    "topic": "Holes vs. Vertical Asymptotes",
+    "difficulty": "hard",
+    "type": "true-false",
+    "prompt": "True or False: A rational function can have a hole at every $x$-intercept if the same factor appears in both numerator and denominator. Give an example or counterexample.",
+    "answer": "$\\boxed{\\text{True.}}$ If a factor from a numerator zero also appears in the denominator, the zero becomes a hole, not an $x$-intercept.\n\nExample: $f(x) = \\dfrac{(x-2)^2}{(x-2)(x+1)} = \\dfrac{x-2}{x+1}$ (for $x \\neq 2$).\n\nHole at $x = 2$: $y = \\frac{0}{3} = 0$. Hole at $(2, 0)$ \u2014 on the $x$-axis, but NOT an intercept.\nActual $x$-intercept of simplified: $x = 2$, but this is the hole. So there's NO $x$-intercept at all from the original denominator cancellation.\n\n(The simplified function $\\dfrac{x-2}{x+1}$ has intercept at $x = 2$ in its own domain, but the original doesn't.)",
+    "key_concept": "A canceled zero of the numerator becomes a hole, not an x-intercept of the original function"
+  },
+  {
+    "id": "conic_sections-q001",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "difficulty": "easy",
+    "type": "write-equation",
+    "prompt": "Write the standard form equation of the circle with center $(6, -7)$ and circumference $10\\pi$.",
+    "answer": "Circumference $= 2\\pi r = 10\\pi \\Rightarrow r = 5 \\Rightarrow r^2 = 25$.\n\n$$(x - 6)^2 + (y + 7)^2 = 25$$",
+    "key_concept": "Using $C = 2\\pi r$ to find the radius before writing the circle equation"
+  },
+  {
+    "id": "conic_sections-q002",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write the standard form equation of the circle with endpoints of a diameter $(-11, -17)$ and $(-5, -13)$.",
+    "answer": "Center $= \\left(\\frac{-11+(-5)}{2},\\ \\frac{-17+(-13)}{2}\\right) = (-8, -15)$.\n\n$r^2 = (-5-(-8))^2 + (-13-(-15))^2 = 9 + 4 = 13$.\n\n$$(x+8)^2 + (y+15)^2 = 13$$",
+    "key_concept": "Finding the center as the midpoint of a diameter and using the distance formula for r\u00b2"
+  },
+  {
+    "id": "conic_sections-q003",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write the equation of the circle that has center $(-3, 1)$ and is tangent to the line $x = 4$.",
+    "answer": "The radius equals the horizontal distance from center $(-3, 1)$ to the line $x = 4$:\n$$r = |-3 - 4| = 7, \\quad r^2 = 49$$\n\n$$(x+3)^2 + (y-1)^2 = 49$$",
+    "key_concept": "Radius equals horizontal distance from center to a vertical tangent line"
+  },
+  {
+    "id": "conic_sections-q004",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "easy",
+    "type": "identify-features",
+    "prompt": "For the parabola $y = \\dfrac{1}{4}(x+3)^2 - 3$, identify the vertex, focus, directrix, and axis of symmetry.",
+    "answer": "Vertex: $(-3, -3)$. Here $a = \\frac{1}{4}$, so $c = \\frac{1}{4a} = 1$.\n\n- Focus: $(-3,\\ -3 + 1) = (-3, -2)$\n- Directrix: $y = -3 - 1 = -4$\n- Axis of symmetry: $x = -3$",
+    "key_concept": "Using c = 1/(4a) to find the focal distance from vertex form"
+  },
+  {
+    "id": "conic_sections-q005",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "medium",
+    "type": "identify-features",
+    "prompt": "Find the vertex, focus, and directrix of $y = -2x^2 + 16x - 32$ by completing the square.",
+    "answer": "$y = -2(x^2 - 8x) - 32 = -2(x^2 - 8x + 16) - 32 + 32 = -2(x-4)^2$\n\nVertex: $(4, 0)$. $a = -2$, $c = \\frac{1}{4(-2)} = -\\frac{1}{8}$.\n\n- Focus: $\\left(4, -\\frac{1}{8}\\right)$\n- Directrix: $y = \\frac{1}{8}$",
+    "key_concept": "Completing the square then applying c = 1/(4a); negative c means opens down"
+  },
+  {
+    "id": "conic_sections-q006",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write the vertex form equation of the parabola that opens up or down, has vertex $(4, -9)$, and passes through $(6, -13)$.",
+    "answer": "Let $y + 9 = \\frac{1}{4c}(x-4)^2$. Substitute $(6, -13)$:\n\n$$-13 + 9 = \\frac{1}{4c}(6-4)^2$$\n$$-4 = \\frac{1}{4c}(4) \\implies -1 = \\frac{1}{4c}$$\n\n$$\\boxed{y + 9 = -1(x-4)^2}$$",
+    "key_concept": "Substituting a known point into the conic form to determine the coefficient 1/(4c)"
+  },
+  {
+    "id": "conic_sections-q007",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "medium",
+    "type": "identify-features",
+    "prompt": "Identify the vertex, focus, directrix, and axis of symmetry of $x = -2y^2 + 16y - 36$.",
+    "answer": "$x = -2(y^2 - 8y) - 36 = -2(y-4)^2 - 4$\n\nSo $x + 4 = -2(y-4)^2$. Horizontal parabola; $c = \\frac{1}{4(-2)} = -\\frac{1}{8}$ (opens left).\n\n- Vertex: $(-4, 4)$\n- Focus: $\\left(-4 - \\frac{1}{8},\\ 4\\right) = \\left(-\\frac{33}{8}, 4\\right)$\n- Directrix: $x = -4 + \\frac{1}{8} = -\\frac{31}{8}$\n- Axis of symmetry: $y = 4$",
+    "key_concept": "Recognizing a horizontal parabola when y is the squared variable"
+  },
+  {
+    "id": "conic_sections-q008",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write the equation of the parabola with focus $\\left(3, \\dfrac{81}{8}\\right)$ and directrix $y = \\dfrac{79}{8}$.",
+    "answer": "The vertex is halfway between focus and directrix:\n$$k = \\frac{81/8 + 79/8}{2} = \\frac{160/8}{2} = 10$$\n\nSo vertex is $(3, 10)$. $c = \\frac{81}{8} - 10 = \\frac{81}{8} - \\frac{80}{8} = \\frac{1}{8}$. So $\\frac{1}{4c} = 2$.\n\n$$y = 2(x-3)^2 + 10$$",
+    "key_concept": "Finding the vertex as the midpoint between focus and directrix"
+  },
+  {
+    "id": "conic_sections-q009",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "difficulty": "easy",
+    "type": "identify-features",
+    "prompt": "Identify the center, vertices, co-vertices, and foci of $\\dfrac{(x-2)^2}{9} + \\dfrac{y^2}{49} = 1$.",
+    "answer": "$a^2 = 49$ (under $y^2$, vertical major axis), $b^2 = 9$, $c^2 = 40$, $c = 2\\sqrt{10}$.\n\n- Center: $(2, 0)$\n- Vertices: $(2, 7)$ and $(2, -7)$\n- Co-vertices: $(5, 0)$ and $(-1, 0)$\n- Foci: $(2, 2\\sqrt{10})$ and $(2, -2\\sqrt{10})$",
+    "key_concept": "The larger denominator determines a\u00b2 and the major axis direction"
+  },
+  {
+    "id": "conic_sections-q010",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Convert $49x^2 + 9y^2 - 196x - 245 = 0$ to standard form and identify center, vertices, co-vertices, and foci.",
+    "answer": "$49(x^2 - 4x + 4) + 9y^2 = 245 + 196 = 441$\n\n$$\\frac{(x-2)^2}{9} + \\frac{y^2}{49} = 1$$\n\nCenter $(2, 0)$. $a^2 = 49$ (vertical). $b^2 = 9$. $c = 2\\sqrt{10}$.\n\nVertices: $(2, \\pm 7)$. Co-vertices: $(\\pm 1 + 2, 0) \\to (5,0), (-1,0)$. Foci: $(2, \\pm 2\\sqrt{10})$.",
+    "key_concept": "Completing the square in one variable; remember to add 49(4) = 196 to the right side"
+  },
+  {
+    "id": "conic_sections-q011",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Find the equation of the ellipse with foci $(-3, 4)$ and $(9, 4)$ and sum of focal radii 14.",
+    "answer": "Center $= (3, 4)$. $2a = 14 \\Rightarrow a = 7, a^2 = 49$.\n$c = 9 - 3 = 6, c^2 = 36$. $b^2 = 49 - 36 = 13$. Horizontal major axis.\n\n$$\\frac{(x-3)^2}{49} + \\frac{(y-4)^2}{13} = 1$$",
+    "key_concept": "Sum of focal radii = 2a; use the focal distance formula c\u00b2 = a\u00b2 \u2212 b\u00b2"
+  },
+  {
+    "id": "conic_sections-q012",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write the equation of the ellipse with foci $(\\sqrt{11}, -1)$ and $(-\\sqrt{11}, -1)$ and minor axis endpoints $(0, 4)$ and $(0, -6)$.",
+    "answer": "Center of minor axis: midpoint of $(0,4)$ and $(0,-6)$ is $(0, -1)$. Center $= (0, -1)$. \u2713\n\n$c = \\sqrt{11}$, $c^2 = 11$ (horizontal foci). $b = 5$ (half the minor axis length), $b^2 = 25$.\n\n$a^2 = b^2 + c^2 = 25 + 11 = 36$.\n\n$$\\frac{x^2}{36} + \\frac{(y+1)^2}{25} = 1$$",
+    "key_concept": "Minor axis endpoints give b directly; use a\u00b2 = b\u00b2 + c\u00b2 for ellipses"
+  },
+  {
+    "id": "conic_sections-q013",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "easy",
+    "type": "identify-features",
+    "prompt": "Identify the center, vertices, foci, and asymptotes of $\\dfrac{x^2}{16} - \\dfrac{(y-3)^2}{4} = 1$.",
+    "answer": "Horizontal hyperbola. Center $(0, 3)$. $a^2 = 16$, $b^2 = 4$, $c^2 = 20$, $c = 2\\sqrt{5}$.\n\n- Vertices: $(4, 3)$ and $(-4, 3)$\n- Foci: $(2\\sqrt{5}, 3)$ and $(-2\\sqrt{5}, 3)$\n- Asymptotes: $y - 3 = \\pm\\dfrac{2}{4}x = \\pm\\dfrac{1}{2}x$",
+    "key_concept": "Asymptote slope for horizontal hyperbola is \u00b1b/a"
+  },
+  {
+    "id": "conic_sections-q014",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Convert $x^2 - 4y^2 - 2x - 16y - 11 = 0$ to standard form and identify center, vertices, foci, and asymptotes.",
+    "answer": "$(x^2 - 2x + 1) - 4(y^2 + 4y + 4) = 11 + 1 - 16 = -4$\n\n$(x-1)^2 - 4(y+2)^2 = -4$\n\n$$\\frac{(y+2)^2}{1} - \\frac{(x-1)^2}{4} = 1$$\n\nVertical hyperbola. Center $(1,-2)$. $a=1$, $b=2$, $c=\\sqrt{5}$.\nVertices: $(1,-1)$ and $(1,-3)$. Foci: $(1, -2\\pm\\sqrt{5})$.\nAsymptotes: $y + 2 = \\pm\\frac{1}{2}(x-1)$.",
+    "key_concept": "When dividing by a negative to get standard form, the y-term becomes positive \u2014 making it a vertical hyperbola"
+  },
+  {
+    "id": "conic_sections-q015",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Find the equation of the hyperbola with foci $(-3, -2)$ and $(-3, 8)$ and difference of focal radii 8.",
+    "answer": "Center $(-3, 3)$. $2a = 8 \\Rightarrow a = 4, a^2 = 16$.\n$c = 5, c^2 = 25$. $b^2 = 25 - 16 = 9$. Vertical (foci share $x=-3$).\n\n$$\\frac{(y-3)^2}{16} - \\frac{(x+3)^2}{9} = 1$$",
+    "key_concept": "For hyperbolas: b\u00b2 = c\u00b2 \u2212 a\u00b2 (note: c\u00b2 = a\u00b2 + b\u00b2 so b\u00b2 = c\u00b2 \u2212 a\u00b2)"
+  },
+  {
+    "id": "conic_sections-q016",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write the standard form equation of the hyperbola with vertices $(10, -6)$ and $(-12, -6)$ and perimeter of central rectangle equal to 100.",
+    "answer": "Center: midpoint of vertices $= (-1, -6)$. $a = 11$ (half of $10 - (-12) = 22$). Horizontal.\n\nPerimeter of central rectangle $= 4a + 4b = 100$\n$44 + 4b = 100 \\Rightarrow b = 14$, $b^2 = 196$.\n\n$$\\frac{(x+1)^2}{121} - \\frac{(y+6)^2}{196} = 1$$",
+    "key_concept": "Central rectangle has perimeter 4a + 4b; use this to find b when perimeter is given"
+  },
+  {
+    "id": "conic_sections-q017",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "difficulty": "hard",
+    "type": "identify-error",
+    "prompt": "A student solves for the equation of a hyperbola with vertices $(4,5)$ and $(4,-1)$ and writes:\n$$\\frac{(x-4)^2}{9} - \\frac{(y-2)^2}{169} = 1$$\nIdentify all errors.",
+    "answer": "Errors:\n1. The vertices $(4,5)$ and $(4,-1)$ share $x=4$, so the transverse axis is **vertical** \u2014 the $(y-k)^2$ term must be positive.\n2. Center is $(4, 2)$ (midpoint), $a = 3$, $a^2 = 9$ \u2014 the $9$ goes under the $(y-k)^2$ term, not $(x-k)^2$.\n\nThe correct form should be $\\dfrac{(y-2)^2}{9} - \\dfrac{(x-4)^2}{b^2} = 1$. Without additional information, $b^2$ cannot be determined.",
+    "key_concept": "Orientation of hyperbola is determined by which axis the vertices lie on \u2014 vertical vertices \u2192 vertical hyperbola"
+  },
+  {
+    "id": "conic_sections-q018",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "Which conic section is represented by $4x^2 + 4y^2 - 8x + 16y - 20 = 0$?\n\nA) Parabola\nB) Ellipse\nC) Circle\nD) Hyperbola",
+    "answer": "C) Circle.\n\nThe coefficients of $x^2$ and $y^2$ are both $4$ \u2014 equal and same sign.\n\nDividing through by 4: $x^2 + y^2 - 2x + 4y - 5 = 0$.\nCompleting the square: $(x-1)^2 + (y+2)^2 = 10$.\nCenter $(1,-2)$, $r = \\sqrt{10}$.",
+    "key_concept": "Equal coefficients on x\u00b2 and y\u00b2 (same sign) \u2192 circle"
+  },
+  {
+    "id": "conic_sections-q019",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Classify, convert to standard form, and identify all key features of $16x^2 + 25y^2 + 32x - 100y - 284 = 0$.",
+    "answer": "Coefficients $16$ and $25$ are unequal positive \u2192 **Ellipse**.\n\n$16(x^2+2x+1) + 25(y^2-4y+4) = 284 + 16 + 100 = 400$\n\n$$\\frac{(x+1)^2}{25} + \\frac{(y-2)^2}{16} = 1$$\n\nCenter $(-1,2)$. $a^2=25$ (horizontal), $b^2=16$, $c^2=9$, $c=3$.\nVertices: $(4,2)$ and $(-6,2)$. Co-vertices: $(-1,6)$ and $(-1,-2)$. Foci: $(2,2)$ and $(-4,2)$.",
+    "key_concept": "Add coefficient \u00d7 CTS value to right side; the larger denominator determines a\u00b2 and axis direction"
+  },
+  {
+    "id": "conic_sections-q020",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Classify, convert to standard form, and identify the vertex and focus of $x^2 + y + 12x + 34 = 0$.",
+    "answer": "Only $x^2$ present \u2192 **Parabola**.\n\n$x^2 + 12x = -y - 34$\n$(x+6)^2 - 36 = -y - 34$\n$(x+6)^2 = -y + 2 = -(y-2)$\n\nVertex $(-6, 2)$. $4c = -1$, so $c = -\\frac{1}{4}$.\nFocus: $(-6,\\ 2 - \\frac{1}{4}) = (-6, \\frac{7}{4})$.",
+    "key_concept": "A single squared variable \u2192 parabola; complete the square in that variable"
+  },
+  {
+    "id": "conic_sections-q021",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "difficulty": "hard",
+    "type": "identify-error",
+    "prompt": "A student claims $-25x^2 = -4y^2 + 50x + 125$ is an ellipse because \"$x^2$ and $y^2$ are both present.\" Find the error, correctly classify the conic, and write its equation in standard form.",
+    "answer": "The student ignored the **signs** of the squared terms. Rearranging:\n$4y^2 - 25x^2 - 50x - 125 = 0$\nCoefficients: $-25$ on $x^2$ and $+4$ on $y^2$ \u2014 opposite signs \u2192 **Hyperbola**.\n\n$4y^2 - 25(x^2 + 2x + 1) = 125 - 25 = 100$\n$\\frac{y^2}{25} - \\frac{(x+1)^2}{4} = 1$\n\nVertical hyperbola. Center $(-1, 0)$, $a=5$, $b=2$, $c=\\sqrt{29}$.",
+    "key_concept": "Must check the SIGNS of the x\u00b2 and y\u00b2 coefficients, not just their presence"
+  },
+  {
+    "id": "conic_sections-q022",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Solve the system: $x^2 + y^2 = 25$ and $y = 3$.",
+    "answer": "Substitute $y = 3$:\n$$x^2 + 9 = 25 \\Rightarrow x^2 = 16 \\Rightarrow x = \\pm 4$$\n\nSolutions: $(4, 3)$ and $(-4, 3)$.",
+    "key_concept": "Direct substitution of a constant into the conic equation"
+  },
+  {
+    "id": "conic_sections-q023",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve the system:\n$$-2y^2 + 33x - y + 72 = 0$$\n$$-3x + y - 4 = 0$$",
+    "answer": "From line: $y = 3x + 4$. Substitute:\n$-2(3x+4)^2 + 33x - (3x+4) + 72 = 0$\n$-2(9x^2+24x+16) + 30x + 68 = 0$\n$-18x^2 - 48x - 32 + 30x + 68 = 0$\n$-18x^2 - 18x + 36 = 0$\n$x^2 + x - 2 = (x+2)(x-1) = 0$\n\n$x = -2 \\Rightarrow y = -2$: $(-2, -2)$.\n$x = 1 \\Rightarrow y = 7$: $(1, 7)$.",
+    "key_concept": "Solve the linear equation for y first; substitute into the quadratic"
+  },
+  {
+    "id": "conic_sections-q024",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve the system:\n$$4y^2 - 3x - 6y - 3 = 0$$\n$$x - 2y = -1$$",
+    "answer": "From line: $x = 2y - 1$. Substitute:\n$4y^2 - 3(2y-1) - 6y - 3 = 0$\n$4y^2 - 6y + 3 - 6y - 3 = 0$\n$4y^2 - 12y = 0$\n$4y(y-3) = 0$\n$y = 0$ or $y = 3$\n\n$y=0$: $x = -1$. $(-1, 0)$.\n$y=3$: $x = 5$. $(5, 3)$.",
+    "key_concept": "Substituting from the linear equation eliminates x, leaving a factorable quadratic in y"
+  },
+  {
+    "id": "conic_sections-q025",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve the system:\n$$2y^2 + x + 16y + 5 = 0$$\n$$y^2 + x + 8y + 5 = 0$$",
+    "answer": "Subtract equation 2 from equation 1:\n$(2y^2 + x + 16y + 5) - (y^2 + x + 8y + 5) = 0$\n$y^2 + 8y = 0$\n$y(y+8) = 0$\n$y = 0$ or $y = -8$\n\nSub into equation 2:\n$y=0$: $0 + x + 0 + 5 = 0 \\Rightarrow x = -5$. $(-5, 0)$.\n$y=-8$: $64 + x - 64 + 5 = 0 \\Rightarrow x = -5$. $(-5, -8)$.",
+    "key_concept": "Subtracting two conic equations eliminates x (and the constant), giving a factorable equation in y alone"
+  },
+  {
+    "id": "log_exp-q001",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Simplify: $27^{2/3}$",
+    "answer": "$27^{2/3} = \\left(\\sqrt[3]{27}\\right)^2 = 3^2 = 9$\n\nTake the cube root first: $\\sqrt[3]{27} = 3$. Then square: $3^2 = 9$.",
+    "key_concept": "Rational exponent $m/n$ means take the $n$th root, then raise to the $m$th power"
+  },
+  {
+    "id": "log_exp-q002",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Simplify: $\\left(\\dfrac{4}{9}\\right)^{-3/2}$",
+    "answer": "Negative exponent \u2014 flip the fraction first:\n$$\\left(\\frac{9}{4}\\right)^{3/2} = \\left(\\sqrt{\\frac{9}{4}}\\right)^3 = \\left(\\frac{3}{2}\\right)^3 = \\frac{27}{8}$$",
+    "key_concept": "Negative exponent means reciprocal; then apply rational exponent by taking root first"
+  },
+  {
+    "id": "log_exp-q003",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve for $x$: $8^x = 2^7 \\cdot 4^9$",
+    "answer": "Rewrite all as powers of 2:\n$$2^{3x} = 2^7 \\cdot 2^{18} = 2^{25}$$\n$$3x = 25 \\implies x = \\frac{25}{3}$$",
+    "key_concept": "Express all bases as powers of the same prime, then equate exponents"
+  },
+  {
+    "id": "log_exp-q004",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve for $x$: $\\sqrt{\\dfrac{9^{x+3}}{27^x}} = 81$",
+    "answer": "Write everything as powers of 3 ($9=3^2$, $27=3^3$, $81=3^4$):\n$$\\left(\\frac{3^{2x+6}}{3^{3x}}\\right)^{1/2} = 3^4$$\n$$\\left(3^{-x+6}\\right)^{1/2} = 3^4$$\n$$3^{(-x+6)/2} = 3^4$$\n$$\\frac{-x+6}{2} = 4 \\implies -x+6 = 8 \\implies x = -2$$",
+    "key_concept": "Convert all bases to a common prime, simplify inside the radical, then equate exponents"
+  },
+  {
+    "id": "log_exp-q005",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Rational Exponents",
+    "difficulty": "hard",
+    "type": "identify-error",
+    "prompt": "A student simplifies $(8a^{-6})^{-2/3}$ and writes:\n\n$(8a^{-6})^{-2/3} = 8^{-2/3} \\cdot a^{-6/3} = \\dfrac{1}{4} \\cdot a^{-2} = \\dfrac{1}{4a^2}$\n\nIdentify the error and find the correct answer.",
+    "answer": "Error: The student multiplied $-6 \\times (-2/3)$ incorrectly, writing $-6/3 = -2$ instead of $(-6)\\times(-2/3) = +4$.\n\nCorrect work:\n$$8^{-2/3} \\cdot a^{(-6)(-2/3)} = \\frac{1}{(\\sqrt[3]{8})^2} \\cdot a^4 = \\frac{1}{4} \\cdot a^4 = \\frac{a^4}{4}$$",
+    "key_concept": "Multiply exponents carefully when applying power of a power; signs matter"
+  },
+  {
+    "id": "log_exp-q006",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Evaluate: $\\log_2 \\sqrt{8}$",
+    "answer": "$$\\log_2 \\sqrt{8} = \\log_2 8^{1/2} = \\log_2 (2^3)^{1/2} = \\log_2 2^{3/2} = \\frac{3}{2}$$",
+    "key_concept": "Express the argument as a power of the base, then use $\\log_b b^x = x$"
+  },
+  {
+    "id": "log_exp-q007",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Evaluate: $\\log_3 \\dfrac{1}{81}$",
+    "answer": "$$\\log_3 \\frac{1}{81} = \\log_3 3^{-4} = -4$$\n\nSince $81 = 3^4$, so $\\frac{1}{81} = 3^{-4}$.",
+    "key_concept": "Rewrite the argument as a power of the base to read off the exponent"
+  },
+  {
+    "id": "log_exp-q008",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve for $x$: $\\log_2 \\sqrt[3]{\\dfrac{1}{4}} = x$",
+    "answer": "Convert to exponential form: $2^x = \\sqrt[3]{\\frac{1}{4}}$.\n\nSimplify right side:\n$$\\left(\\frac{1}{4}\\right)^{1/3} = (2^{-2})^{1/3} = 2^{-2/3}$$\n\nTherefore $2^x = 2^{-2/3} \\implies x = -\\dfrac{2}{3}$",
+    "key_concept": "Convert radical to fractional exponent, rewrite as a power of the base, match exponents"
+  },
+  {
+    "id": "log_exp-q009",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Log Definition",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve for $x$: $\\log_x 7 = -\\dfrac{1}{2}$",
+    "answer": "Convert to exponential form: $x^{-1/2} = 7$.\n\n$$\\frac{1}{\\sqrt{x}} = 7 \\implies \\sqrt{x} = \\frac{1}{7} \\implies x = \\frac{1}{49}$$\n\nCheck: $x = \\frac{1}{49}$ is a valid base ($x > 0$, $x \\neq 1$). \u2713",
+    "key_concept": "Convert to exponential form when the base is the unknown; solve the rational exponent equation"
+  },
+  {
+    "id": "log_exp-q010",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Expand completely: $\\log_b \\dfrac{x^2 \\sqrt{y}}{z^3}$",
+    "answer": "Step 1 \u2014 Quotient law:\n$$\\log_b(x^2\\sqrt{y}) - \\log_b z^3$$\nStep 2 \u2014 Product law:\n$$\\log_b x^2 + \\log_b y^{1/2} - \\log_b z^3$$\nStep 3 \u2014 Power law:\n$$2\\log_b x + \\frac{1}{2}\\log_b y - 3\\log_b z$$",
+    "key_concept": "Apply quotient law, then product law, then power law \u2014 in that sequence"
+  },
+  {
+    "id": "log_exp-q011",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Condense into a single logarithm: $3\\log x - \\dfrac{1}{2}\\log y + 2\\log z$",
+    "answer": "Power law (reverse) \u2014 coefficients become exponents:\n$$\\log x^3 - \\log y^{1/2} + \\log z^2$$\nCombine:\n$$\\log\\!\\left(\\frac{x^3 z^2}{\\sqrt{y}}\\right)$$",
+    "key_concept": "Reverse power law first (coefficients \u2192 exponents), then combine with product/quotient laws"
+  },
+  {
+    "id": "log_exp-q012",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student writes: $\\log_2(8+8) = \\log_2 8 + \\log_2 8 = 3 + 3 = 6$.\n\nIs this correct? Find the correct answer.",
+    "answer": "**Wrong.** The product law states $\\log_b(M \\cdot N) = \\log_b M + \\log_b N$. It applies to a product, NOT a sum. There is no law for $\\log(M + N)$.\n\nCorrect answer:\n$$\\log_2(8+8) = \\log_2 16 = \\log_2 2^4 = 4$$",
+    "key_concept": "$\\log(M+N) \\neq \\log M + \\log N$ \u2014 the product law requires a product, not a sum"
+  },
+  {
+    "id": "log_exp-q013",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Given $\\log 2 = 0.301$ and $\\log 3 = 0.477$, evaluate $\\log 18$ without a calculator.",
+    "answer": "$$\\log 18 = \\log(9 \\cdot 2) = \\log 3^2 + \\log 2 = 2(0.477) + 0.301 = 0.954 + 0.301 = 1.255$$",
+    "key_concept": "Factor the argument into parts whose logs are known, then apply product and power laws"
+  },
+  {
+    "id": "log_exp-q014",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Laws of Logarithms",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Given $\\log_4 5 = x$ and $\\log_4 3 = y$, express $\\log_4 \\dfrac{36}{5}$ in terms of $x$ and $y$.",
+    "answer": "$$\\log_4 \\frac{36}{5} = \\log_4 36 - \\log_4 5 = \\log_4(4 \\cdot 9) - x$$\n$$= \\log_4 4 + \\log_4 3^2 - x = 1 + 2\\log_4 3 - x = 1 + 2y - x$$",
+    "key_concept": "Factor the argument to use known log values; $\\log_4 4 = 1$ is useful"
+  },
+  {
+    "id": "log_exp-q015",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Simplify: $\\dfrac{1}{\\log_2 6} + \\dfrac{1}{\\log_5 6}$",
+    "answer": "Use $\\dfrac{1}{\\log_b n} = \\log_n b$:\n$$= \\log_6 2 + \\log_6 5$$\nProduct law (same base):\n$$= \\log_6(2 \\cdot 5) = \\log_6 10$$",
+    "key_concept": "Reciprocal base identity converts each fraction to a log; then same-base logs can be combined"
+  },
+  {
+    "id": "log_exp-q016",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Change of Base",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Simplify: $\\dfrac{1}{\\log_2 6} + \\dfrac{1}{\\log_3 6} + \\dfrac{1}{\\log_5 6}$",
+    "answer": "Use $\\dfrac{1}{\\log_b n} = \\log_n b$:\n$$= \\log_6 2 + \\log_6 3 + \\log_6 5$$\nProduct law:\n$$= \\log_6(2 \\cdot 3 \\cdot 5) = \\log_6 30$$",
+    "key_concept": "Apply reciprocal identity to all three terms, then combine with the product law"
+  },
+  {
+    "id": "log_exp-q017",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\log_4(x-6) + \\log_4 x = 2$",
+    "answer": "Step 1 \u2014 Product law: $\\log_4[x(x-6)] = 2$\nStep 2 \u2014 Convert: $x(x-6) = 16$\nStep 3 \u2014 Solve: $x^2 - 6x - 16 = 0 \\Rightarrow (x-8)(x+2) = 0$\n$x = 8$ or $x = -2$\nStep 4 \u2014 Check: $x = -2$ makes $\\log_4(-8)$ \u2014 undefined. **Reject.**\n$$\\boxed{x = 8}$$",
+    "key_concept": "Combine logs, convert to exponential form, solve quadratic, check domain \u2014 never skip the check"
+  },
+  {
+    "id": "log_exp-q018",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Log Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\log_{49} 7 - \\log_8 64 = x$",
+    "answer": "Evaluate each term:\n$$\\log_{49} 7 = \\log_{7^2} 7 = \\frac{1}{2}$$\n$$\\log_8 64 = \\log_{2^3} 2^6 = \\frac{6}{3} = 2$$\n$$x = \\frac{1}{2} - 2 = -\\frac{3}{2}$$",
+    "key_concept": "Evaluate each log separately by rewriting base and argument as powers of the same number"
+  },
+  {
+    "id": "log_exp-q019",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Nested Logarithms",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\log_5(\\log_3 x) = 0$",
+    "answer": "Step 1: $5^0 = \\log_3 x \\Rightarrow 1 = \\log_3 x$\nStep 2: $3^1 = x \\Rightarrow x = 3$\n\nCheck: $\\log_3 3 = 1$ and $\\log_5(1) = 0$ \u2713\n\n$$\\boxed{x = 3}$$",
+    "key_concept": "Peel one log layer at a time from the outside in, converting to exponential form each time"
+  },
+  {
+    "id": "log_exp-q020",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Nested Logarithms",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve: $\\log_4(\\log_3(\\log_2 x)) = 0$",
+    "answer": "Step 1: $4^0 = \\log_3(\\log_2 x) \\Rightarrow 1 = \\log_3(\\log_2 x)$\nStep 2: $3^1 = \\log_2 x \\Rightarrow 3 = \\log_2 x$\nStep 3: $2^3 = x \\Rightarrow x = 8$\n\n$$\\boxed{x = 8}$$",
+    "key_concept": "Three-layer nested log: apply the outside-in strategy three times, each time converting the outermost log to exponential form"
+  },
+  {
+    "id": "log_exp-q021",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve: $3^x + 1 = 2 \\cdot 3^{-x}$",
+    "answer": "Step 1 \u2014 Multiply both sides by $3^x$ to clear $3^{-x}$:\n$$(3^x)^2 + 3^x = 2$$\nStep 2 \u2014 Let $u = 3^x$:\n$$u^2 + u - 2 = 0 \\Rightarrow (u+2)(u-1) = 0$$\nStep 3 \u2014 $u = -2$ is impossible (exponential > 0). $u = 1 \\Rightarrow 3^x = 3^0 \\Rightarrow x = 0$\n\n$$\\boxed{x = 0}$$",
+    "key_concept": "Multiply by $3^x$ to clear negative exponent, substitute $u = 3^x$ to reduce to quadratic"
+  },
+  {
+    "id": "log_exp-q022",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Solve: $2^{2x} - 5 \\cdot 2^x + 4 = 0$",
+    "answer": "Note $2^{2x} = (2^x)^2$. Let $u = 2^x$:\n$$u^2 - 5u + 4 = 0 \\Rightarrow (u-4)(u-1) = 0$$\n$u = 4$ or $u = 1$\n\nBack-substitute:\n- $2^x = 4 = 2^2 \\Rightarrow x = 2$\n- $2^x = 1 = 2^0 \\Rightarrow x = 0$\n\n$$\\boxed{x = 2 \\text{ or } x = 0}$$",
+    "key_concept": "Recognize $2^{2x} = (2^x)^2$ and substitute $u = 2^x$ to get a factorable quadratic"
+  },
+  {
+    "id": "log_exp-q023",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Solving Exponential Equations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Solve: $\\dfrac{5^{x^2}}{(5^x)^2} = 125$",
+    "answer": "Simplify left side: $\\dfrac{5^{x^2}}{5^{2x}} = 5^{x^2 - 2x}$\n\nRight side: $125 = 5^3$\n\n$$x^2 - 2x = 3 \\Rightarrow x^2 - 2x - 3 = 0 \\Rightarrow (x-3)(x+1) = 0$$\n\n$$x = 3 \\text{ or } x = -1$$",
+    "key_concept": "Simplify using quotient rule for exponents, then equate the exponents and solve the resulting quadratic"
+  },
+  {
+    "id": "log_exp-q024",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "difficulty": "medium",
+    "type": "word-problem",
+    "prompt": "A bank account pays 6% annual interest compounded annually. If you invest \\$1000, how much do you have after 10 years? Use $A = P(1+r)^t$.",
+    "answer": "$$A = 1000(1 + 0.06)^{10} = 1000(1.06)^{10} \\approx 1000(1.7908) \\approx \\$1790.85$$",
+    "key_concept": "Identify $P$, $r$ (as a decimal), and $t$; substitute into $A = P(1+r)^t$"
+  },
+  {
+    "id": "log_exp-q025",
+    "unit": "Logarithms & Exponentials",
+    "topic": "Applications",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A population grows continuously and triples in 8 years. Write the growth rate $r$ as an expression involving $\\ln$, and then find how many years until the population is 10 times its original size.",
+    "answer": "From tripling in 8 years: $3P = Pe^{8r} \\Rightarrow 3 = e^{8r} \\Rightarrow r = \\dfrac{\\ln 3}{8}$\n\nFor 10\u00d7 growth:\n$$10 = e^{rt} \\Rightarrow \\ln 10 = \\frac{\\ln 3}{8} \\cdot t \\Rightarrow t = \\frac{8\\ln 10}{\\ln 3} \\approx \\frac{8(2.3026)}{1.0986} \\approx 16.77 \\text{ years}$$",
+    "key_concept": "Find $r$ from the first condition, then use the same $r$ in the second equation to solve for $t$"
+  },
+  {
+    "id": "triangle_trig-q001",
+    "unit": "Triangle Trigonometry",
+    "topic": "SOHCAHTOA",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "In right triangle $ABC$ with right angle at $C$, the legs are $a = 5$ and $b = 12$. Find $\\sin A$, $\\cos A$, and $\\tan A$.",
+    "answer": "Hypotenuse: $c = \\sqrt{25 + 144} = 13$. Relative to angle $A$: opp $= 5$, adj $= 12$, hyp $= 13$.\n$$\\sin A = \\frac{5}{13}, \\quad \\cos A = \\frac{12}{13}, \\quad \\tan A = \\frac{5}{12}$$",
+    "key_concept": "Apply SOHCAHTOA after finding the hypotenuse with the Pythagorean theorem."
+  },
+  {
+    "id": "triangle_trig-q002",
+    "unit": "Triangle Trigonometry",
+    "topic": "Exact values",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Without a calculator, find the exact value of each:\n(a) $\\sin 30\u00b0$ (b) $\\cos 60\u00b0$ (c) $\\tan 45\u00b0$ (d) $\\csc 60\u00b0$ (e) $\\sec 30\u00b0$",
+    "answer": "(a) $\\dfrac{1}{2}$ (b) $\\dfrac{1}{2}$ (c) $1$ (d) $\\dfrac{2}{\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{3}$ (e) $\\dfrac{2}{\\sqrt{3}} = \\dfrac{2\\sqrt{3}}{3}$",
+    "key_concept": "Memorize the 30-60-90 and 45-45-90 triangles; reciprocals are inverses of the base values."
+  },
+  {
+    "id": "triangle_trig-q003",
+    "unit": "Triangle Trigonometry",
+    "topic": "Solving right triangles",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "In right triangle $ABC$ (right angle at $C$), angle $A = 52\u00b0$ and the adjacent side $AC = 10$. Find $BC$ and $AB$.",
+    "answer": "$$BC = AC\\tan 52\u00b0 = 10(1.2799) \\approx 12.8$$\n$$AB = \\frac{AC}{\\cos 52\u00b0} = \\frac{10}{0.6157} \\approx 16.2$$",
+    "key_concept": "With one angle and the adjacent side, use tan for the opposite side and cos for the hypotenuse."
+  },
+  {
+    "id": "triangle_trig-q004",
+    "unit": "Triangle Trigonometry",
+    "topic": "Reference angles and quadrant signs",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "For each angle, state the quadrant and the reference angle:\n(a) $210\u00b0$ (b) $315\u00b0$ (c) $-50\u00b0$ (d) $480\u00b0$",
+    "answer": "(a) QIII, ref = $30\u00b0$\n(b) QIV, ref = $45\u00b0$\n(c) QIV (coterminal with $310\u00b0$), ref = $50\u00b0$\n(d) QII (coterminal with $120\u00b0$), ref = $60\u00b0$",
+    "key_concept": "Subtract 360\u00b0 first to get a standard angle; reference angle is always the acute angle to the x-axis."
+  },
+  {
+    "id": "triangle_trig-q005",
+    "unit": "Triangle Trigonometry",
+    "topic": "Coterminal angles",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Find a coterminal angle in $[0\u00b0, 360\u00b0)$ for each:\n(a) $-120\u00b0$ (b) $750\u00b0$ (c) $-45\u00b0$ (d) $3090\u00b0$",
+    "answer": "(a) $240\u00b0$ (b) $30\u00b0$ (c) $315\u00b0$ (d) $210\u00b0$\n\nFor (d): $3090 - 8(360) = 3090 - 2880 = 210\u00b0$",
+    "key_concept": "Add or subtract multiples of 360\u00b0 until the result is in [0\u00b0, 360\u00b0)."
+  },
+  {
+    "id": "triangle_trig-q006",
+    "unit": "Triangle Trigonometry",
+    "topic": "Exact trig values \u2014 general angles",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the exact value of each without a calculator:\n(a) $\\sin 225\u00b0$ (b) $\\cos 300\u00b0$ (c) $\\tan(-210\u00b0)$ (d) $\\sin(-420\u00b0)$",
+    "answer": "(a) $-\\dfrac{\\sqrt{2}}{2}$ (QIII, ref $45\u00b0$, sin negative)\n(b) $\\dfrac{1}{2}$ (QIV, ref $60\u00b0$, cos positive)\n(c) $-\\dfrac{\\sqrt{3}}{3}$ ($-210\u00b0 \\to 150\u00b0$, QII, ref $30\u00b0$, tan negative)\n(d) $-\\dfrac{\\sqrt{3}}{2}$ ($-420\u00b0 \\to 300\u00b0$, QIV, ref $60\u00b0$, sin negative)",
+    "key_concept": "Convert to standard angle, find reference angle, apply quadrant sign."
+  },
+  {
+    "id": "triangle_trig-q007",
+    "unit": "Triangle Trigonometry",
+    "topic": "Reciprocal trig functions",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the exact value of each:\n(a) $\\csc(135\u00b0)$ (b) $\\sec(120\u00b0)$ (c) $\\cot(315\u00b0)$ (d) $\\csc(3090\u00b0)$",
+    "answer": "(a) $\\sqrt{2}$ \u2014 $\\sin 135\u00b0 = \\frac{\\sqrt{2}}{2}$, so $\\csc = \\frac{2}{\\sqrt{2}} = \\sqrt{2}$\n(b) $-2$ \u2014 $\\cos 120\u00b0 = -\\frac{1}{2}$, so $\\sec = -2$\n(c) $-1$ \u2014 $\\tan 315\u00b0 = -1$, so $\\cot = -1$\n(d) $-2$ \u2014 $3090\u00b0 \\to 210\u00b0$, $\\sin 210\u00b0 = -\\frac{1}{2}$, $\\csc = -2$",
+    "key_concept": "Find the base trig value first using the unit circle; then take the reciprocal."
+  },
+  {
+    "id": "triangle_trig-q008",
+    "unit": "Triangle Trigonometry",
+    "topic": "Finding angles from trig values",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find all $\\theta$ with $0\u00b0 \\le \\theta < 360\u00b0$ satisfying each equation:\n(a) $\\cos\\theta = \\dfrac{\\sqrt{2}}{2}$ (b) $\\tan\\theta = -\\sqrt{3}$ (c) $\\sin\\theta = -1$ (d) $\\cos\\theta = -\\dfrac{1}{2}$",
+    "answer": "(a) $\\theta = 45\u00b0, 315\u00b0$\n(b) $\\theta = 120\u00b0, 300\u00b0$\n(c) $\\theta = 270\u00b0$ (quadrantal)\n(d) $\\theta = 120\u00b0, 240\u00b0$",
+    "key_concept": "Find the reference angle, then identify the two quadrants where the function has the given sign."
+  },
+  {
+    "id": "triangle_trig-q009",
+    "unit": "Triangle Trigonometry",
+    "topic": "General angle framework P(x, y)",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Point $P(-3, 4)$ lies on the terminal side of angle $\\theta$. Find all six trig values of $\\theta$.",
+    "answer": "$r = \\sqrt{(-3)^2 + 4^2} = \\sqrt{25} = 5$\n$$\\sin\\theta = \\frac{4}{5}, \\quad \\cos\\theta = -\\frac{3}{5}, \\quad \\tan\\theta = -\\frac{4}{3}$$\n$$\\csc\\theta = \\frac{5}{4}, \\quad \\sec\\theta = -\\frac{5}{3}, \\quad \\cot\\theta = -\\frac{3}{4}$$",
+    "key_concept": "Use r = \u221a(x\u00b2+y\u00b2), then sin = y/r, cos = x/r, tan = y/x; signs come from x and y directly."
+  },
+  {
+    "id": "triangle_trig-q010",
+    "unit": "Triangle Trigonometry",
+    "topic": "Exam review values",
+    "difficulty": "medium",
+    "type": "multiple-choice",
+    "prompt": "Which of the following is equal to $\\sec(150\u00b0)$?\n(A) $\\dfrac{2\\sqrt{3}}{3}$ (B) $-\\dfrac{2\\sqrt{3}}{3}$ (C) $\\dfrac{\\sqrt{3}}{2}$ (D) $-2$",
+    "answer": "**(B) $-\\dfrac{2\\sqrt{3}}{3}$**\n\n$\\cos(150\u00b0) = -\\dfrac{\\sqrt{3}}{2}$ (QII, ref $30\u00b0$, cos negative)\n$\\sec(150\u00b0) = \\dfrac{1}{-\\sqrt{3}/2} = -\\dfrac{2}{\\sqrt{3}} = -\\dfrac{2\\sqrt{3}}{3}$",
+    "key_concept": "Apply quadrant sign before taking the reciprocal; rationalize the denominator."
+  },
+  {
+    "id": "triangle_trig-q011",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines \u2014 SAS",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $a = 8$, $b = 11$, $C = 60\u00b0$. Find side $c$.",
+    "answer": "$$c^2 = 8^2 + 11^2 - 2(8)(11)\\cos 60\u00b0 = 64 + 121 - 176(0.5) = 185 - 88 = 97$$\n$$c = \\sqrt{97} \\approx 9.85$$",
+    "key_concept": "Substitute into Law of Cosines directly; angle C must be the included angle between a and b."
+  },
+  {
+    "id": "triangle_trig-q012",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines \u2014 SSS",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $a = 6$, $b = 7$, $c = 9$. Find all three angles.",
+    "answer": "Find $C$ first (largest side):\n$$\\cos C = \\frac{36 + 49 - 81}{2(6)(7)} = \\frac{4}{84} \\approx 0.0476 \\implies C \\approx 87.3\u00b0$$\n$$\\cos A = \\frac{49 + 81 - 36}{2(7)(9)} = \\frac{94}{126} \\approx 0.7460 \\implies A \\approx 41.7\u00b0$$\n$$B = 180\u00b0 - 87.3\u00b0 - 41.7\u00b0 = 51.0\u00b0$$",
+    "key_concept": "Find the angle opposite the longest side first to determine whether the triangle is obtuse."
+  },
+  {
+    "id": "triangle_trig-q013",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Cosines \u2014 obtuse angle",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $b = 28$, $c = 24$, $A = 142\u00b0$. Find side $a$ to the nearest tenth.",
+    "answer": "$$a^2 = 28^2 + 24^2 - 2(28)(24)\\cos 142\u00b0$$\n$$= 784 + 576 - 1344(-0.7880) = 1360 + 1059.1 = 2419.1$$\n$$a \\approx 49.2$$",
+    "key_concept": "When the angle is obtuse, cos A is negative, making the side opposite the obtuse angle longer than both other sides."
+  },
+  {
+    "id": "triangle_trig-q014",
+    "unit": "Triangle Trigonometry",
+    "topic": "Law of Sines \u2014 AAS",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $A = 35\u00b0$, $C = 40\u00b0$, $b = 10$ cm. Find $B$, $a$, and $c$.",
+    "answer": "$B = 180\u00b0 - 35\u00b0 - 40\u00b0 = 105\u00b0$\n$$a = \\frac{10\\sin 35\u00b0}{\\sin 105\u00b0} \\approx \\frac{10(0.5736)}{0.9659} \\approx 5.9 \\text{ cm}$$\n$$c = \\frac{10\\sin 40\u00b0}{\\sin 105\u00b0} \\approx \\frac{10(0.6428)}{0.9659} \\approx 6.7 \\text{ cm}$$",
+    "key_concept": "Use the known angle-side pair (B, b) as the ratio; find the third angle before solving for sides."
+  },
+  {
+    "id": "triangle_trig-q015",
+    "unit": "Triangle Trigonometry",
+    "topic": "Ambiguous case \u2014 two solutions",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Given $A = 42\u00b0$, $a = 10$ ft, $c = 12$ ft. Find all possible triangles.",
+    "answer": "$$\\sin C = \\frac{12\\sin 42\u00b0}{10} \\approx 0.8029$$\n$C_1 = 53.4\u00b0$, $C_2 = 126.6\u00b0$ \u2014 both valid since both give $A + C < 180\u00b0$.\n\n**Triangle 1:** $B_1 = 84.6\u00b0$, $b_1 \\approx 14.9$ ft\n**Triangle 2:** $B_2 = 11.4\u00b0$, $b_2 \\approx 3.0$ ft",
+    "key_concept": "In SSA, always check if 180\u00b0 minus the found angle also yields a valid triangle."
+  },
+  {
+    "id": "triangle_trig-q016",
+    "unit": "Triangle Trigonometry",
+    "topic": "Ambiguous case \u2014 no solution",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Given $A = 60\u00b0$, $a = 15$, $b = 20$. How many triangles exist? Explain.",
+    "answer": "$$\\sin B = \\frac{20\\sin 60\u00b0}{15} = \\frac{20(0.8660)}{15} = 1.1547 > 1$$\n\nNo solution \u2014 there is no angle whose sine exceeds 1. Side $a$ is too short to complete the triangle.",
+    "key_concept": "If sin B > 1, no triangle exists; this is the no-solution case of SSA."
+  },
+  {
+    "id": "triangle_trig-q017",
+    "unit": "Triangle Trigonometry",
+    "topic": "Identify-error",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student evaluates $\\sec(150\u00b0)$ as follows:\n> \"$\\cos(150\u00b0) = \\frac{\\sqrt{3}}{2}$, so $\\sec(150\u00b0) = \\frac{2}{\\sqrt{3}} = \\frac{2\\sqrt{3}}{3}$\"\nIdentify and correct the error.",
+    "answer": "The student forgot the **sign**. The terminal side of $150\u00b0$ is in QII where cosine is **negative**:\n$$\\cos(150\u00b0) = -\\frac{\\sqrt{3}}{2}$$\n$$\\sec(150\u00b0) = \\frac{1}{-\\sqrt{3}/2} = -\\frac{2}{\\sqrt{3}} = -\\frac{2\\sqrt{3}}{3}$$",
+    "key_concept": "Always apply the quadrant sign rule before computing reciprocals."
+  },
+  {
+    "id": "triangle_trig-q018",
+    "unit": "Triangle Trigonometry",
+    "topic": "SAS area formula",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Find the area of $\\triangle ABC$ if $a = 9$, $b = 12$, and $C = 70\u00b0$.",
+    "answer": "$$\\text{Area} = \\frac{1}{2}ab\\sin C = \\frac{1}{2}(9)(12)\\sin 70\u00b0 = 54(0.9397) \\approx 50.7 \\text{ sq units}$$",
+    "key_concept": "The SAS area formula requires the included angle between the two given sides."
+  },
+  {
+    "id": "triangle_trig-q019",
+    "unit": "Triangle Trigonometry",
+    "topic": "Heron's formula",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "A triangular sail has sides 12 ft, 15 ft, and 20 ft. Find the area using Heron's formula.",
+    "answer": "$$s = \\frac{12+15+20}{2} = 23.5$$\n$$\\text{Area} = \\sqrt{23.5(11.5)(8.5)(3.5)} = \\sqrt{8028.6} \\approx 89.6 \\approx 90 \\text{ ft}^2$$",
+    "key_concept": "Heron's formula uses only the three side lengths; no angle needed."
+  },
+  {
+    "id": "triangle_trig-q020",
+    "unit": "Triangle Trigonometry",
+    "topic": "Applied problem \u2014 Law of Sines",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "Two ranger stations are 5000 m apart. Station 1 sights a fire at an angle of $52\u00b0$ from the baseline, and Station 2 sights the fire at $41\u00b0$. Find the distance from each station to the fire, to the nearest meter.",
+    "answer": "Third angle at fire: $C = 180\u00b0 - 52\u00b0 - 41\u00b0 = 87\u00b0$\n\nLet $c = 5000$ m (baseline, opposite $C$).\n$$\\text{Distance from Station 1} = b = \\frac{5000\\sin 41\u00b0}{\\sin 87\u00b0} \\approx \\frac{5000(0.6561)}{0.9986} \\approx 3280 \\text{ m}$$\n$$\\text{Distance from Station 2} = a = \\frac{5000\\sin 52\u00b0}{\\sin 87\u00b0} \\approx \\frac{5000(0.7880)}{0.9986} \\approx 3944 \\text{ m}$$",
+    "key_concept": "Identify the triangle formed by the two stations and the fire; the baseline is the side opposite the fire's angle."
+  },
+  {
+    "id": "triangle_trig-q021",
+    "unit": "Triangle Trigonometry",
+    "topic": "Two angles of elevation",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A surveyor observes the top of a building at an angle of elevation of $55\u00b0$. She then walks 30 ft closer and the angle of elevation becomes $72\u00b0$. Find the height of the building to the nearest foot.",
+    "answer": "Let $h$ = height, $d$ = distance from the closer position to the base.\n\nFrom closer: $h = d\\tan 72\u00b0$\nFrom farther: $h = (d+30)\\tan 55\u00b0$\n\nSet equal: $d\\tan 72\u00b0 = (d+30)\\tan 55\u00b0$\n$3.0777d = 1.4281d + 42.843$\n$1.6496d = 42.843 \\implies d \\approx 25.97$ ft\n$h = 25.97 \\times 3.0777 \\approx 80$ ft",
+    "key_concept": "Set up two right triangle equations and solve the resulting linear equation."
+  },
+  {
+    "id": "triangle_trig-q022",
+    "unit": "Triangle Trigonometry",
+    "topic": "Full triangle solve \u2014 SSS",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $a = 14.3$ ft, $b = 10.6$ ft, $c = 22.2$ ft. Find all three angles to the nearest tenth of a degree.",
+    "answer": "Find $C$ (largest angle, opposite largest side):\n$$\\cos C = \\frac{14.3^2 + 10.6^2 - 22.2^2}{2(14.3)(10.6)} = \\frac{204.49 + 112.36 - 492.84}{303.56} \\approx -0.5799 \\implies C \\approx 125.5\u00b0$$\n\nFind $A$:\n$$\\cos A = \\frac{10.6^2 + 22.2^2 - 14.3^2}{2(10.6)(22.2)} \\approx 0.8514 \\implies A \\approx 31.6\u00b0$$\n\n$$B = 180\u00b0 - 125.5\u00b0 - 31.6\u00b0 = 22.9\u00b0$$",
+    "key_concept": "In SSS, always start with the largest angle to identify whether the triangle is acute or obtuse."
+  },
+  {
+    "id": "triangle_trig-q023",
+    "unit": "Triangle Trigonometry",
+    "topic": "True/false",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or false: $\\sin A + \\cos A = 1$ for any angle $A$.",
+    "answer": "**False.** The correct Pythagorean identity is $\\sin^2 A + \\cos^2 A = 1$.\n\nCounterexample: $A = 45\u00b0$: $\\sin 45\u00b0 + \\cos 45\u00b0 = \\frac{\\sqrt{2}}{2} + \\frac{\\sqrt{2}}{2} = \\sqrt{2} \\approx 1.414 \\ne 1$.",
+    "key_concept": "The Pythagorean identity involves squared values, not the values themselves."
+  },
+  {
+    "id": "triangle_trig-q024",
+    "unit": "Triangle Trigonometry",
+    "topic": "SAS area and Heron's formula",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "In $\\triangle ABC$, $A = 120\u00b0$, $b = 5$, $c = 8$. (a) Find side $a$. (b) Find the area using the SAS formula. (c) Verify with Heron's formula.",
+    "answer": "**(a)** $a^2 = 25 + 64 - 2(5)(8)\\cos 120\u00b0 = 89 - 80(-0.5) = 129$; $a = \\sqrt{129} \\approx 11.36$\n\n**(b)** Area $= \\frac{1}{2}(5)(8)\\sin 120\u00b0 = 20 \\cdot \\frac{\\sqrt{3}}{2} = 10\\sqrt{3} \\approx 17.32$\n\n**(c)** $s = (11.36+5+8)/2 = 12.18$; Area $= \\sqrt{12.18(0.82)(7.18)(4.18)} \\approx \\sqrt{299.8} \\approx 17.31$ \u2713",
+    "key_concept": "SAS area formula and Heron's formula should give the same result; small differences are rounding only."
+  },
+  {
+    "id": "triangle_trig-q025",
+    "unit": "Triangle Trigonometry",
+    "topic": "Exam review \u2014 reciprocal values",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find exact values:\n(a) $\\tan\\left(\\frac{3\\pi}{4}\\right)$ (b) $\\csc\\left(-\\frac{7\\pi}{4}\\right)$ (c) $\\cos\\left(-\\frac{3\\pi}{2}\\right)$ (d) $\\sin(-\\pi)$",
+    "answer": "(a) $\\frac{3\\pi}{4} = 135\u00b0$: QII, ref $45\u00b0$, tan negative \u2192 $\\tan(135\u00b0) = -1$\n(b) $-\\frac{7\\pi}{4} = -315\u00b0 \\to 45\u00b0$: QI, $\\sin 45\u00b0 = \\frac{\\sqrt{2}}{2}$, so $\\csc = \\sqrt{2}$\n(c) $-\\frac{3\\pi}{2} = -270\u00b0 \\to 90\u00b0$: $\\cos 90\u00b0 = 0$\n(d) $-\\pi = -180\u00b0 \\to 180\u00b0$: $\\sin 180\u00b0 = 0$",
+    "key_concept": "Convert radians to degrees to use the unit circle; coterminal angle method applies equally in radians."
+  },
+  {
+    "id": "trig_graphing-q001",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian conversion",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Convert each to radians (leave in terms of $\\pi$):\n(a) $90\u00b0$ (b) $45\u00b0$ (c) $10\u00b0$ (d) $270\u00b0$",
+    "answer": "(a) $\\dfrac{\\pi}{2}$ (b) $\\dfrac{\\pi}{4}$ (c) $\\dfrac{\\pi}{18}$ (d) $\\dfrac{3\\pi}{2}$\n\nMethod: multiply by $\\dfrac{\\pi}{180}$ and simplify.",
+    "key_concept": "Multiply degrees by \u03c0/180 to convert to radians."
+  },
+  {
+    "id": "trig_graphing-q002",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian conversion",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Convert each to degrees:\n(a) $\\dfrac{\\pi}{6}$ (b) $\\dfrac{3\\pi}{4}$ (c) $\\dfrac{5\\pi}{3}$ (d) $14$ radians (to nearest tenth)",
+    "answer": "(a) $30\u00b0$ (b) $135\u00b0$ (c) $300\u00b0$ (d) $14 \\times \\frac{180\u00b0}{\\pi} \\approx 802.1\u00b0$",
+    "key_concept": "Multiply radians by 180/\u03c0 to convert to degrees."
+  },
+  {
+    "id": "trig_graphing-q003",
+    "unit": "Trigonometric Graphing",
+    "topic": "Trig values in radians",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the exact value of each without a calculator:\n(a) $\\sin\\!\\left(\\dfrac{2\\pi}{3}\\right)$ (b) $\\csc\\!\\left(\\dfrac{3\\pi}{2}\\right)$ (c) $\\cos\\!\\left(\\dfrac{7\\pi}{6}\\right)$ (d) $\\tan\\!\\left(\\dfrac{5\\pi}{4}\\right)$",
+    "answer": "(a) $\\frac{\\sqrt{3}}{2}$ \u2014 $\\frac{2\\pi}{3} = 120\u00b0$, QII, ref $60\u00b0$, sin $+$\n(b) $-1$ \u2014 $\\frac{3\\pi}{2} = 270\u00b0$, quadrantal\n(c) $-\\frac{\\sqrt{3}}{2}$ \u2014 $\\frac{7\\pi}{6} = 210\u00b0$, QIII, ref $30\u00b0$, cos $-$\n(d) $1$ \u2014 $\\frac{5\\pi}{4} = 225\u00b0$, QIII, ref $45\u00b0$, tan $+$",
+    "key_concept": "Convert radian measure to degrees, then apply the reference angle method."
+  },
+  {
+    "id": "trig_graphing-q004",
+    "unit": "Trigonometric Graphing",
+    "topic": "Trig values in radians",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the exact value of each:\n(a) $\\sec\\!\\left(\\dfrac{3\\pi}{4}\\right)$ (b) $\\cot\\!\\left(\\dfrac{\\pi}{3}\\right)$ (c) $\\tan\\!\\left(\\dfrac{3\\pi}{4}\\right)$ (d) $\\sin(-\\pi)$",
+    "answer": "(a) $-\\sqrt{2}$ \u2014 $\\cos(135\u00b0) = -\\frac{\\sqrt{2}}{2}$, so sec $= -\\sqrt{2}$\n(b) $\\frac{\\sqrt{3}}{3}$ \u2014 $\\cot 60\u00b0 = \\frac{\\cos 60\u00b0}{\\sin 60\u00b0} = \\frac{1/2}{\\sqrt{3}/2} = \\frac{1}{\\sqrt{3}} = \\frac{\\sqrt{3}}{3}$\n(c) $-1$ \u2014 QII, ref $45\u00b0$, tan $-$\n(d) $0$ \u2014 $-\\pi \\to 180\u00b0$, quadrantal",
+    "key_concept": "Find the base trig value first, then take reciprocals if needed."
+  },
+  {
+    "id": "trig_graphing-q005",
+    "unit": "Trigonometric Graphing",
+    "topic": "Amplitude and period",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "State the amplitude and period of each:\n(a) $y = 3\\sin x$ (b) $y = -2\\sin x$ (c) $y = \\sin(2x)$ (d) $y = 5\\sin(3x)$ (e) $y = \\frac{1}{2}\\sin(2x)$",
+    "answer": "(a) amp $= 3$, period $= 2\\pi$\n(b) amp $= 2$, period $= 2\\pi$ (reflected)\n(c) amp $= 1$, period $= \\pi$\n(d) amp $= 5$, period $= \\frac{2\\pi}{3}$\n(e) amp $= \\frac{1}{2}$, period $= \\pi$",
+    "key_concept": "Amplitude = |A|; Period = 2\u03c0/|B|."
+  },
+  {
+    "id": "trig_graphing-q006",
+    "unit": "Trigonometric Graphing",
+    "topic": "Vertical shift",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "For $y = 3\\sin x + 4$, state: (a) amplitude, (b) period, (c) midline, (d) maximum value, (e) minimum value.",
+    "answer": "(a) $3$\n(b) $2\\pi$\n(c) $y = 4$\n(d) $4 + 3 = 7$\n(e) $4 - 3 = 1$",
+    "key_concept": "Max = C + |A|; Min = C \u2212 |A|; midline = y = C."
+  },
+  {
+    "id": "trig_graphing-q007",
+    "unit": "Trigonometric Graphing",
+    "topic": "Combined transformations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For each function, state amplitude, period, midline, maximum, and minimum:\n(a) $y = 3\\sin(2\\theta) - 1$ (b) $y = 4\\sin\\!\\left(\\dfrac{\\theta}{4}\\right) + 2$ (c) $y = 2\\sin(2\\theta) + 2$",
+    "answer": "(a) amp $= 3$, period $= \\pi$, midline $y = -1$, max $= 2$, min $= -4$\n(b) amp $= 4$, period $= 8\\pi$, midline $y = 2$, max $= 6$, min $= -2$\n(c) amp $= 2$, period $= \\pi$, midline $y = 2$, max $= 4$, min $= 0$",
+    "key_concept": "Identify A, B, C from the equation; apply the parameter formulas in order."
+  },
+  {
+    "id": "trig_graphing-q008",
+    "unit": "Trigonometric Graphing",
+    "topic": "Combined transformations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For each function, state amplitude, period, midline, maximum, and minimum:\n(a) $y = 4\\sin(2\\theta) - 2$ (b) $y = 2\\sin\\!\\left(\\dfrac{\\theta}{2}\\right) + 1$ (c) $y = -2 + \\dfrac{1}{2}\\sin\\!\\left(\\dfrac{\\theta}{3}\\right)$",
+    "answer": "(a) amp $= 4$, period $= \\pi$, midline $y = -2$, max $= 2$, min $= -6$\n(b) amp $= 2$, period $= 4\\pi$, midline $y = 1$, max $= 3$, min $= -1$\n(c) amp $= \\frac{1}{2}$, period $= 6\\pi$, midline $y = -2$, max $= -\\frac{3}{2}$, min $= -\\frac{5}{2}$",
+    "key_concept": "Rewrite y = C + A sin(Bx) as y = A sin(Bx) + C to identify C correctly."
+  },
+  {
+    "id": "trig_graphing-q009",
+    "unit": "Trigonometric Graphing",
+    "topic": "Cosine transformations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For each function, state amplitude, period, midline, maximum, and minimum:\n(a) $y = \\cos\\theta + 2$ (b) $y = 3\\cos(2\\theta)$ (c) $y = 2\\cos\\!\\left(\\dfrac{\\theta}{5}\\right)$ (d) $y = 2\\cos\\!\\left(\\dfrac{\\theta}{2}\\right) - 2$",
+    "answer": "(a) amp $= 1$, period $= 2\\pi$, midline $y = 2$, max $= 3$, min $= 1$\n(b) amp $= 3$, period $= \\pi$, midline $y = 0$, max $= 3$, min $= -3$\n(c) amp $= 2$, period $= 10\\pi$, midline $y = 0$, max $= 2$, min $= -2$\n(d) amp $= 2$, period $= 4\\pi$, midline $y = -2$, max $= 0$, min $= -4$",
+    "key_concept": "Cosine follows the same A/B/C rules as sine; the only difference is the starting position."
+  },
+  {
+    "id": "trig_graphing-q010",
+    "unit": "Trigonometric Graphing",
+    "topic": "Graphing sine",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "For $y = \\sin 4x$: (a) State amplitude, period, max, and min. (b) List the five key points for one complete cycle on $\\left[0, \\frac{\\pi}{2}\\right]$.",
+    "answer": "(a) Amplitude $= 1$; period $= \\frac{2\\pi}{4} = \\frac{\\pi}{2}$; max $= 1$; min $= -1$\n\n(b) Key points (at $\\frac{1}{4}$-period intervals: $\\frac{\\pi/2}{4} = \\frac{\\pi}{8}$):\n$(0, 0)$, $\\left(\\frac{\\pi}{8}, 1\\right)$, $\\left(\\frac{\\pi}{4}, 0\\right)$, $\\left(\\frac{3\\pi}{8}, -1\\right)$, $\\left(\\frac{\\pi}{2}, 0\\right)$",
+    "key_concept": "Key points of sine occur at 0, \u00bc-period, \u00bd-period, \u00be-period, and full period."
+  },
+  {
+    "id": "trig_graphing-q011",
+    "unit": "Trigonometric Graphing",
+    "topic": "Graphing sine",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "For $y = \\frac{1}{2}\\sin(2x)$: state the amplitude and period, then list the five key points for one complete cycle.",
+    "answer": "Amplitude $= \\frac{1}{2}$; period $= \\pi$\n\nKey points (quarter-period $= \\frac{\\pi}{4}$):\n$(0, 0)$, $\\left(\\frac{\\pi}{4}, \\frac{1}{2}\\right)$, $\\left(\\frac{\\pi}{2}, 0\\right)$, $\\left(\\frac{3\\pi}{4}, -\\frac{1}{2}\\right)$, $(\\pi, 0)$",
+    "key_concept": "Quarter-period determines the spacing of the five key points."
+  },
+  {
+    "id": "trig_graphing-q012",
+    "unit": "Trigonometric Graphing",
+    "topic": "Write-equation",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write the equation of the sinusoidal function with amplitude $4$, period $\\pi$, and midline $y = -3$.",
+    "answer": "$B = \\frac{2\\pi}{\\pi} = 2$; $|A| = 4$; $C = -3$.\n$$y = 4\\sin(2x) - 3$$",
+    "key_concept": "Find B from the period using B = 2\u03c0 / period, then assemble y = A sin(Bx) + C."
+  },
+  {
+    "id": "trig_graphing-q013",
+    "unit": "Trigonometric Graphing",
+    "topic": "Write-equation",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "A sinusoidal curve has maximum $7$ and minimum $1$ and period $4\\pi$. Write an equation for it.",
+    "answer": "Amplitude $= \\frac{7-1}{2} = 3$; midline $= \\frac{7+1}{2} = 4$.\n$B = \\frac{2\\pi}{4\\pi} = \\frac{1}{2}$.\n$$y = 3\\sin\\!\\left(\\frac{x}{2}\\right) + 4$$",
+    "key_concept": "Compute amplitude and midline from max/min; then find B from the period."
+  },
+  {
+    "id": "trig_graphing-q014",
+    "unit": "Trigonometric Graphing",
+    "topic": "Tangent transformations",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "State the period of each:\n(a) $y = 3\\tan x$ (b) $y = \\tan(3\\theta)$ (c) $y = 4\\tan(2\\theta)$ (d) $y = \\tan\\!\\left(\\dfrac{\\theta}{2}\\right)$",
+    "answer": "(a) $\\pi$ (b) $\\dfrac{\\pi}{3}$ (c) $\\dfrac{\\pi}{2}$ (d) $\\dfrac{\\pi}{1/2} = 2\\pi$\n\nFor tangent: Period $= \\dfrac{\\pi}{|B|}$.",
+    "key_concept": "Tangent period = \u03c0/|B|, not 2\u03c0/|B|."
+  },
+  {
+    "id": "trig_graphing-q015",
+    "unit": "Trigonometric Graphing",
+    "topic": "Tangent transformations",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For $y = 2\\tan\\!\\left(\\dfrac{\\theta}{3}\\right) + 1$: (a) period, (b) vertical shift, (c) $y$-intercept.",
+    "answer": "(a) Period $= \\dfrac{\\pi}{1/3} = 3\\pi$\n(b) Vertical shift $= +1$ (midline $y = 1$)\n(c) At $\\theta = 0$: $y = 2\\tan(0) + 1 = 1$",
+    "key_concept": "Tangent y-intercept is always the vertical shift C, since tan(0) = 0."
+  },
+  {
+    "id": "trig_graphing-q016",
+    "unit": "Trigonometric Graphing",
+    "topic": "Identify-error",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student claims: \"The period of $y = \\sin(2x)$ is $4\\pi$ because doubling the argument doubles the period.\" Identify and correct the error.",
+    "answer": "The student has the relationship **backwards**. A larger $B$ compresses the period.\n\nCorrect: Period $= \\dfrac{2\\pi}{|B|} = \\dfrac{2\\pi}{2} = \\pi$.\n\nDoubling $B$ **halves** the period (the graph completes a cycle twice as fast).",
+    "key_concept": "Larger B \u2192 shorter period; period = 2\u03c0/|B|."
+  },
+  {
+    "id": "trig_graphing-q017",
+    "unit": "Trigonometric Graphing",
+    "topic": "Identify-error",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student says the amplitude of $y = \\tan x$ is $1$ because $\\tan(\\pi/4) = 1$. Identify the error.",
+    "answer": "**Error:** The tangent function has no amplitude. Amplitude is defined only for bounded functions (those with a maximum and minimum). Since $\\tan x \\to \\pm\\infty$ near the asymptotes, it has no finite max or min, and therefore no amplitude.\n\n$\\tan(\\pi/4) = 1$ is simply one output value, not a maximum.",
+    "key_concept": "Amplitude is undefined for tangent because it has no maximum or minimum."
+  },
+  {
+    "id": "trig_graphing-q018",
+    "unit": "Trigonometric Graphing",
+    "topic": "Worksheet functions",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For each, state amplitude (or \"none\"), period, midline, max, and min:\n(a) $y = \\frac{1}{2}\\sin 4\\theta - 2$ (b) $y = \\frac{1}{2}\\cos\\!\\left(\\frac{\\theta}{2}\\right) + 1$ (c) $y = 2\\cos\\!\\left(\\frac{\\theta}{2}\\right) - 2$",
+    "answer": "(a) amp $= \\frac{1}{2}$, period $= \\frac{\\pi}{2}$, midline $y = -2$, max $= -\\frac{3}{2}$, min $= -\\frac{5}{2}$\n(b) amp $= \\frac{1}{2}$, period $= 4\\pi$, midline $y = 1$, max $= \\frac{3}{2}$, min $= \\frac{1}{2}$\n(c) amp $= 2$, period $= 4\\pi$, midline $y = -2$, max $= 0$, min $= -4$",
+    "key_concept": "Apply the parameter formulas systematically; max and min are C \u00b1 |A|."
+  },
+  {
+    "id": "trig_graphing-q019",
+    "unit": "Trigonometric Graphing",
+    "topic": "Reflection",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "For $y = -4\\sin x$: (a) state the amplitude and period; (b) where does the minimum occur? (c) where does the maximum occur? (d) How is this graph different from $y = 4\\sin x$?",
+    "answer": "(a) amplitude $= 4$, period $= 2\\pi$\n(b) minimum of $-4$ at $x = \\frac{\\pi}{2}$ (where $+4\\sin x$ has its maximum)\n(c) maximum of $4$ at $x = \\frac{3\\pi}{2}$ (where $+4\\sin x$ has its minimum)\n(d) The graph is reflected over the $x$-axis \u2014 the peaks and valleys are switched.",
+    "key_concept": "Negative A reflects the graph; the min/max positions swap compared to the positive version."
+  },
+  {
+    "id": "trig_graphing-q020",
+    "unit": "Trigonometric Graphing",
+    "topic": "True/false",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or false: The period of $y = \\cos(Bx)$ is always longer than the period of $y = \\sin(Bx)$ for the same value of $B$.",
+    "answer": "**False.** Both $y = \\cos(Bx)$ and $y = \\sin(Bx)$ have the same period $\\dfrac{2\\pi}{|B|}$. The cosine and sine functions have identical periods; they differ only in their starting position (cosine starts at a maximum, sine starts at zero).",
+    "key_concept": "Sin and cos have the same period formula; cosine is just a shifted version of sine."
+  },
+  {
+    "id": "trig_graphing-q021",
+    "unit": "Trigonometric Graphing",
+    "topic": "Write-equation from features",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write an equation for a sinusoidal function with maximum $5$, minimum $-1$, period $\\pi$, that starts at the midline going upward at $x = 0$.",
+    "answer": "Amplitude $= \\frac{5-(-1)}{2} = 3$; midline $= \\frac{5+(-1)}{2} = 2$.\n$B = \\frac{2\\pi}{\\pi} = 2$.\nStarts at midline going up \u2192 use positive sine.\n$$y = 3\\sin(2x) + 2$$",
+    "key_concept": "A curve that starts at the midline going upward is modeled with positive sine; starting at max uses cosine."
+  },
+  {
+    "id": "trig_graphing-q022",
+    "unit": "Trigonometric Graphing",
+    "topic": "Applied sinusoidal model",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A buoy's height above sea level (in feet) is $h(t) = 3\\sin\\!\\left(\\dfrac{\\pi}{6}t\\right) + 5$, where $t$ is in seconds. (a) Maximum height? (b) Period? (c) Height at $t = 0$? (d) When does the buoy first reach its maximum height?",
+    "answer": "(a) Max $= 5 + 3 = 8$ ft; Min $= 5 - 3 = 2$ ft\n(b) Period $= \\dfrac{2\\pi}{\\pi/6} = 12$ seconds\n(c) $h(0) = 3\\sin(0) + 5 = 5$ ft (starts at midline)\n(d) First maximum when $\\dfrac{\\pi}{6}t = \\dfrac{\\pi}{2} \\implies t = 3$ seconds",
+    "key_concept": "Read amplitude, period, midline directly from the equation; solve for t when the sine argument equals \u03c0/2."
+  },
+  {
+    "id": "trig_graphing-q023",
+    "unit": "Trigonometric Graphing",
+    "topic": "Exam review values",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Find exact values (exam review):\n(a) $\\tan\\!\\left(\\dfrac{3\\pi}{4}\\right)$ (b) $\\csc\\!\\left(-\\dfrac{7\\pi}{4}\\right)$ (c) $\\cos\\!\\left(-\\dfrac{3\\pi}{2}\\right)$ (d) $\\cos\\!\\left(-\\dfrac{\\pi}{4}\\right)$",
+    "answer": "(a) $\\frac{3\\pi}{4} = 135\u00b0$: QII, ref $45\u00b0$, tan $-$ \u2192 $-1$\n(b) $-\\frac{7\\pi}{4} \\to \\frac{\\pi}{4} = 45\u00b0$: $\\sin 45\u00b0 = \\frac{\\sqrt{2}}{2}$, $\\csc = \\sqrt{2}$\n(c) $-\\frac{3\\pi}{2} \\to 90\u00b0$: $\\cos 90\u00b0 = 0$\n(d) $-\\frac{\\pi}{4} \\to 315\u00b0$: QIV, ref $45\u00b0$, cos $+$ \u2192 $\\frac{\\sqrt{2}}{2}$",
+    "key_concept": "Negative angles: add 2\u03c0 (or 360\u00b0) to find the coterminal standard angle."
+  },
+  {
+    "id": "trig_graphing-q024",
+    "unit": "Trigonometric Graphing",
+    "topic": "Period comparison",
+    "difficulty": "hard",
+    "type": "multiple-choice",
+    "prompt": "Which of the following has the **longest** period?\n(A) $y = \\sin(4x)$ (B) $y = \\cos\\!\\left(\\frac{x}{2}\\right)$ (C) $y = 3\\sin(2x) + 1$ (D) $y = \\tan\\!\\left(\\frac{x}{3}\\right)$",
+    "answer": "**(B)** $y = \\cos\\!\\left(\\frac{x}{2}\\right)$ has period $\\dfrac{2\\pi}{1/2} = 4\\pi$.\n\nChecks:\n(A) Period $= \\frac{2\\pi}{4} = \\frac{\\pi}{2}$\n(B) Period $= 4\\pi$\n(C) Period $= \\frac{2\\pi}{2} = \\pi$\n(D) Period $= \\frac{\\pi}{1/3} = 3\\pi$\n\nLongest: $4\\pi$.",
+    "key_concept": "Compare periods by applying the correct formula to each; remember tan uses \u03c0/|B|."
+  },
+  {
+    "id": "trig_graphing-q025",
+    "unit": "Trigonometric Graphing",
+    "topic": "Full analysis",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "Fully analyze $y = -1 + 3\\sin(2\\theta)$: state amplitude, period, midline, max, min, and the coordinates of the first maximum and minimum in $[0, 2\\pi]$.",
+    "answer": "Rewrite: $y = 3\\sin(2\\theta) - 1$\n\nAmplitude $= 3$; Period $= \\pi$; Midline $y = -1$; Max $= 2$; Min $= -4$\n\nFirst maximum when $2\\theta = \\frac{\\pi}{2} \\implies \\theta = \\frac{\\pi}{4}$: point $\\left(\\frac{\\pi}{4}, 2\\right)$\n\nFirst minimum when $2\\theta = \\frac{3\\pi}{2} \\implies \\theta = \\frac{3\\pi}{4}$: point $\\left(\\frac{3\\pi}{4}, -4\\right)$",
+    "key_concept": "Find max/min locations by solving B\u03b8 = \u03c0/2 (max) and B\u03b8 = 3\u03c0/2 (min), then solving for \u03b8."
+  }
+]

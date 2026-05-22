@@ -1,0 +1,202 @@
+[
+  {
+    "id": "trig_graphing-001",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian measure",
+    "front": "What is the fundamental conversion between degrees and radians?",
+    "back": "180° = π radians\n\nTo convert degrees → radians: multiply by π/180\nTo convert radians → degrees: multiply by 180/π\n\n1° ≈ 0.0174 rad; 1 rad ≈ 57.3°",
+    "type": "formula"
+  },
+  {
+    "id": "trig_graphing-002",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian conversion",
+    "front": "Convert 90°, 45°, 30°, 60°, 270°, 180° to radians.",
+    "back": "90° = π/2\n45° = π/4\n30° = π/6\n60° = π/3\n270° = 3π/2\n180° = π",
+    "type": "formula"
+  },
+  {
+    "id": "trig_graphing-003",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian conversion",
+    "front": "Convert π/6, π/4, π/3, 2π/3, 3π/4, 5π/6, 7π/6, 5π/4, 4π/3, 5π/3, 7π/4, 11π/6 to degrees.",
+    "back": "π/6 = 30°\nπ/4 = 45°\nπ/3 = 60°\n2π/3 = 120°\n3π/4 = 135°\n5π/6 = 150°\n7π/6 = 210°\n5π/4 = 225°\n4π/3 = 240°\n5π/3 = 300°\n7π/4 = 315°\n11π/6 = 330°",
+    "type": "formula"
+  },
+  {
+    "id": "trig_graphing-004",
+    "unit": "Trigonometric Graphing",
+    "topic": "Amplitude",
+    "front": "Define amplitude for a sinusoidal function. How is it computed from a graph?",
+    "back": "Amplitude = |A| in y = A sin(Bx) + C\n\nFrom a graph:\nAmplitude = (max − min) / 2\n\nAmplitude is always positive. If A < 0, the graph is reflected over the midline.",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-005",
+    "unit": "Trigonometric Graphing",
+    "topic": "Period",
+    "front": "What is the period of y = A sin(Bx) + C and y = A tan(Bx) + C?",
+    "back": "Sine and cosine: Period = 2π / |B|\n(in degrees: Period = 360° / |B|)\n\nTangent: Period = π / |B|\n\nLarger B → shorter period. Smaller B → longer period.",
+    "type": "formula"
+  },
+  {
+    "id": "trig_graphing-006",
+    "unit": "Trigonometric Graphing",
+    "topic": "Vertical shift (midline)",
+    "front": "What is the vertical shift (midline) in y = A sin(Bx) + C?",
+    "back": "The vertical shift is C.\nThe midline is the horizontal line y = C.\nMax = C + |A|; Min = C − |A|\n\nPositive C shifts up; negative C shifts down.",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-007",
+    "unit": "Trigonometric Graphing",
+    "topic": "y = sin x key features",
+    "front": "State the key features of y = sin x.",
+    "back": "Amplitude: 1\nPeriod: 2π (or 360°)\nMidline: y = 0\nMax: 1 at x = π/2\nMin: −1 at x = 3π/2\nKey points: (0,0), (π/2,1), (π,0), (3π/2,−1), (2π,0)",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-008",
+    "unit": "Trigonometric Graphing",
+    "topic": "y = cos x key features",
+    "front": "State the key features of y = cos x.",
+    "back": "Amplitude: 1\nPeriod: 2π\nMidline: y = 0\nMax: 1 at x = 0 (and 2π)\nMin: −1 at x = π\nKey points: (0,1), (π/2,0), (π,−1), (3π/2,0), (2π,1)\n\nCosine STARTS at a maximum; sine starts at 0.",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-009",
+    "unit": "Trigonometric Graphing",
+    "topic": "y = tan x key features",
+    "front": "State the key features of y = tan x.",
+    "back": "Period: π\nVertical asymptotes at x = π/2 + kπ (k integer)\nPasses through (0, 0), (π/4, 1), (−π/4, −1)\nNo amplitude (unbounded)\nIncreases on each interval between asymptotes",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-010",
+    "unit": "Trigonometric Graphing",
+    "topic": "Effect of A",
+    "front": "What does the coefficient A do in y = A sin(Bx) + C?",
+    "back": "• |A| = amplitude (vertical stretch or compression)\n• If A > 0: curve starts at midline going UP (for sine)\n• If A < 0: graph is REFLECTED over the midline — the minimum comes before the maximum within each cycle",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-011",
+    "unit": "Trigonometric Graphing",
+    "topic": "Effect of B",
+    "front": "What does the coefficient B do in y = A sin(Bx) + C?",
+    "back": "B controls the period: Period = 2π / |B| (for sin/cos)\n• Larger B → shorter period (more cycles in same interval)\n• Smaller B → longer period (fewer cycles)\n• B = 2: period = π; B = 1/2: period = 4π",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-012",
+    "unit": "Trigonometric Graphing",
+    "topic": "Procedure: analyzing a trig function",
+    "front": "How do you identify all key features of y = A sin(Bx) + C?",
+    "back": "1. Amplitude = |A|\n2. Check sign of A — negative means reflection\n3. Period = 2π / |B| (sin/cos) or π / |B| (tan)\n4. Midline = y = C\n5. Max = C + |A|; Min = C − |A|",
+    "type": "procedure"
+  },
+  {
+    "id": "trig_graphing-013",
+    "unit": "Trigonometric Graphing",
+    "topic": "Procedure: writing an equation from a graph",
+    "front": "How do you write a sinusoidal equation from a graph?",
+    "back": "1. Find midline C = (max + min) / 2\n2. Find amplitude |A| = (max − min) / 2\n3. Find the period, then B = 2π / period\n4. Determine sign of A (negative if starts decreasing for sine)\n5. Write y = A sin(Bx) + C or y = A cos(Bx) + C",
+    "type": "procedure"
+  },
+  {
+    "id": "trig_graphing-014",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: period change",
+    "front": "State the amplitude and period of y = sin(2x), y = 5 sin(3x), and y = sin(x/2).",
+    "back": "y = sin(2x): amp = 1, period = 2π/2 = π\ny = 5 sin(3x): amp = 5, period = 2π/3\ny = sin(x/2): amp = 1, period = 2π/(1/2) = 4π",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-015",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: vertical shift",
+    "front": "Analyze y = 3 sin(x) + 5: find amp, period, midline, max, min.",
+    "back": "Amplitude = 3\nPeriod = 2π\nMidline = y = 5\nMax = 5 + 3 = 8 at x = π/2\nMin = 5 − 3 = 2 at x = 3π/2",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-016",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: combined transformations",
+    "front": "Analyze y = −1 + 3 sin(2θ).",
+    "back": "Rewrite as y = 3 sin(2θ) − 1\nAmplitude = 3\nPeriod = 2π/2 = π\nMidline = y = −1\nMax = −1 + 3 = 2\nMin = −1 − 3 = −4",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-017",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: combined transformations",
+    "front": "Analyze y = 4 sin(θ/4) + 2.",
+    "back": "Amplitude = 4\nPeriod = 2π / (1/4) = 8π\nMidline = y = 2\nMax = 6; Min = −2",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-018",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: tangent",
+    "front": "State the period of y = tan(3θ) and y = 2 tan(θ/3) + 1.",
+    "back": "y = tan(3θ): period = π/3\ny = 2 tan(θ/3) + 1: period = π/(1/3) = 3π; vertical shift = +1",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-019",
+    "unit": "Trigonometric Graphing",
+    "topic": "Radian trig values",
+    "front": "Find sin(2π/3), cos(7π/6), tan(5π/4), and csc(3π/2) without a calculator.",
+    "back": "sin(2π/3) = sin 120° = √3/2\ncos(7π/6) = cos 210° = −√3/2\ntan(5π/4) = tan 225° = 1\ncsc(3π/2) = csc 270° = −1",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-020",
+    "unit": "Trigonometric Graphing",
+    "topic": "Example: reflection",
+    "front": "Analyze y = −4 sin x.",
+    "back": "Amplitude = 4\nPeriod = 2π\nMidline = y = 0\nA is negative → reflected over x-axis\nMinimum of −4 at x = π/2\nMaximum of 4 at x = 3π/2\n(opposite of where regular sine has its max/min)",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-021",
+    "unit": "Trigonometric Graphing",
+    "topic": "Worksheet examples",
+    "front": "Analyze y = (1/2) sin 4θ − 2.",
+    "back": "Amplitude = 1/2\nPeriod = 2π/4 = π/2\nMidline = y = −2\nMax = −2 + 1/2 = −3/2\nMin = −2 − 1/2 = −5/2",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-022",
+    "unit": "Trigonometric Graphing",
+    "topic": "Worksheet examples",
+    "front": "Analyze y = −2 + (1/2) sin(θ/3).",
+    "back": "Amplitude = 1/2\nPeriod = 2π / (1/3) = 6π\nMidline = y = −2\nMax = −3/2; Min = −5/2",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-023",
+    "unit": "Trigonometric Graphing",
+    "topic": "Worksheet examples",
+    "front": "Analyze y = 3 sin(4θ).",
+    "back": "Amplitude = 3\nPeriod = 2π/4 = π/2\nMidline = y = 0\nMax = 3; Min = −3",
+    "type": "example"
+  },
+  {
+    "id": "trig_graphing-024",
+    "unit": "Trigonometric Graphing",
+    "topic": "Common mistake",
+    "front": "A student says y = sin(2x) has period 4π. What is the correct period and why?",
+    "back": "The correct period is π.\n\nPeriod = 2π / |B| = 2π / 2 = π.\n\nLarger B → SHORTER period. The argument 2x reaches 2π when x = π, completing one cycle at x = π.",
+    "type": "definition"
+  },
+  {
+    "id": "trig_graphing-025",
+    "unit": "Trigonometric Graphing",
+    "topic": "Summary table",
+    "front": "Summarize amplitude, period, and midline for y = A sin(Bx) + C, y = A cos(Bx) + C, and y = A tan(Bx) + C.",
+    "back": "y = A sin(Bx) + C: amp = |A|, period = 2π/|B|, midline y = C\ny = A cos(Bx) + C: amp = |A|, period = 2π/|B|, midline y = C\ny = A tan(Bx) + C: no amp, period = π/|B|, midline y = C",
+    "type": "formula"
+  }
+]

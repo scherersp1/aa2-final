@@ -1,0 +1,322 @@
+[
+  {
+    "id": "conic_sections-001",
+    "unit": "Conic Sections",
+    "topic": "Distance and Midpoint",
+    "front": "Distance formula between $(x_1, y_1)$ and $(x_2, y_2)$",
+    "back": "$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$\nComes from the Pythagorean theorem: the legs of the right triangle have lengths $|x_2 - x_1|$ and $|y_2 - y_1|$.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-002",
+    "unit": "Conic Sections",
+    "topic": "Distance and Midpoint",
+    "front": "Midpoint formula between $(x_1, y_1)$ and $(x_2, y_2)$",
+    "back": "$$M = \\left(\\frac{x_1 + x_2}{2},\\ \\frac{y_1 + y_2}{2}\\right)$$\nAverage the $x$-coordinates and average the $y$-coordinates.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-003",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Standard form equation of a circle",
+    "back": "$$(x - h)^2 + (y - k)^2 = r^2$$\nCenter: $(h, k)$. Radius: $r$. The right-hand side is $r^2$, not $r$.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-004",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Circle tangent to a vertical line — how do you find the radius?",
+    "back": "If the circle has center $(h, k)$ and is tangent to the vertical line $x = a$, then:\n$$r = |h - a|$$\nThe radius equals the horizontal distance from the center to the line.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-005",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Circle from endpoints of a diameter — procedure",
+    "back": "1. Find the center: midpoint of the two endpoints.\n2. Find $r^2$: use the distance formula from the center to either endpoint.\n3. Write $(x-h)^2 + (y-k)^2 = r^2$.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-006",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Example: Write the equation of the circle with endpoints of a diameter $(-11, -17)$ and $(-5, -13)$.",
+    "back": "Center: $\\left(\\frac{-11+(-5)}{2}, \\frac{-17+(-13)}{2}\\right) = (-8, -15)$.\n\n$r^2 = (-5-(-8))^2 + (-13-(-15))^2 = 9 + 4 = 13$.\n\n$$(x+8)^2 + (y+15)^2 = 13$$",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-007",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Conic form of a vertical parabola (opens up/down)",
+    "back": "$$4c(y - k) = (x - h)^2$$\n- Vertex: $(h, k)$\n- Focus: $(h, k+c)$\n- Directrix: $y = k - c$\n- Opens up if $c > 0$, down if $c < 0$",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-008",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Conic form of a horizontal parabola (opens left/right)",
+    "back": "$$4c(x - h) = (y - k)^2$$\n- Vertex: $(h, k)$\n- Focus: $(h+c, k)$\n- Directrix: $x = h - c$\n- Opens right if $c > 0$, left if $c < 0$",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-009",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Relationship between vertex-form coefficient $a$ and focal parameter $c$",
+    "back": "$$a = \\frac{1}{4c} \\qquad \\Longleftrightarrow \\qquad c = \\frac{1}{4a}$$\nIn $y = a(x-h)^2 + k$, the coefficient $a$ controls width. Large $|a|$ → narrow parabola → small $|c|$ → focus close to vertex.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-010",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "How do you find $c$ from a given vertex and focus?",
+    "back": "$c$ is the **signed distance** from vertex to focus.\n- For a vertical parabola: $c = (\\text{focus } y) - (\\text{vertex } y)$. Positive $\\Rightarrow$ opens up.\n- For a horizontal parabola: $c = (\\text{focus } x) - (\\text{vertex } x)$. Positive $\\Rightarrow$ opens right.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-011",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "How do you find $c$ from a given vertex and directrix?",
+    "back": "The vertex is exactly halfway between the focus and directrix. So:\n- $c = (\\text{vertex coordinate}) - (\\text{directrix coordinate})$\nFor a vertical parabola: $c = k - (\\text{directrix } y)$. Positive $\\Rightarrow$ directrix is below vertex $\\Rightarrow$ opens up.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-012",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Procedure: Convert $y = ax^2 + bx + c_{\\text{const}}$ to conic form",
+    "back": "1. Factor $a$ from the $x$-terms: $y = a(x^2 + \\frac{b}{a}x) + c_{\\text{const}}$.\n2. Complete the square inside the parentheses.\n3. Balance: add $a \\cdot (\\text{CTS value})$ to the right side.\n4. You get $y - k = a(x-h)^2$; then $c_{\\text{focal}} = \\frac{1}{4a}$.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-013",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "Example: Find vertex, focus, directrix of $y = -2x^2 + 16x - 32$.",
+    "back": "$y = -2(x^2 - 8x) - 32 = -2(x-4)^2$\n\nVertex $(4, 0)$. $a = -2$, $c = \\frac{1}{4(-2)} = -\\frac{1}{8}$ (opens down).\n\nFocus: $(4, 0 - \\frac{1}{8}) = (4, -\\frac{1}{8})$.\n\nDirectrix: $y = 0 + \\frac{1}{8} = \\frac{1}{8}$.",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-014",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Standard form of an ellipse",
+    "back": "$$\\frac{(x-h)^2}{a^2} + \\frac{(y-k)^2}{b^2} = 1, \\quad a > b > 0$$\n- $a^2$ is always the **larger** denominator.\n- If $a^2$ under $(x-h)^2$: horizontal major axis.\n- If $a^2$ under $(y-k)^2$: vertical major axis.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-015",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Ellipse key relationship: $a$, $b$, $c$",
+    "back": "$$c^2 = a^2 - b^2$$\n$c$ = distance from center to each focus. Since $c^2 < a^2$, the foci are always **inside** the ellipse between the vertices.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-016",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Ellipse vocabulary: vertices, co-vertices, foci",
+    "back": "- **Vertices**: endpoints of the major axis; distance $a$ from center.\n- **Co-vertices**: endpoints of the minor axis; distance $b$ from center.\n- **Foci**: the two interior special points; distance $c$ from center.\n\nFor horizontal major axis: vertices at $(h \\pm a, k)$, co-vertices at $(h, k \\pm b)$, foci at $(h \\pm c, k)$.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-017",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Focal radii property of an ellipse",
+    "back": "For **any** point $P$ on the ellipse, if $r_1$ and $r_2$ are the distances from $P$ to the two foci:\n$$r_1 + r_2 = 2a$$\nThis is the defining geometric property and is used to write equations from the sum of focal radii.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-018",
+    "unit": "Conic_sections",
+    "topic": "Ellipses",
+    "front": "Procedure: Write ellipse equation from foci and sum of focal radii",
+    "back": "1. Center = midpoint of the two foci.\n2. $2a = $ sum of focal radii; find $a$ and $a^2$.\n3. $c = $ distance from center to either focus; find $c^2$.\n4. $b^2 = a^2 - c^2$.\n5. Determine orientation (horizontal if foci share same $y$; vertical if same $x$).\n6. Write standard form.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-019",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Procedure: Convert ellipse from general form $Ax^2 + By^2 + Cx + Dy + E = 0$",
+    "back": "1. Identify as ellipse: $A$ and $B$ are both positive and unequal.\n2. Group $x$-terms and $y$-terms; move $E$ to right.\n3. Factor $A$ from $x$-group and $B$ from $y$-group.\n4. Complete the square in each group; add $A \\cdot (\\text{CTS}_x)$ and $B \\cdot (\\text{CTS}_y)$ to right side.\n5. Divide both sides so right side $= 1$.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-020",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "Example: Convert $49x^2 + 9y^2 - 196x - 245 = 0$ to standard form.",
+    "back": "$49(x^2 - 4x + 4) + 9y^2 = 245 + 196$\n\n$49(x-2)^2 + 9y^2 = 441$\n\n$$\\frac{(x-2)^2}{9} + \\frac{y^2}{49} = 1$$\n\nCenter $(2,0)$. $a^2 = 49$ (vertical major axis). $b^2 = 9$. $c = 2\\sqrt{10}$.\nVertices: $(2, \\pm 7)$. Co-vertices: $(5, 0)$, $(-1, 0)$. Foci: $(2, \\pm 2\\sqrt{10})$.",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-021",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Standard form of a horizontal hyperbola",
+    "back": "$$\\frac{(x-h)^2}{a^2} - \\frac{(y-k)^2}{b^2} = 1$$\n- Opens left and right\n- Vertices: $(h \\pm a, k)$\n- Foci: $(h \\pm c, k)$\n- Asymptotes: $y - k = \\pm\\dfrac{b}{a}(x-h)$",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-022",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Standard form of a vertical hyperbola",
+    "back": "$$\\frac{(y-k)^2}{a^2} - \\frac{(x-h)^2}{b^2} = 1$$\n- Opens up and down\n- Vertices: $(h, k \\pm a)$\n- Foci: $(h, k \\pm c)$\n- Asymptotes: $y - k = \\pm\\dfrac{a}{b}(x-h)$",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-023",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Hyperbola key relationship: $a$, $b$, $c$",
+    "back": "$$c^2 = a^2 + b^2$$\n(Both terms **add** — the opposite of an ellipse where $c^2 = a^2 - b^2$.)\n$c > a$ always, so foci are always **outside** the vertices.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-024",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Focal radii property of a hyperbola",
+    "back": "For any point $P$ on the hyperbola:\n$$|r_1 - r_2| = 2a$$\nThe absolute **difference** of distances to the two foci is constant. This is used to write equations from the difference of focal radii.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-025",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Asymptote slope for horizontal vs. vertical hyperbola",
+    "back": "**Horizontal** hyperbola: asymptote slope $= \\pm\\dfrac{b}{a}$\n\n**Vertical** hyperbola: asymptote slope $= \\pm\\dfrac{a}{b}$\n\nMemory trick: $a$ is always the denominator of the **positive** term. For horizontal, the slope is $b$ over $a$; for vertical, flip it.",
+    "type": "formula"
+  },
+  {
+    "id": "conic_sections-026",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "What is the central rectangle of a hyperbola?",
+    "back": "A rectangle centered at $(h, k)$ with half-widths $a$ (in the direction of the transverse axis) and $b$ (in the direction of the conjugate axis). Its dimensions are $2a \\times 2b$ and its perimeter is $4a + 4b$. The asymptotes pass through the corners of this rectangle.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-027",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Procedure: Write hyperbola equation from foci and difference of focal radii",
+    "back": "1. Center = midpoint of foci.\n2. $2a = $ difference of focal radii; find $a$ and $a^2$.\n3. $c = $ distance from center to either focus; find $c^2$.\n4. $b^2 = c^2 - a^2$.\n5. Determine orientation (horizontal if foci share same $y$; vertical if same $x$).\n6. Write standard form.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-028",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "Example: Find the equation of a hyperbola with foci $(-3,-2)$ and $(-3,8)$ and difference of focal radii 8.",
+    "back": "Center: $(-3, 3)$. $2a = 8 \\Rightarrow a = 4, a^2 = 16$.\n$c = 5$ (from center to focus), $c^2 = 25$.\n$b^2 = 25 - 16 = 9$. Vertical (foci share $x = -3$).\n\n$$\\frac{(y-3)^2}{16} - \\frac{(x+3)^2}{9} = 1$$\n\nAsymptotes: $y - 3 = \\pm\\frac{4}{3}(x+3)$.",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-029",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "How to classify a conic $Ax^2 + By^2 + Cx + Dy + E = 0$",
+    "back": "Look at the coefficients of $x^2$ and $y^2$:\n| Condition | Type |\n|---|---|\n| Only $x^2$ (no $y^2$) | Parabola (opens up/down) |\n| Only $y^2$ (no $x^2$) | Parabola (opens left/right) |\n| $A = B$, both same sign | Circle |\n| $A \\neq B$, both positive | Ellipse |\n| $A$ and $B$ opposite signs | Hyperbola |",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-030",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "Classify without computing: $3x^2 + 3y^2 - 6x + 12y - 9 = 0$",
+    "back": "Coefficients of $x^2$ and $y^2$ are both $3$ — equal and same sign.\n\n**Circle.** (Divide through by 3, complete the square to get center and radius.)",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-031",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "Classify without computing: $4x^2 - y^2 - 16x + 12 = 0$",
+    "back": "Coefficients are $+4$ on $x^2$ and $-1$ on $y^2$ — opposite signs.\n\n**Hyperbola.**",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-032",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "Procedure: Completing the square for conics — the critical step",
+    "back": "When you factor $A$ from the $x$-group and complete the square by adding $d^2$ inside:\n$$A(x^2 + px + d^2) \\quad \\text{adds } A \\cdot d^2 \\text{ to the left side}$$\nSo you must add $A \\cdot d^2$ (not just $d^2$) to the right side to maintain equality.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-033",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "front": "General method for solving a conic-line system",
+    "back": "1. Solve the linear equation for one variable.\n2. Substitute the expression into the conic equation.\n3. Solve the resulting quadratic (factor or quadratic formula).\n4. Back-substitute each solution to find the paired coordinate.\n5. Check your answers in both original equations.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-034",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "front": "General method for solving a two-conic system",
+    "back": "When both equations are quadratic:\n1. Look for a way to subtract or add the equations to eliminate a squared term.\n2. Solve the resulting simpler equation for one variable.\n3. Substitute back into either original equation for the other variable.\n4. List all solution pairs.",
+    "type": "procedure"
+  },
+  {
+    "id": "conic_sections-035",
+    "unit": "Conic Sections",
+    "topic": "Quadratic Systems",
+    "front": "Example: Solve the system $4x^2 + y^2 = 25$ and $2x + y = -1$.",
+    "back": "From the line: $y = -1 - 2x$. Substitute:\n$4x^2 + (1 + 4x + 4x^2) = 25$\n$8x^2 + 4x - 24 = 0$\n$2x^2 + x - 6 = 0$\n$(2x-3)(x+2) = 0$\n$x = \\frac{3}{2}$ or $x = -2$\n\nSolutions: $\\left(\\frac{3}{2}, -4\\right)$ and $(-2, 3)$.",
+    "type": "example"
+  },
+  {
+    "id": "conic_sections-036",
+    "unit": "Conic Sections",
+    "topic": "Parabolas",
+    "front": "What does a vertical directrix ($x = $ const) tell you about the parabola?",
+    "back": "A vertical directrix means the parabola opens **horizontally** (left or right). Use the form $4c(x-h) = (y-k)^2$.\n\nIf directrix is to the **left** of vertex, parabola opens right ($c > 0$).\nIf directrix is to the **right** of vertex, parabola opens left ($c < 0$).",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-037",
+    "unit": "Conic Sections",
+    "topic": "Ellipses",
+    "front": "True or False: In an ellipse, $b$ can be larger than $a$.",
+    "back": "False. By convention, $a > b > 0$ in the standard form $\\frac{(x-h)^2}{a^2} + \\frac{(y-k)^2}{b^2} = 1$. The larger denominator is always $a^2$. If you see $\\frac{x^2}{9} + \\frac{y^2}{25} = 1$, then $a^2 = 25$ (under $y^2$), not 9.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-038",
+    "unit": "Conic Sections",
+    "topic": "Hyperbolas",
+    "front": "True or False: In a hyperbola, $b$ can be larger than $a$.",
+    "back": "True. For hyperbolas there is no requirement that $a > b$. The value $a$ is defined as the denominator of the **positive** term, regardless of magnitude. So $\\frac{x^2}{4} - \\frac{y^2}{25} = 1$ has $a = 2$ and $b = 5$, which is perfectly valid.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-039",
+    "unit": "Conic Sections",
+    "topic": "Classifying Conics",
+    "front": "Identify and describe what graphing a 'semi' conic means",
+    "back": "A semi-conic is obtained by solving for $y$ with a square root. For example:\n- $y = \\sqrt{r^2 - x^2}$: upper semicircle\n- $y = -\\sqrt{r^2 - x^2}$: lower semicircle\n- $y = \\frac{b}{a}\\sqrt{a^2 - x^2}$: upper semi-ellipse\n- $y = \\sqrt{x^2 + 1}$: upper branch of a vertical hyperbola\n\nThe sign of the square root (positive or negative) selects the upper or lower half.",
+    "type": "definition"
+  },
+  {
+    "id": "conic_sections-040",
+    "unit": "Conic Sections",
+    "topic": "Circles",
+    "front": "Most common mistake when writing a circle equation",
+    "back": "Forgetting to square the radius. The right-hand side must be $r^2$, not $r$.\n\nAlso: sign errors in the center. The center of $(x+3)^2 + (y-2)^2 = 9$ is $(-3, 2)$, not $(3, 2)$. Change the sign of what appears inside each squared factor.",
+    "type": "definition"
+  }
+]

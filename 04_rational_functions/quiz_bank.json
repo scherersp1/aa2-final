@@ -1,0 +1,252 @@
+[
+  {
+    "id": "rational_functions-q001",
+    "unit": "Rational Functions",
+    "topic": "Vertical Asymptotes",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "Find the vertical asymptote(s) of $f(x) = \\dfrac{-2}{x - 2}$.",
+    "answer": "The denominator equals zero when $x - 2 = 0 \\Rightarrow x = 2$.\n\nNo cancellation possible (numerator is constant).\n\n$$\\boxed{x = 2}$$",
+    "key_concept": "Vertical asymptote: denominator = 0 after canceling any holes"
+  },
+  {
+    "id": "rational_functions-q002",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "difficulty": "easy",
+    "type": "multiple-choice",
+    "prompt": "What is the horizontal asymptote of $f(x) = \\dfrac{3x + 9}{x + 1}$?\n\n(A) $y = 0$ \n(B) $y = 3$ \n(C) $y = 9$ \n(D) No horizontal asymptote",
+    "answer": "Both numerator and denominator have degree 1 (equal degrees). The horizontal asymptote is the ratio of leading coefficients:\n\n$$y = \\frac{3}{1} = 3$$\n\n$$\\boxed{(B) \\; y = 3}$$",
+    "key_concept": "Equal degrees: HA = ratio of leading coefficients"
+  },
+  {
+    "id": "rational_functions-q003",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "State the horizontal asymptote (or lack thereof) for each:\n\na) $f(x) = \\dfrac{5x^2}{x^3 - 1}$\n\nb) $f(x) = \\dfrac{x^3 + 2x}{x^2 - 4}$\n\nc) $f(x) = \\dfrac{-4x^2 + 1}{2x^2 + 3}$",
+    "answer": "a) Degree 2 numerator, degree 3 denominator: $n < m$. $\\boxed{y = 0}$\n\nb) Degree 3 numerator, degree 2 denominator: $n > m$. $\\boxed{\\text{No horizontal asymptote}}$\n\nc) Equal degrees: $y = \\dfrac{-4}{2} = -2$. $\\boxed{y = -2}$",
+    "key_concept": "Three-case rule for horizontal asymptotes based on degree comparison"
+  },
+  {
+    "id": "rational_functions-q004",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find any holes in $f(x) = \\dfrac{x^2 - x - 6}{x^2 - 9}$. Give the coordinates of each hole.",
+    "answer": "Factor: $\\dfrac{(x-3)(x+2)}{(x-3)(x+3)}$\n\n$(x-3)$ cancels → hole at $x = 3$.\n\nSimplified function: $\\dfrac{x+2}{x+3}$\n\nAt $x = 3$: $\\dfrac{5}{6}$\n\n$$\\boxed{\\text{Hole at } \\left(3, \\frac{5}{6}\\right)}$$",
+    "key_concept": "Factor both and cancel: canceled factor gives a hole, not a VA"
+  },
+  {
+    "id": "rational_functions-q005",
+    "unit": "Rational Functions",
+    "topic": "Holes vs. Vertical Asymptotes",
+    "difficulty": "medium",
+    "type": "identify-error",
+    "prompt": "A student analyzes $f(x) = \\dfrac{x^2 - x - 6}{x^2 - 9}$ and writes: \"The vertical asymptotes are $x = 3$ and $x = -3$ because those are where the denominator equals zero.\" Identify the error and give the correct analysis.",
+    "answer": "The error: the student didn't factor and cancel first.\n\n$f(x) = \\dfrac{(x-3)(x+2)}{(x-3)(x+3)}$\n\n$(x-3)$ appears in both → it cancels → **hole** at $x = 3$, NOT a VA.\n\nAfter canceling, only $(x+3)$ remains in denominator:\n\n- **Hole** at $\\left(3, \\frac{5}{6}\\right)$ (open circle)\n- **VA**: $x = -3$ only\n\n$$\\boxed{\\text{Only one VA: } x = -3. \\text{ Hole at } \\left(3, \\frac{5}{6}\\right)}$$",
+    "key_concept": "Always cancel before identifying VAs — canceled factors become holes, not asymptotes"
+  },
+  {
+    "id": "rational_functions-q006",
+    "unit": "Rational Functions",
+    "topic": "Intercepts",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "For $f(x) = \\dfrac{x^2 - 4}{x^2 + 3x}$:\n\na) Find the $x$-intercepts.\nb) Find the $y$-intercept, or explain why there isn't one.",
+    "answer": "Factor: $\\dfrac{(x-2)(x+2)}{x(x+3)}$. No cancellation.\n\na) Set numerator $= 0$: $(x-2)(x+2) = 0 \\Rightarrow x = 2, -2$.\nNeither makes the denominator zero. **$x$-intercepts: $(2, 0)$ and $(-2, 0)$**.\n\nb) $x = 0$ makes the denominator $= 0$ (it's a VA). **No $y$-intercept.**",
+    "key_concept": "No y-intercept when x = 0 is a vertical asymptote"
+  },
+  {
+    "id": "rational_functions-q007",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Perform a complete sign analysis for $f(x) = \\dfrac{(x-2)(x+2)}{x(x+3)}$. List all sign-post values and the sign of $f$ in each interval.",
+    "answer": "Sign posts: $x = -3$ (VA), $x = -2$ (zero), $x = 0$ (VA), $x = 2$ (zero).\n\n| Interval | Test $x$ | Sign |\n|----------|----------|------|\n| $x < -3$ | $-4$ | $+$ |\n| $-3 < x < -2$ | $-2.5$ | $-$ |\n| $-2 < x < 0$ | $-1$ | $+$ |\n| $0 < x < 2$ | $1$ | $-$ |\n| $x > 2$ | $3$ | $+$ |\n\nSign pattern: $+, -, +, -, +$",
+    "key_concept": "Sign analysis identifies above/below x-axis in each region between critical values"
+  },
+  {
+    "id": "rational_functions-q008",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "Sketch a complete graph of $f(x) = \\dfrac{4}{x + 2}$. Label the VA, HA, and any intercepts.",
+    "answer": "Factor: already factored.\n\n- No holes (no cancellation possible)\n- VA: $x = -2$\n- HA: degree 0 / degree 1, so $y = 0$\n- $x$-intercept: numerator $= 4 \\neq 0$. None.\n- $y$-intercept: $f(0) = \\frac{4}{2} = 2$. Point $(0, 2)$.\n\nSign analysis:\n- $x < -2$: $f < 0$ (below $x$-axis)\n- $x > -2$: $f > 0$ (above $x$-axis)\n\nGraph: hyperbola with dashed lines $x = -2$ and $y = 0$. Right branch in quadrant I approaching both asymptotes. Left branch in quadrant III (relative to asymptote).",
+    "key_concept": "Basic rational function $f = k/(x-a)$: two branches, one above and one below the HA"
+  },
+  {
+    "id": "rational_functions-q009",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "For $f(x) = \\dfrac{x^2 - 5x + 4}{-x^2 - x + 6}$, find all asymptotes, holes, and intercepts. Then state the sign of $f$ on each interval.",
+    "answer": "Factor numerator: $(x-4)(x-1)$.\nFactor denominator: $-(x+3)(x-2)$.\n\nNo common factors → no holes.\n\n- VA: $x = -3$ and $x = 2$\n- HA: equal degrees, leading coefficients $1/(-1) = -1$, so $y = -1$\n- $x$-intercepts: $x = 4$ and $x = 1$\n- $y$-intercept: $f(0) = \\frac{4}{6} = \\frac{2}{3}$\n\nSign posts: $-3, 1, 2, 4$.\n\n| Interval | Sign |\n|----------|------|\n| $x < -3$ | $-$ |\n| $-3 < x < 1$ | $+$ |\n| $1 < x < 2$ | $-$ |\n| $2 < x < 4$ | $+$ |\n| $x > 4$ | $-$ |",
+    "key_concept": "Full analysis: factor, cancel, then systematically apply all 8 steps"
+  },
+  {
+    "id": "rational_functions-q010",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "hard",
+    "type": "graph",
+    "prompt": "Sketch a complete graph of $f(x) = \\dfrac{(x-3)^2(x+1)}{(x^2-1)(x+2)^2}$. Show every step.",
+    "answer": "Step 1: Factor denominator: $(x-1)(x+1)(x+2)^2$.\n\nStep 2: Cancel $(x+1)$. Simplified: $\\dfrac{(x-3)^2}{(x-1)(x+2)^2}$. Hole at $x = -1$.\n\nStep 3: Hole coordinates: $\\dfrac{(-4)^2}{(-2)(1)^2} = -8$. Hole at $(-1, -8)$.\n\nStep 4: VA: $x = 1$ and $x = -2$.\n\nStep 5: HA: numerator degree 2, denominator degree 3. $y = 0$.\n\nStep 6: $x$-intercept: $(x-3)^2 = 0 \\Rightarrow x = 3$. Point $(3, 0)$.\n\nStep 7: $y$-intercept: $\\dfrac{9}{(-1)(4)} = -\\frac{9}{4}$. Point $(0, -9/4)$.\n\nStep 8: Sign analysis of $\\dfrac{(x-3)^2}{(x-1)(x+2)^2}$:\n- $(x-3)^2 \\geq 0$ always\n- $(x+2)^2 \\geq 0$ always\n- Sign = sign of $\\frac{1}{x-1}$\n\n| Interval | Sign |\n|----------|------|\n| $x < -2$ | $-$ |\n| $-2 < x < 1$ | $-$ |\n| $1 < x < 3$ | $+$ |\n| $x > 3$ | $+$ |\n\nAt $x = 3$: graph touches $x$-axis and turns back (even power in numerator).",
+    "key_concept": "Even-multiplicity zero → graph touches x-axis and turns; odd-multiplicity → graph crosses"
+  },
+  {
+    "id": "rational_functions-q011",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "hard",
+    "type": "graph",
+    "prompt": "Analyze $f(x) = \\dfrac{2x^3 - 6x^2}{x^3 + 5x^2 + 6x}$ completely (holes, VAs, HA, intercepts). What is the domain?",
+    "answer": "Factor: $\\dfrac{2x^2(x-3)}{x(x+2)(x+3)}$. Cancel $x$.\n\nSimplified: $\\dfrac{2x(x-3)}{(x+2)(x+3)}$\n\n- Hole at $x = 0$: simplified gives $\\dfrac{2(0)(-3)}{(2)(3)} = 0$. Hole at $(0, 0)$.\n- VA: $x = -2$ and $x = -3$\n- HA: equal degrees → $y = 2$\n- $x$-intercepts: $2x(x-3) = 0 \\Rightarrow x = 0$ (hole) or $x = 3$. Only true intercept: $(3, 0)$\n- $y$-intercept: none ($x = 0$ is a hole)\n\nDomain: $\\{x \\mid x \\neq -3, -2, 0\\}$",
+    "key_concept": "A zero of the numerator that coincides with a hole is not an x-intercept"
+  },
+  {
+    "id": "rational_functions-q012",
+    "unit": "Rational Functions",
+    "topic": "Writing Equations",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write an equation for a rational function with:\n- VA at $x = 4$\n- HA at $y = 0$\n- $x$-intercept at $(-1, 0)$\n- No holes",
+    "answer": "- VA at $x = 4$: denominator has $(x - 4)$\n- $x$-intercept at $x = -1$: numerator has $(x + 1)$\n- HA at $y = 0$: need degree of numerator $<$ degree of denominator\n\nCurrent: $\\dfrac{x+1}{x-4}$ → both degree 1, HA would be $y = 1$. Need to add degree to denominator:\n\n$$f(x) = \\frac{x+1}{(x-4)^2}$$\n\nCheck: numerator degree 1 $<$ denominator degree 2 → $y = 0$. VA at $x = 4$. $x$-intercept at $x = -1$. No common factors.\n\n$$\\boxed{f(x) = \\frac{x+1}{(x-4)^2}}$$\n\n(Other answers valid, e.g., $\\dfrac{x+1}{(x-4)(x+3)}$.)",
+    "key_concept": "To get HA = 0, numerator degree must be strictly less than denominator degree"
+  },
+  {
+    "id": "rational_functions-q013",
+    "unit": "Rational Functions",
+    "topic": "Writing Equations",
+    "difficulty": "hard",
+    "type": "write-equation",
+    "prompt": "Write an equation for a rational function with:\n- VA at $x = -2$\n- HA at $y = -1$\n- Hole at $(3, 0)$\n- $x$-intercept at $(2, 0)$\n- $y$-intercept at $(0, 1)$",
+    "answer": "Build the pieces:\n- VA at $x = -2$: denominator gets $(x+2)$\n- $x$-intercept at $x = 2$: numerator gets $(x-2)$\n- Hole at $x = 3$: BOTH get $(x-3)$\n- HA at $y = -1$: equal degrees with ratio $-1$; add $-1$ factor\n\nTry: $f(x) = \\dfrac{-(x-2)(x-3)}{(x+2)(x-3)}$\n\nCheck HA: equal degrees, $-1/1 = -1$. ✓\n\nCheck $y$-intercept: $f(0) = \\dfrac{-(0-2)(0-3)}{(0+2)(0-3)} = \\dfrac{-(6)}{-6} = 1$. ✓\n\n$$\\boxed{f(x) = \\frac{-(x-2)(x-3)}{(x+2)(x-3)}}$$",
+    "key_concept": "Holes require the same factor in BOTH numerator and denominator"
+  },
+  {
+    "id": "rational_functions-q014",
+    "unit": "Rational Functions",
+    "topic": "Domain",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "State the domain of $f(x) = \\dfrac{x - 1}{x^2 - 7x + 12}$.",
+    "answer": "Factor denominator: $x^2 - 7x + 12 = (x-3)(x-4)$.\n\nDenominator $= 0$ at $x = 3$ and $x = 4$.\n\nCheck for holes: $(x-1)$ doesn't cancel with $(x-3)$ or $(x-4)$. Both are VAs.\n\n$$\\boxed{\\text{Domain: } \\{x \\mid x \\neq 3, x \\neq 4\\}}$$",
+    "key_concept": "Domain excludes all x-values where the original denominator equals zero"
+  },
+  {
+    "id": "rational_functions-q015",
+    "unit": "Rational Functions",
+    "topic": "Domain",
+    "difficulty": "medium",
+    "type": "true-false",
+    "prompt": "True or False: If $f(x) = \\dfrac{(x-2)(x+5)}{(x+5)(x-3)}$, then $x = -5$ is in the domain of $f$ because $(x+5)$ cancels and the simplified function $\\dfrac{x-2}{x-3}$ is defined at $x = -5$.",
+    "answer": "$\\boxed{\\text{False.}}$\n\nThe original function requires the denominator $(x+5)(x-3) \\neq 0$. At $x = -5$, the original denominator is zero — the function is undefined.\n\nCancellation is a simplification tool, not a change in domain. The domain of the simplified function may include $x = -5$, but the domain of the original function does not.\n\nNote: there IS a hole at $x = -5$, which means the graph approaches a point but there is a gap. The hole is at $x = -5$, $y = \\dfrac{-7}{-8} = \\dfrac{7}{8}$.",
+    "key_concept": "Canceling common factors does NOT change the domain — the original denominator determines the domain"
+  },
+  {
+    "id": "rational_functions-q016",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "medium",
+    "type": "graph",
+    "prompt": "For $f(x) = \\dfrac{-2}{x^2 - 4}$, explain why the graph never crosses the $x$-axis, then identify all asymptotes.",
+    "answer": "The numerator is $-2$, a nonzero constant. It can never equal zero, so $f(x) = 0$ has no solution → **no $x$-intercepts, graph never crosses $x$-axis**.\n\n- Factor denominator: $(x-2)(x+2)$, no cancellation\n- VA: $x = 2$ and $x = -2$\n- HA: degree 0 / degree 2, so $y = 0$\n- Sign: numerator $< 0$ always; denominator sign determines $f$'s sign\n  - $x^2 - 4 > 0$ when $|x| > 2$ → $f < 0$ on $(-\\infty,-2)$ and $(2,\\infty)$\n  - $x^2 - 4 < 0$ when $-2 < x < 2$ → $f > 0$ on $(-2, 2)$",
+    "key_concept": "Constant nonzero numerator means no x-intercepts; sign of f depends on denominator's sign"
+  },
+  {
+    "id": "rational_functions-q017",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "For $f(x) = \\dfrac{2x^3 - 6x^2}{x^3 + 5x^2 + 6x}$:\na) Factor completely and identify any holes.\nb) The hole lies on the $x$-axis. Why does this happen here?\nc) Is the hole an $x$-intercept?",
+    "answer": "a) Factor: $\\dfrac{2x^2(x-3)}{x(x+2)(x+3)}$. Cancel $x$.\n\nSimplified: $\\dfrac{2x(x-3)}{(x+2)(x+3)}$\n\nHole at $x = 0$: $f(0) = \\dfrac{2(0)(0-3)}{(2)(3)} = \\dfrac{0}{6} = 0$. Hole at $(0, 0)$.\n\nb) The hole is on the $x$-axis because the simplified function evaluates to $0$ at $x = 0$ — the simplified numerator $2x(x-3)$ equals $0$ at $x = 0$.\n\nc) **No.** $(0, 0)$ is a hole, not an $x$-intercept. Even though it lies on the $x$-axis, the function is undefined at $x = 0$. An $x$-intercept requires $f(x) = 0$ AND $x$ being in the domain.",
+    "key_concept": "A hole on the x-axis is NOT an x-intercept; the function is undefined there"
+  },
+  {
+    "id": "rational_functions-q018",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "difficulty": "hard",
+    "type": "solve",
+    "prompt": "For $f(x) = \\dfrac{(x-3)^2}{(x-1)(x+2)^2}$, perform sign analysis. Why does the graph not change sign across $x = 3$ or across $x = -2$?",
+    "answer": "Sign posts: $x = -2$ (VA), $x = 1$ (VA), $x = 3$ (zero).\n\nKey observation:\n- $(x-3)^2 \\geq 0$ always (square, even power)\n- $(x+2)^2 \\geq 0$ always (square, even power)\n\nSo sign of $f$ = sign of $\\dfrac{1}{x-1}$:\n\n| Interval | Sign of $(x-1)$ | Sign of $f$ |\n|----------|----------------|------------|\n| $x < -2$ | $-$ | $-$ |\n| $-2 < x < 1$ | $-$ | $-$ |\n| $1 < x < 3$ | $+$ | $+$ |\n| $x > 3$ | $+$ | $+$ |\n\n**Why no sign change at $x = 3$**: $(x-3)^2$ has even multiplicity — it touches zero but doesn't flip sign. Graph touches $x$-axis at $x = 3$ and turns back.\n\n**Why no sign change at $x = -2$**: $(x+2)^2$ has even multiplicity in denominator — $f$ goes to $+\\infty$ from both sides of $x = -2$ (same sign).",
+    "key_concept": "Even-power factors don't change sign: even-power zeros give tangent behavior, even-power VAs give same-side blowup"
+  },
+  {
+    "id": "rational_functions-q019",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "hard",
+    "type": "word-problem",
+    "prompt": "A patient's blood concentration of a drug $t$ hours after injection is given by $C(t) = \\dfrac{5t}{t^2 + 4}$ (in mg/L). Find the time when the concentration is maximum by analyzing the function. What happens to the concentration as $t \\to \\infty$?",
+    "answer": "To find maximum, note $C(0) = 0$, and as $t \\to \\infty$: HA analysis.\n\nDegree of numerator (1) $<$ degree of denominator (2): $y = 0$. As $t \\to \\infty$, $C \\to 0$.\n\nFor maximum, set numerator derivative approach: midpoint of the \"roots\" of the equation. Set $C(t)$ equal and solve, or note:\n\nBy AM-GM or calculus, $t^2 + 4 \\geq 2\\cdot 2t = 4t$, so $C = \\dfrac{5t}{t^2+4} \\leq \\dfrac{5t}{4t} = \\dfrac{5}{4}$.\n\nEquality when $t^2 = 4 \\Rightarrow t = 2$. Maximum concentration is $C(2) = \\dfrac{10}{8} = \\dfrac{5}{4}$ mg/L at $t = 2$ hours.\n\nAs $t \\to \\infty$: the HA is $y = 0$, meaning the drug is metabolized and concentration approaches 0.",
+    "key_concept": "HA describes long-run behavior; rational functions model drug concentration and other real-world decay"
+  },
+  {
+    "id": "rational_functions-q020",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find ALL holes, VAs, and the HA for:\n$$f(x) = \\frac{x^3 - x}{x^2 - 1}$$",
+    "answer": "Factor numerator: $x^3 - x = x(x^2-1) = x(x-1)(x+1)$.\nFactor denominator: $x^2 - 1 = (x-1)(x+1)$.\n\n$f(x) = \\dfrac{x(x-1)(x+1)}{(x-1)(x+1)}$\n\nBoth $(x-1)$ and $(x+1)$ cancel!\n\nSimplified: $f(x) = x$.\n\n- Hole at $x = 1$: $f(1) = 1$. Hole at $(1, 1)$.\n- Hole at $x = -1$: $f(-1) = -1$. Hole at $(-1, -1)$.\n- No VAs (denominator completely canceled).\n- No HA: simplified function $f(x) = x$ has no horizontal asymptote.\n\n$$\\boxed{\\text{Holes at }(1, 1)\\text{ and }(-1,-1)\\text{; no VAs; no HA.}}$$",
+    "key_concept": "When all denominator factors cancel, there are only holes and no VAs; the simplified form may be a polynomial"
+  },
+  {
+    "id": "rational_functions-q021",
+    "unit": "Rational Functions",
+    "topic": "Intercepts",
+    "difficulty": "easy",
+    "type": "solve",
+    "prompt": "For $f(x) = \\dfrac{3x + 9}{x + 1}$, find the $x$-intercept and $y$-intercept. Show your work.",
+    "answer": "$x$-intercept: set numerator $= 0$:\n$3x + 9 = 0 \\Rightarrow 3x = -9 \\Rightarrow x = -3$\n\nCheck: denominator at $x = -3$: $-3 + 1 = -2 \\neq 0$. Valid intercept.\n\n$x$-intercept: $(-3, 0)$\n\n$y$-intercept: set $x = 0$:\n$f(0) = \\dfrac{3(0)+9}{0+1} = \\dfrac{9}{1} = 9$\n\n$y$-intercept: $(0, 9)$",
+    "key_concept": "x-intercept: set numerator = 0; y-intercept: set x = 0"
+  },
+  {
+    "id": "rational_functions-q022",
+    "unit": "Rational Functions",
+    "topic": "Writing Equations",
+    "difficulty": "medium",
+    "type": "write-equation",
+    "prompt": "Write an equation for a rational function $f(x)$ that has:\n- VA at $x = 1$ and $x = -1$\n- HA at $y = 0$\n- $x$-intercepts at $x = 3$ and $x = -3$\n- No holes",
+    "answer": "- VAs at $x = 1, -1$: denominator needs $(x-1)(x+1) = x^2-1$\n- $x$-intercepts at $x = 3, -3$: numerator needs $(x-3)(x+3) = x^2-9$\n- HA at $y = 0$: need numerator degree $<$ denominator degree\n\nCurrent: $\\dfrac{(x^2-9)}{(x^2-1)}$ — equal degrees, HA $= 1 \\neq 0$.\n\nAdd a denominator factor: $f(x) = \\dfrac{x^2-9}{(x^2-1)(x+5)}$ or similar.\n\nSimplest: $f(x) = \\dfrac{x^2-9}{x^3-x} = \\dfrac{(x-3)(x+3)}{x(x-1)(x+1)}$\n\nNote: this introduces a VA at $x = 0$ and changes HA to $y = 0$ (degree 2 / degree 3).\n\nAlternate: $\\dfrac{(x-3)(x+3)}{(x-1)^2(x+1)^2}$ gives HA $y = 0$ without adding more intercepts.\n\n$$\\boxed{f(x) = \\frac{(x-3)(x+3)}{(x-1)^2(x+1)^2}}$$",
+    "key_concept": "To get HA = 0, degree of numerator must be strictly less than degree of denominator"
+  },
+  {
+    "id": "rational_functions-q023",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "difficulty": "hard",
+    "type": "graph",
+    "prompt": "Graph $f(x) = \\dfrac{3}{(x+2)^2}$ and determine on which intervals $f(x) > 0$. Explain what the graph looks like near $x = -2$.",
+    "answer": "- No holes (no cancellation)\n- VA: $x = -2$\n- HA: degree 0 / degree 2, $y = 0$\n- $x$-intercept: none (numerator $= 3 > 0$)\n- $y$-intercept: $f(0) = \\frac{3}{4}$\n\nSign: numerator $= 3 > 0$. Denominator $(x+2)^2 \\geq 0$. So $f(x) > 0$ for ALL $x \\neq -2$.\n\nNear $x = -2$: $(x+2)^2 \\to 0^+$ from both sides, so $f(x) \\to +\\infty$ from both sides (even power). The graph goes up on BOTH sides of the VA, forming a U-shape that opens toward $y = 0$.\n\nThis contrasts with odd-power VAs where the graph goes to $+\\infty$ on one side and $-\\infty$ on the other.",
+    "key_concept": "Even-power denominator factors: function goes to +infinity from both sides of VA if numerator is positive"
+  },
+  {
+    "id": "rational_functions-q024",
+    "unit": "Rational Functions",
+    "topic": "Domain",
+    "difficulty": "medium",
+    "type": "solve",
+    "prompt": "Find the domain of $f(x) = \\dfrac{-3}{\\sqrt{x^2+5x+6}}$.",
+    "answer": "Need $x^2 + 5x + 6 > 0$ (strictly: can't be zero since it's in the denominator, and can't be negative for square root).\n\nFactor: $(x+2)(x+3) > 0$.\n\nSign analysis:\n- $x < -3$: $(-)(-) > 0$ ✓\n- $-3 < x < -2$: $(+)(-) < 0$ ✗\n- $x > -2$: $(+)(+) > 0$ ✓\n\nBoth $x = -3$ and $x = -2$ give denominator $= 0$, excluded.\n\n$$\\boxed{(-\\infty, -3) \\cup (-2, \\infty)}$$",
+    "key_concept": "Square root in denominator requires the radicand to be strictly positive"
+  },
+  {
+    "id": "rational_functions-q025",
+    "unit": "Rational Functions",
+    "topic": "Holes vs. Vertical Asymptotes",
+    "difficulty": "hard",
+    "type": "true-false",
+    "prompt": "True or False: A rational function can have a hole at every $x$-intercept if the same factor appears in both numerator and denominator. Give an example or counterexample.",
+    "answer": "$\\boxed{\\text{True.}}$ If a factor from a numerator zero also appears in the denominator, the zero becomes a hole, not an $x$-intercept.\n\nExample: $f(x) = \\dfrac{(x-2)^2}{(x-2)(x+1)} = \\dfrac{x-2}{x+1}$ (for $x \\neq 2$).\n\nHole at $x = 2$: $y = \\frac{0}{3} = 0$. Hole at $(2, 0)$ — on the $x$-axis, but NOT an intercept.\nActual $x$-intercept of simplified: $x = 2$, but this is the hole. So there's NO $x$-intercept at all from the original denominator cancellation.\n\n(The simplified function $\\dfrac{x-2}{x+1}$ has intercept at $x = 2$ in its own domain, but the original doesn't.)",
+    "key_concept": "A canceled zero of the numerator becomes a hole, not an x-intercept of the original function"
+  }
+]

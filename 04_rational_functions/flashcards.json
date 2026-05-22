@@ -1,0 +1,162 @@
+[
+  {
+    "id": "rational_functions-001",
+    "unit": "Rational Functions",
+    "topic": "Definition",
+    "front": "What is a rational function? What must you always do before analyzing one?",
+    "back": "A rational function is $f(x) = \\dfrac{P(x)}{Q(x)}$ where $P$ and $Q$ are polynomials and $Q(x) \\neq 0$.\n\nBefore analyzing (asymptotes, holes, intercepts), **always factor both numerator and denominator completely**. Everything else flows from the factored form.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-002",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "front": "What is a hole in a rational function and how do you find it?",
+    "back": "A **hole** occurs when the same factor appears in both numerator and denominator and cancels.\n\n**Steps:**\n1. Factor numerator and denominator.\n2. Identify any canceling factors.\n3. $x$-value of hole = where canceled factor $= 0$.\n4. $y$-value = plug that $x$ into the **simplified** (after canceling) function.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-003",
+    "unit": "Rational Functions",
+    "topic": "Holes vs. Vertical Asymptotes",
+    "front": "What is the key difference between a hole and a vertical asymptote?",
+    "back": "**Hole**: the factor causing it appears in BOTH numerator and denominator → it cancels → open circle on graph.\n\n**Vertical Asymptote**: the factor appears ONLY in the denominator (after cancellation) → graph blows up to $\\pm\\infty$.\n\nAlways cancel first. Then: remaining denominator zeros = VAs.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-004",
+    "unit": "Rational Functions",
+    "topic": "Vertical Asymptotes",
+    "front": "How do you find vertical asymptotes of a rational function?",
+    "back": "1. Factor and cancel any holes.\n2. Set the **remaining denominator** $= 0$ and solve for $x$.\n\nThose $x$-values are the vertical asymptotes. Draw them as dashed vertical lines on the graph.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-005",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "front": "State the three rules for horizontal asymptotes of $f(x) = \\dfrac{P(x)}{Q(x)}$.",
+    "back": "Let $n$ = degree of $P$, $m$ = degree of $Q$:\n\n| Case | HA |\n|------|----|\n| $n < m$ | $y = 0$ |\n| $n = m$ | $y = \\dfrac{\\text{leading coeff of }P}{\\text{leading coeff of }Q}$ |\n| $n > m$ | No horizontal asymptote |",
+    "type": "formula"
+  },
+  {
+    "id": "rational_functions-006",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "front": "Memory trick for the three HA cases.",
+    "back": "'Bottom heavy' ($n < m$): $y = 0$ — the bottom wins, the function shrinks to $0$.\n\n'Equal degrees' ($n = m$): HA = ratio of leading coefficients.\n\n'Top heavy' ($n > m$): No HA — the function grows without bound (may have a slant asymptote instead).",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-007",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "front": "Can a rational function cross its horizontal asymptote?",
+    "back": "**Yes.** Unlike vertical asymptotes (which the graph never crosses), a function CAN cross its horizontal asymptote in the middle of the graph.\n\nThe HA only describes **end behavior** — what happens as $x \\to \\pm\\infty$. The behavior near the middle of the graph is determined by the actual function values.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-008",
+    "unit": "Rational Functions",
+    "topic": "Intercepts",
+    "front": "How do you find the $x$-intercepts and $y$-intercept of a rational function?",
+    "back": "**$x$-intercepts:** Set the numerator $= 0$ and solve. Exclude any $x$-values that are holes (where denominator also $= 0$).\n\n**$y$-intercept:** Set $x = 0$ and evaluate. No $y$-intercept if $x = 0$ is a VA or hole.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-009",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "front": "What is the purpose of sign analysis on a rational function?",
+    "back": "Sign analysis tells you whether $f(x) > 0$ or $f(x) < 0$ in each interval between the critical $x$-values (zeros of numerator and denominator).\n\nThis tells you whether the graph is above or below the $x$-axis in each region, which determines the shape of the sketch.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-010",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "front": "Describe the sign analysis procedure for a rational function.",
+    "back": "1. Find all **sign-post values**: zeros of the numerator (where $f = 0$) and zeros of the denominator (where $f$ is undefined, i.e., VAs or holes).\n2. Plot them on a number line. They divide it into intervals.\n3. Pick a test value in each interval.\n4. Evaluate the sign (positive or negative) of $f$ at each test value.\n5. Record $+$ or $-$ in each interval.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-011",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "front": "List all 8 steps for graphing a rational function from scratch.",
+    "back": "1. **Factor** numerator and denominator.\n2. **Cancel** common factors → mark holes as open circles.\n3. **VAs**: remaining denominator $= 0$; draw dashed vertical lines.\n4. **HA**: compare degrees (three cases); draw dashed horizontal line.\n5. **$x$-intercepts**: numerator $= 0$; plot filled points.\n6. **$y$-intercept**: set $x = 0$; plot filled point.\n7. **Sign analysis**: test each interval, record $+/-$.\n8. **Sketch**: use all above info; approach asymptotes from correct side.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-012",
+    "unit": "Rational Functions",
+    "topic": "Holes",
+    "front": "Find the hole in $f(x) = \\dfrac{(x-3)^2(x+1)}{(x-1)(x+1)(x+2)^2}$.",
+    "back": "$(x+1)$ cancels from both numerator and denominator.\n\nHole at $x = -1$.\n\nSimplified function: $\\dfrac{(x-3)^2}{(x-1)(x+2)^2}$\n\nAt $x = -1$: $\\dfrac{(-4)^2}{(-2)(1)^2} = \\dfrac{16}{-2} = -8$\n\nHole at $(-1, -8)$.",
+    "type": "example"
+  },
+  {
+    "id": "rational_functions-013",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "front": "Analyze $f(x) = \\dfrac{x^2 - 4}{x^2 + 3x}$ completely (holes, VA, HA, intercepts).",
+    "back": "Factor: $\\dfrac{(x-2)(x+2)}{x(x+3)}$\n\n- No common factors → no holes\n- VA: $x = 0$, $x = -3$\n- HA: equal degrees → $y = \\frac{1}{1} = 1$\n- $x$-intercepts: $x = 2$, $x = -2$\n- $y$-intercept: $x = 0$ is VA → none",
+    "type": "example"
+  },
+  {
+    "id": "rational_functions-014",
+    "unit": "Rational Functions",
+    "topic": "Domain",
+    "front": "Are holes and vertical asymptotes both excluded from the domain of a rational function?",
+    "back": "**Yes.** The domain excludes ALL $x$-values where the original denominator equals zero — whether those points end up being holes or VAs.\n\nThe distinction between holes and VAs describes the graphical behavior, but both are excluded from the domain because dividing by zero is undefined.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-015",
+    "unit": "Rational Functions",
+    "topic": "Writing Equations",
+    "front": "How do you write the equation of a rational function from given conditions (asymptotes, intercepts, holes)?",
+    "back": "Work backwards:\n- VA at $x = a$: put $(x - a)$ in denominator\n- $x$-intercept at $x = b$: put $(x - b)$ in numerator\n- Hole at $x = c$: put $(x - c)$ in BOTH numerator and denominator\n- HA at $y = k$ (equal degrees): adjust leading coefficients so their ratio equals $k$\n- HA at $y = 0$: make numerator degree < denominator degree\n\nThen verify all conditions are satisfied.",
+    "type": "procedure"
+  },
+  {
+    "id": "rational_functions-016",
+    "unit": "Rational Functions",
+    "topic": "Common Mistakes",
+    "front": "What is the most common error students make with rational functions?",
+    "back": "Calling a **hole a vertical asymptote** (or listing both when only one exists).\n\nIf the same factor appears in both numerator AND denominator, it CANCELS → HOLE (open circle).\n\nOnly factors that remain in the denominator AFTER cancellation give vertical asymptotes.\n\n**Fix**: Always cancel first. Then identify VAs from the remaining denominator.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-017",
+    "unit": "Rational Functions",
+    "topic": "Horizontal Asymptotes",
+    "front": "What is the horizontal asymptote of $f(x) = \\dfrac{-2x^2 + 5}{3x^2 - 1}$?",
+    "back": "Equal degrees. Leading coefficient of numerator: $-2$. Leading coefficient of denominator: $3$.\n\n$$y = \\frac{-2}{3}$$\n\nWatch out: include the sign of the leading coefficients. Many students write $y = 2/3$ (positive), dropping the negative from the numerator.",
+    "type": "example"
+  },
+  {
+    "id": "rational_functions-018",
+    "unit": "Rational Functions",
+    "topic": "Sign Analysis",
+    "front": "What happens to the sign of a rational function on either side of a vertical asymptote vs. a zero (x-intercept)?",
+    "back": "**At an $x$-intercept** (odd multiplicity): the function **changes sign** (crosses the $x$-axis).\n\n**At a VA** (odd multiplicity denominator factor): the function **changes sign** (goes from $+\\infty$ to $-\\infty$ or vice versa).\n\n**Even multiplicity**: the function does NOT change sign (touches and turns back). This applies to both even-power numerator factors and even-power denominator factors.",
+    "type": "definition"
+  },
+  {
+    "id": "rational_functions-019",
+    "unit": "Rational Functions",
+    "topic": "Graphing",
+    "front": "Analyze $f(x) = \\dfrac{2x^3 - 6x^2}{x^3 + 5x^2 + 6x}$ completely.",
+    "back": "Factor: $\\dfrac{2x^2(x-3)}{x(x+2)(x+3)}$. Cancel $x$.\n\nSimplified: $\\dfrac{2x(x-3)}{(x+2)(x+3)}$\n\n- Hole at $(0, 0)$\n- VA: $x = -2$, $x = -3$\n- HA: equal degrees → $y = 2$\n- $x$-intercept: $x = 3$\n- $y$-intercept: none ($x = 0$ is hole)\n- Domain: $x \\neq -3, -2, 0$",
+    "type": "example"
+  },
+  {
+    "id": "rational_functions-020",
+    "unit": "Rational Functions",
+    "topic": "Intercepts",
+    "front": "Why does $f(x) = \\dfrac{-2}{x^2 - 4}$ have no $x$-intercepts?",
+    "back": "An $x$-intercept requires the numerator to equal zero. The numerator here is $-2$, a nonzero constant.\n\nA nonzero constant can never equal zero, so the function has no $x$-intercepts.\n\nThis is also true of any rational function whose numerator is a nonzero constant.",
+    "type": "example"
+  }
+]
